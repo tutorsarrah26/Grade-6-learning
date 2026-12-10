@@ -2,926 +2,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Tutor Sally Learning Space — online learning, Grade 6 examination preparation, English lessons and educational support. Every Learner Can Excel.">
-  <title>Tutor Sally Learning Space | Every Learner Can Excel</title>
-  <link rel="stylesheet" href="assets/style.css">
-
-  <style>
-    :root {
-      --brand-blue: #1458b8;
-      --brand-navy: #102f60;
-      --brand-gold: #f6c84d;
-      --brand-ink: #17243a;
-      --brand-muted: #5c6c80;
-      --brand-pale: #edf4ff;
-    }
-
-    body {
-      background: #f7f9fd;
-      color: var(--brand-ink);
-    }
-
-    .site-header {
-      background: #102b55;
-    }
-
-    .brand-mark {
-      background: var(--brand-gold);
-      border-radius: 14px;
-    }
-
-    .nav-links {
-      gap: 18px;
-    }
-
-    .language-switch {
-      display: flex;
-      gap: 5px;
-      padding: 4px;
-      background: rgba(255,255,255,.12);
-      border: 1px solid rgba(255,255,255,.18);
-      border-radius: 999px;
-    }
-
-    .language-switch button {
-      border: 0;
-      background: transparent;
-      color: #dce8f8;
-      font-weight: 800;
-      padding: 7px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 12px;
-    }
-
-    .language-switch button.active {
-      background: #fff;
-      color: #173d70;
-    }
-
-    .home-hero {
-      background: linear-gradient(125deg,#102b55 0%,#174b91 58%,#2468b8 100%);
-      color: #fff;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .home-hero:before {
-      content: "";
-      position: absolute;
-      width: 440px;
-      height: 440px;
-      border: 1px solid rgba(255,255,255,.12);
-      border-radius: 50%;
-      right: -160px;
-      top: -210px;
-      box-shadow: 0 0 0 42px rgba(255,255,255,.035),0 0 0 84px rgba(255,255,255,.025);
-    }
-
-    .home-hero-inner {
-      position: relative;
-      z-index: 1;
-      display: grid;
-      grid-template-columns: 1.02fr .98fr;
-      gap: 44px;
-      align-items: center;
-      padding: 58px 0 64px;
-    }
-
-    .hero-copy-block .eyebrow {
-      color: #ffdb72;
-    }
-
-    .hero-copy-block h1 {
-      font-size: clamp(36px,4.6vw,58px);
-      line-height: 1.08;
-      letter-spacing: -1.5px;
-      margin: 16px 0 18px;
-      color: #fff;
-    }
-
-    .hero-copy-block h1 span {
-      color: #ffdb72;
-    }
-
-    .hero-copy-block p {
-      font-size: 17px;
-      line-height: 1.75;
-      color: #e4edfa;
-      max-width: 610px;
-      margin: 0 0 18px;
-    }
-
-    .hero-slogan {
-      display: inline-block;
-      margin: 7px 0 25px;
-      padding: 10px 16px;
-      border: 1px solid rgba(255,255,255,.3);
-      border-radius: 999px;
-      color: #fff;
-      font-weight: 800;
-      letter-spacing: .2px;
-      background: rgba(255,255,255,.08);
-    }
-
-    .hero-actions {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 8px;
-    }
-
-    .home-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 9px;
-      padding: 14px 20px;
-      border-radius: 12px;
-      font-weight: 800;
-      transition: .2s ease;
-    }
-
-    .home-btn.primary {
-      background: #ffcf4d;
-      color: #17345e;
-      box-shadow: 0 9px 22px rgba(0,0,0,.12);
-    }
-
-    .home-btn.secondary {
-      border: 1px solid rgba(255,255,255,.48);
-      color: #fff;
-      background: rgba(255,255,255,.06);
-    }
-
-    .home-btn:hover {
-      transform: translateY(-2px);
-    }
-
-    .hero-photo-wrap {
-      max-width: 510px;
-      margin-left: auto;
-      position: relative;
-    }
-
-    .hero-photo {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 24px;
-      border: 5px solid rgba(255,255,255,.9);
-      box-shadow: 0 24px 55px rgba(0,0,0,.25);
-    }
-
-    .photo-caption {
-      position: absolute;
-      bottom: 14px;
-      left: 14px;
-      background: #fff;
-      color: #173d70;
-      border-radius: 12px;
-      padding: 9px 13px;
-      font-size: 12px;
-      font-weight: 800;
-      box-shadow: 0 8px 20px rgba(0,0,0,.15);
-    }
-
-    .intro-strip {
-      background: #fff;
-      border-bottom: 1px solid #e4eaf2;
-    }
-
-    .intro-strip-inner {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      padding: 17px 0;
-      color: #34506f;
-      font-size: 14px;
-      font-weight: 700;
-      text-align: center;
-    }
-
-    .intro-strip .dot {
-      color: #e3ad2e;
-    }
-
-    .home-section {
-      padding: 72px 0;
-    }
-
-    .home-section-heading {
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto 36px;
-    }
-
-    .home-section-heading .eyebrow {
-      color: #1c61b7;
-    }
-
-    .home-section-heading h2 {
-      font-size: clamp(28px,3.4vw,40px);
-      line-height: 1.16;
-      color: #153765;
-      margin: 12px 0;
-    }
-
-    .home-section-heading p {
-      color: var(--brand-muted);
-      font-size: 16px;
-      margin: 0;
-      line-height: 1.7;
-    }
-
-    /* Four programme cards: two columns on larger screens */
-    .learning-areas {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 20px;
-    }
-
-    .learning-card {
-      background: #fff;
-      border: 1px solid #e1e8f1;
-      border-radius: 20px;
-      padding: 25px;
-      box-shadow: 0 9px 28px rgba(18,48,83,.055);
-      display: flex;
-      flex-direction: column;
-      min-height: 290px;
-    }
-
-    .learning-card.primary-card {
-      border-top: 5px solid #1b65bf;
-    }
-
-    .learning-card.secondary-card {
-      border-top: 5px solid #e2b33d;
-    }
-
-    .learning-card.third-card {
-      border-top: 5px solid #55947a;
-    }
-
-    .learning-card.fourth-card {
-      border-top: 5px solid #8064b5;
-    }
-
-    .learning-icon {
-      width: 54px;
-      height: 54px;
-      border-radius: 16px;
-      background: #edf4ff;
-      display: grid;
-      place-items: center;
-      font-size: 27px;
-      margin-bottom: 16px;
-    }
-
-    .learning-card h3 {
-      color: #153765;
-      font-size: 20px;
-      line-height: 1.25;
-      margin: 0 0 10px;
-    }
-
-    .learning-card p {
-      color: #5c6c80;
-      font-size: 14px;
-      line-height: 1.65;
-      margin: 0 0 14px;
-    }
-
-    .learning-card ul {
-      padding-left: 19px;
-      margin: 0 0 20px;
-      color: #455970;
-      font-size: 13px;
-      line-height: 1.8;
-    }
-
-    .card-action {
-      margin-top: auto;
-      display: inline-flex;
-      align-self: flex-start;
-      align-items: center;
-      gap: 8px;
-      font-weight: 800;
-      color: #175bb0;
-      font-size: 14px;
-    }
-
-    .card-action.disabled {
-      color: #8b98a9;
-      cursor: default;
-    }
-
-    .status-label {
-      display: inline-flex;
-      align-self: flex-start;
-      margin-bottom: 12px;
-      padding: 5px 10px;
-      border-radius: 999px;
-      background: #eaf4ed;
-      color: #34724f;
-      font-size: 11px;
-      font-weight: 800;
-      letter-spacing: .4px;
-      text-transform: uppercase;
-    }
-
-    .status-label.soon {
-      background: #fff5dc;
-      color: #88651c;
-    }
-
-    .about-section {
-      background: #edf4fc;
-      border-top: 1px solid #e1eaf5;
-      border-bottom: 1px solid #e1eaf5;
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: .78fr 1.22fr;
-      gap: 36px;
-      align-items: start;
-    }
-
-    .teacher-photo-card {
-      position: relative;
-      max-width: 430px;
-      margin: 0 auto;
-      background: #fff;
-      padding: 12px;
-      border: 1px solid #dce6f1;
-      border-radius: 22px;
-      box-shadow: 0 16px 38px rgba(18,48,83,.12);
-    }
-
-    .teacher-photo {
-      display: block;
-      width: 100%;
-      height: auto;
-      max-height: 590px;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 15px;
-    }
-
-    .teacher-photo-caption {
-      padding: 13px 8px 5px;
-      text-align: center;
-      color: #153765;
-      font-weight: 800;
-      font-size: 16px;
-    }
-
-    .programme-coming {
-      margin-top: 20px;
-      padding: 20px 22px;
-      background: #fff;
-      border: 1px solid #dce6f1;
-      border-left: 5px solid #e2b33d;
-      border-radius: 15px;
-    }
-
-    .programme-coming h3 {
-      margin: 0 0 10px;
-      color: #153765;
-      font-size: 20px;
-    }
-
-    .programme-coming ul {
-      margin: 8px 0 14px;
-      padding-left: 21px;
-      color: #52647a;
-      line-height: 1.8;
-    }
-
-    .vision-line {
-      margin: 0;
-      color: #193c6d;
-      font-weight: 700;
-    }
-
-    .about-mark {
-      background: linear-gradient(145deg,#153765,#1f65b5);
-      color: #fff;
-      border-radius: 22px;
-      padding: 30px;
-      min-height: 220px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      box-shadow: 0 14px 30px rgba(18,48,83,.12);
-    }
-
-    .about-mark .big-icon {
-      font-size: 42px;
-      margin-bottom: 10px;
-    }
-
-    .about-mark h3 {
-      font-size: 24px;
-      line-height: 1.2;
-      margin: 0 0 7px;
-    }
-
-    .about-mark p {
-      color: #dce9f8;
-      margin: 0;
-      font-size: 14px;
-    }
-
-    .about-copy h2 {
-      color: #153765;
-      font-size: clamp(27px,3vw,36px);
-      line-height: 1.2;
-      margin: 0 0 13px;
-    }
-
-    .about-copy>p {
-      color: #52647a;
-      font-size: 15px;
-      line-height: 1.8;
-      margin: 0 0 18px;
-    }
-
-    .bio-details {
-      background: #fff;
-      border: 1px solid #dce6f1;
-      border-radius: 16px;
-      overflow: hidden;
-    }
-
-    .bio-details summary {
-      cursor: pointer;
-      list-style: none;
-      padding: 17px 19px;
-      color: #175bb0;
-      font-weight: 800;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .bio-details summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .bio-details summary:after {
-      content: "＋";
-      font-size: 20px;
-      color: #d19d24;
-    }
-
-    .bio-details[open] summary:after {
-      content: "−";
-    }
-
-    .bio-content {
-      padding: 0 19px 20px;
-      color: #52647a;
-      font-size: 14px;
-      line-height: 1.8;
-    }
-
-    .bio-content p {
-      margin: 0 0 12px;
-    }
-
-    .bio-content p:last-child {
-      margin-bottom: 0;
-    }
-
-    .bio-content strong {
-      color: #193c6d;
-    }
-
-    .credentials {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 9px;
-      margin-top: 18px;
-    }
-
-    .credential-chip {
-      background: #fff;
-      border: 1px solid #dce6f1;
-      border-radius: 999px;
-      padding: 8px 12px;
-      color: #34506f;
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .closing-band {
-      background: #122f5a;
-      color: #fff;
-      padding: 42px 0;
-    }
-
-    .closing-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-    }
-
-    .closing-inner h2 {
-      font-size: clamp(23px,3vw,32px);
-      line-height: 1.2;
-      margin: 0 0 7px;
-    }
-
-    .closing-inner p {
-      color: #dce8f8;
-      margin: 0;
-      font-size: 14px;
-    }
-
-    .site-footer {
-      background: #0c203d;
-    }
-
-    .footer-note strong {
-      color: #fff;
-    }
-
-    @media(max-width:900px) {
-      .home-hero-inner {
-        grid-template-columns: 1fr;
-        gap: 30px;
-        padding: 48px 0;
-      }
-
-      .hero-copy-block {
-        text-align: center;
-      }
-
-      .hero-copy-block p {
-        margin-left: auto;
-        margin-right: auto;
-      }
-
-      .hero-actions {
-        justify-content: center;
-      }
-
-      .hero-photo-wrap {
-        margin: 0 auto;
-        max-width: 560px;
-      }
-
-      .learning-areas {
-        grid-template-columns: repeat(2,minmax(0,1fr));
-      }
-
-      .about-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .about-mark {
-        min-height: 170px;
-      }
-    }
-
-    @media(max-width:620px) {
-      .container {
-        width: min(100% - 28px,1120px);
-      }
-
-      .navbar {
-        padding: 12px 0;
-        flex-wrap: wrap;
-      }
-
-      .nav-links {
-        width: 100%;
-        justify-content: space-between;
-        gap: 8px;
-      }
-
-      .nav-links a:not(.nav-cta) {
-        display: inline;
-        font-size: 12px;
-      }
-
-      .language-switch button {
-        padding: 6px 8px;
-      }
-
-      .home-hero-inner {
-        padding: 38px 0 44px;
-        gap: 25px;
-      }
-
-      .hero-copy-block h1 {
-        font-size: 37px;
-      }
-
-      .hero-copy-block p {
-        font-size: 15px;
-      }
-
-      .hero-photo {
-        border-width: 3px;
-        border-radius: 17px;
-      }
-
-      .photo-caption {
-        font-size: 10px;
-        bottom: 9px;
-        left: 9px;
-      }
-
-      .home-section {
-        padding: 52px 0;
-      }
-
-      .learning-areas {
-        grid-template-columns: 1fr;
-      }
-
-      .learning-card {
-        min-height: 0;
-      }
-
-      .about-grid {
-        gap: 20px;
-      }
-
-      .about-mark {
-        padding: 24px;
-      }
-
-      .closing-inner {
-        align-items: flex-start;
-        flex-direction: column;
-      }
-
-      .intro-strip-inner {
-        font-size: 12px;
-        gap: 8px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grade 6A Classroom | Tutor Sally Learning Space</title>
+<link rel="stylesheet" href="assets/style.css">
+
+<style>
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
+.area-card {
+  text-decoration: none;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid #dce5f0;
+  border-radius: 18px;
+  padding: 30px 26px;
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 5px 18px rgba(23, 54, 93, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.area-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(23, 54, 93, 0.14);
+}
+
+.area-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: #eaf1fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
+.area-card h2 {
+  color: #17365d;
+  font-size: 23px;
+  margin: 0 0 9px;
+}
+
+.area-card p {
+  color: #536477;
+  font-size: 17px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .area-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .area-card {
+    min-height: 155px;
+    padding: 24px 21px;
+  }
+
+  .area-card h2 {
+    font-size: 21px;
+  }
+
+  .area-card p {
+    font-size: 16px;
+  }
+}
+</style>
 </head>
 
 <body>
 
 <header class="site-header">
-  <div class="container navbar">
-    <a class="brand" href="index.html" aria-label="Tutor Sally Learning Space home">
-      <span class="brand-mark">✦</span>
-      <span>TUTOR SALLY<small>LEARNING SPACE</small></span>
-    </a>
-
-    <nav class="nav-links" aria-label="Main navigation">
-      <a href="#learning-areas" data-en="Learning Areas" data-fr="Nos espaces d’apprentissage">Learning Areas</a>
-      <a href="#meet-sally" data-en="Meet Tutor Sally" data-fr="Rencontrer Tutor Sally">Meet Tutor Sally</a>
-      <a class="nav-cta" href="learning-groups.html" data-en="Grade 6 Revision Hub →" data-fr="Espace de révision 6e année →">Grade 6 Revision Hub →</a>
-
-      <div class="language-switch" aria-label="Choose language">
-        <button type="button" class="active" id="lang-en" aria-pressed="true">EN</button>
-        <button type="button" id="lang-fr" aria-pressed="false">FR</button>
-      </div>
-    </nav>
-  </div>
+<div class="container navbar">
+<a class="brand" href="index.html">
+<span class="brand-mark">✦</span>
+<span>TUTOR SALLY<small>LEARNING SPACE</small></span>
+</a>
+<nav class="nav-links">
+<a href="index.html">Home</a>
+<a href="learning-groups.html">Learning Groups</a>
+</nav>
+</div>
 </header>
 
 <main>
+<section class="section">
+<div class="container">
 
-  <section class="home-hero">
-    <div class="container home-hero-inner">
+<div class="breadcrumb">
+<a href="index.html">Home</a> /
+<a href="learning-groups.html">Learning Groups</a> / GROUP A
+</div>
 
-      <div class="hero-copy-block">
-        <span class="eyebrow" data-en="WELCOME TO YOUR LEARNING SPACE" data-fr="BIENVENUE DANS VOTRE ESPACE D’APPRENTISSAGE">WELCOME TO YOUR LEARNING SPACE</span>
+<div class="classroom-welcome">
+<div class="classroom-label">GROUP A · LEARNING SPACE</div>
+<h1>Welcome to Your Grade 6A Classroom</h1>
+<p>
+Welcome to your online classroom! Choose a learning area below
+to access your lessons, practise your skills and develop your knowledge.
+Your teacher will share activities and instructions.
+</p>
+</div>
 
-        <h1 data-en="A place to learn, grow and <span>excel.</span>" data-fr="Un espace pour apprendre, grandir et <span>exceller.</span>">A place to learn, grow and <span>excel.</span></h1>
+<div class="section-heading" style="margin-bottom:26px">
+<span class="eyebrow">Your learning areas</span>
+<h2>Choose a Learning Area</h2>
+<p>Click on any section to enter your learning area.</p>
+</div>
 
-        <p data-en="Welcome to Tutor Sally Learning Space — a supportive online learning environment for children, adults and educators. Explore learning opportunities, build confidence and develop the knowledge, skills and attitudes needed to move forward." data-fr="Bienvenue chez Tutor Sally Learning Space — un environnement d’apprentissage en ligne qui accompagne les enfants, les adultes et les enseignants. Découvrez des possibilités d’apprentissage, renforcez votre confiance et développez les connaissances, les compétences et les attitudes nécessaires pour progresser.">Welcome to Tutor Sally Learning Space — a supportive online learning environment for children, adults and educators. Explore learning opportunities, build confidence and develop the knowledge, skills and attitudes needed to move forward.</p>
+<div class="area-grid">
 
-        <div class="hero-slogan" data-en="Every Learner Can Excel." data-fr="Chaque apprenant peut exceller.">Every Learner Can Excel.</div>
+<a class="area-card" href="lessons.html">
+<div class="area-icon">📘</div>
+<div>
+<h2>Lessons and Notes</h2>
+<p>Read lesson summaries, explanations and important class notes.</p>
+</div>
+</a>
 
-        <div class="hero-actions">
-          <a class="home-btn primary" href="learning-groups.html" data-en="Explore Grade 6 Revision Hub →" data-fr="Découvrir l’espace de révision →">Explore Grade 6 Revision Hub →</a>
-          <a class="home-btn secondary" href="#learning-areas" data-en="Discover Our Programmes" data-fr="Découvrir nos programmes">Discover Our Programmes</a>
-        </div>
-      </div>
+<a class="area-card" href="exercises.html">
+<div class="area-icon">✏️</div>
+<div>
+<h2>Exercises</h2>
+<p>Practise your skills and apply what you have learnt.</p>
+</div>
+</a>
 
-      <div class="hero-photo-wrap">
-        <img class="hero-photo" src="assets/tutor-sally-hero.jpg" alt="Tutor Sally wearing an online teaching headset in her branded learning space">
-        <div class="photo-caption" data-en="Your educator and learning guide" data-fr="Votre enseignante et guide d’apprentissage">Your educator and learning guide</div>
-      </div>
+<a class="area-card" href="assessments.html">
+<div class="area-icon">🏅</div>
+<div>
+<h2>Assessments</h2>
+<p>Attempt revision tasks and check your understanding.</p>
+</div>
+</a>
 
-    </div>
-  </section>
+<a class="area-card" href="resources.html">
+<div class="area-icon">📚</div>
+<div>
+<h2>Learning Resources</h2>
+<p>Find additional materials to support your learning.</p>
+</div>
+</a>
 
-  <div class="intro-strip">
-    <div class="container intro-strip-inner">
-      <span data-en="Knowledge" data-fr="Connaissances">Knowledge</span>
-      <span class="dot">◆</span>
-      <span data-en="Skills" data-fr="Compétences">Skills</span>
-      <span class="dot">◆</span>
-      <span data-en="Positive Attitudes" data-fr="Attitudes positives">Positive Attitudes</span>
-      <span class="dot">◆</span>
-      <span data-en="Moral Values" data-fr="Valeurs morales">Moral Values</span>
-    </div>
-  </div>
+</div>
 
-  <section class="home-section" id="learning-areas">
-    <div class="container">
+<div class="notice">
+<strong>Important:</strong> Your teacher will share the correct class activity and assessment instructions. Do not post private passwords or personal details on this website.
+</div>
 
-      <div class="home-section-heading">
-        <span class="eyebrow" data-en="EXPLORE OUR LEARNING AREAS" data-fr="DÉCOUVREZ NOS ESPACES D’APPRENTISSAGE">EXPLORE OUR LEARNING AREAS</span>
+<p style="margin-top:26px">
+<a class="back-link" href="learning-groups.html">← Back to learning groups</a>
+</p>
 
-        <h2 data-en="Choose the learning path that is right for you" data-fr="Choisissez le parcours d’apprentissage qui vous convient">Choose the learning path that is right for you</h2>
-
-        <p data-en="Tutor Sally Learning Space brings together learning support for pupils, English learners and educators. Our Grade 6 examination programme is the first area being developed." data-fr="Tutor Sally Learning Space réunit des services d’accompagnement pour les élèves, les apprenants d’anglais et les enseignants. Notre programme de préparation aux examens de 6e année est le premier espace en cours de développement.">Tutor Sally Learning Space brings together learning support for pupils, English learners and educators. Our Grade 6 examination programme is the first area being developed.</p>
-      </div>
-
-      <div class="learning-areas">
-
-        <article class="learning-card primary-card">
-          <div class="learning-icon">🎓</div>
-          <span class="status-label" data-en="Available learning area" data-fr="Espace disponible">Available learning area</span>
-
-          <h3 data-en="Grade 6 Revision Hub" data-fr="Espace de révision de 6e année">Grade 6 Revision Hub</h3>
-
-          <p data-en="A structured online learning space for pupils preparing for important primary school examinations." data-fr="Un espace d’apprentissage en ligne structuré pour les élèves qui préparent les examens importants de l’enseignement primaire.">A structured online learning space for pupils preparing for important primary school examinations.</p>
-
-          <ul>
-            <li>First School Leaving Certificate (FSLC)</li>
-            <li>Government Common Entrance</li>
-            <li>Form One entrance preparation</li>
-          </ul>
-
-          <a class="card-action" href="learning-groups.html" data-en="Enter Grade 6 Revision Hub →" data-fr="Accéder à l’espace de révision →">Enter Grade 6 Revision Hub →</a>
-        </article>
-
-        <article class="learning-card secondary-card">
-          <div class="learning-icon">📚</div>
-          <span class="status-label soon" data-en="Coming soon" data-fr="Bientôt disponible">Coming soon</span>
-
-          <h3 data-en="Learning Support for Primary 1–5" data-fr="Accompagnement scolaire du CP au CM2">Learning Support for Primary 1–5</h3>
-
-          <p data-en="Academic support for pupils in Primary 1 to Primary 5 through lessons, exercises, revision and guided learning activities." data-fr="Un accompagnement scolaire pour les élèves du CP au CM2 à travers des leçons, des exercices, des révisions et des activités d’apprentissage guidées.">Academic support for pupils in Primary 1 to Primary 5 through lessons, exercises, revision and guided learning activities.</p>
-
-          <ul>
-            <li>Lessons and learning activities</li>
-            <li>Exercises and revision</li>
-            <li>Support across primary school subjects</li>
-          </ul>
-
-          <span class="card-action disabled" data-en="Learning support is being prepared" data-fr="L’accompagnement scolaire est en préparation">Learning support is being prepared</span>
-        </article>
-
-        <article class="learning-card third-card">
-          <div class="learning-icon">🌍</div>
-          <span class="status-label soon" data-en="Coming soon" data-fr="Bientôt disponible">Coming soon</span>
-
-          <h3 data-en="Online English Programmes" data-fr="Programmes d’anglais en ligne">Online English Programmes</h3>
-
-          <p data-en="English language learning for children, teenagers and adults at different levels." data-fr="Des cours d’anglais pour les enfants, les adolescents et les adultes de différents niveaux.">English language learning for children, teenagers and adults at different levels.</p>
-
-          <ul>
-            <li>Beginner English</li>
-            <li>Intermediate English</li>
-            <li>Advanced English</li>
-          </ul>
-
-          <span class="card-action disabled" data-en="Online programmes are being prepared" data-fr="Les programmes en ligne sont en préparation">Online programmes are being prepared</span>
-        </article>
-
-        <article class="learning-card fourth-card">
-          <div class="learning-icon">🧑🏽‍🏫</div>
-          <span class="status-label soon" data-en="Coming soon" data-fr="Bientôt disponible">Coming soon</span>
-
-          <h3 data-en="Teacher Development & Educational Consultancy" data-fr="Formation des enseignants et conseil éducatif">Teacher Development &amp; Educational Consultancy</h3>
-
-          <p data-en="Professional support for teachers and schools seeking to strengthen teaching, learning and assessment." data-fr="Un accompagnement professionnel destiné aux enseignants et aux écoles qui souhaitent renforcer l’enseignement, l’apprentissage et l’évaluation.">Professional support for teachers and schools seeking to strengthen teaching, learning and assessment.</p>
-
-          <ul>
-            <li>CBA curriculum and assessment support</li>
-            <li>Teacher coaching and development</li>
-            <li>Educational planning and guidance</li>
-          </ul>
-
-          <span class="card-action disabled" data-en="Services are being developed" data-fr="Les services sont en préparation">Services are being developed</span>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="home-section about-section" id="meet-sally">
-    <div class="container about-grid">
-
-      <div class="teacher-photo-card">
-        <img class="teacher-photo" src="assets/tutor-sally-portrait.jpg" alt="Tutor Sally, primary educator and online learning facilitator">
-        <div class="teacher-photo-caption">Tutor Sally</div>
-      </div>
-
-      <div class="about-copy">
-        <span class="eyebrow" data-en="MEET YOUR TEACHER" data-fr="RENCONTREZ VOTRE ENSEIGNANTE">MEET YOUR TEACHER</span>
-
-        <h2 data-en="Tutor Sally" data-fr="Tutor Sally">Tutor Sally</h2>
-
-        <p><strong data-en="Experienced Primary Educator | Online Learning Facilitator | Teacher Mentor" data-fr="Enseignante expérimentée du primaire | Facilitatrice de l’apprentissage en ligne | Mentore d’enseignants">Experienced Primary Educator | Online Learning Facilitator | Teacher Mentor</strong></p>
-
-        <p data-en="With over 20 years of teaching experience, I am passionate about developing learners’ knowledge, skills and positive attitudes towards learning." data-fr="Forte de plus de 20 ans d’expérience dans l’enseignement, je suis passionnée par le développement des connaissances, des compétences et des attitudes positives des apprenants envers l’apprentissage.">With over 20 years of teaching experience, I am passionate about developing learners’ knowledge, skills and positive attitudes towards learning.</p>
-
-        <p data-en="Through Tutor Sally Learning Space, I extend my passion for education beyond the traditional classroom by providing online learning opportunities and academic support. I also facilitate online teaching during school holidays." data-fr="À travers Tutor Sally Learning Space, je prolonge ma passion pour l’éducation au-delà de la salle de classe traditionnelle en proposant des possibilités d’apprentissage en ligne et un accompagnement scolaire. J’assure également des cours en ligne pendant les vacances scolaires.">Through Tutor Sally Learning Space, I extend my passion for education beyond the traditional classroom by providing online learning opportunities and academic support. I also facilitate online teaching during school holidays.</p>
-
-        <div class="credentials">
-          <span class="credential-chip" data-en="20+ years in education" data-fr="Plus de 20 ans dans l’éducation">20+ years in education</span>
-          <span class="credential-chip" data-en="Online holiday teaching" data-fr="Cours en ligne pendant les vacances">Online holiday teaching</span>
-        </div>
-
-        <div class="programme-coming">
-          <h3 data-en="My Professional Development" data-fr="Mon développement professionnel">My Professional Development</h3>
-
-          <p data-en="I am currently pursuing further courses in Curriculum Development and Teacher Mentorship to strengthen my expertise and expand the support I offer to fellow educators." data-fr="Je suis actuellement des formations complémentaires en élaboration des programmes scolaires et en mentorat des enseignants afin de renforcer mon expertise et d’élargir l’accompagnement que je propose à mes collègues éducateurs.">I am currently pursuing further courses in Curriculum Development and Teacher Mentorship to strengthen my expertise and expand the support I offer to fellow educators.</p>
-        </div>
-
-        <div class="programme-coming">
-          <h3 data-en="Coming Soon!!!" data-fr="Bientôt disponible !!!">Coming Soon!!!</h3>
-
-          <p data-en="Online learning programmes in:" data-fr="Programmes de formation en ligne en :">Online learning programmes in:</p>
-
-          <ul>
-            <li data-en="Curriculum Development" data-fr="Élaboration des programmes scolaires">Curriculum Development</li>
-            <li data-en="Teacher Mentorship" data-fr="Mentorat des enseignants">Teacher Mentorship</li>
-            <li data-en="Professional Growth and Teaching Practice" data-fr="Développement professionnel et pratiques pédagogiques">Professional Growth and Teaching Practice</li>
-          </ul>
-
-          <p class="vision-line" data-en="My vision is to empower learners to excel and support teachers to grow professionally." data-fr="Ma vision est de donner aux apprenants les moyens d’exceller et d’accompagner les enseignants dans leur développement professionnel.">My vision is to empower learners to excel and support teachers to grow professionally.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="closing-band">
-    <div class="container closing-inner">
-
-      <div>
-        <h2 data-en="Your learning journey starts here." data-fr="Votre parcours d’apprentissage commence ici.">Your learning journey starts here.</h2>
-
-        <p data-en="Explore the Grade 6 Revision Hub and take your next step." data-fr="Découvrez l’espace de révision de 6e année et faites le prochain pas.">Explore the Grade 6 Revision Hub and take your next step.</p>
-      </div>
-
-      <a class="home-btn primary" href="learning-groups.html" data-en="Enter Grade 6 Revision Hub →" data-fr="Accéder à l’espace de révision →">Enter Grade 6 Revision Hub →</a>
-
-    </div>
-  </section>
-
+</div>
+</section>
 </main>
 
 <footer class="site-footer">
-  <div class="container footer-inner">
-
-    <div>
-      <div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
-      <div class="footer-note">Every Learner Can Excel.</div>
-    </div>
-
-    <div class="footer-note" data-en="Online learning • English programmes • Primary learning support • Teacher development" data-fr="Apprentissage en ligne • Programmes d’anglais • Accompagnement scolaire • Développement des enseignants">Online learning • English programmes • Primary learning support • Teacher development</div>
-
-  </div>
+<div class="container footer-inner">
+<div>
+<div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
+<div class="footer-note">Every Learner Can Excel.</div>
+</div>
+<div class="footer-note">GROUP A · Grade 6A Classroom</div>
+</div>
 </footer>
-
-<script>
-  const languageButtons = {
-    en: document.getElementById('lang-en'),
-    fr: document.getElementById('lang-fr')
-  };
-
-  function setLanguage(language) {
-    document.documentElement.lang = language;
-
-    document.querySelectorAll('[data-en][data-fr]').forEach((element) => {
-      element.innerHTML = element.getAttribute(`data-${language}`);
-    });
-
-    Object.entries(languageButtons).forEach(([key, button]) => {
-      const active = key === language;
-      button.classList.toggle('active', active);
-      button.setAttribute('aria-pressed', String(active));
-    });
-  }
-
-  languageButtons.en.addEventListener('click', () => setLanguage('en'));
-  languageButtons.fr.addEventListener('click', () => setLanguage('fr'));
-</script>
 
 </body>
 </html>
