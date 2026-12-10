@@ -1,13 +1,347 @@
+
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Choose Your Learning Group | Tutor Sally Learning Space</title><link rel="stylesheet" href="assets/style.css"></head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Grade 6 Revision Hub at Tutor Sally Learning Space.">
+  <title>Grade 6 Revision Hub | Tutor Sally Learning Space</title>
+  <link rel="stylesheet" href="assets/style.css">
+
+  <style>
+    .revision-hub {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .hub-intro {
+      font-size: 1.15rem;
+      line-height: 1.8;
+      max-width: 850px;
+      margin: 15px 0 25px;
+    }
+
+    .hub-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .hub-card {
+      border-radius: 18px;
+      overflow: hidden;
+      background: #fff;
+      border: 1px solid #dce3ed;
+      box-shadow: 0 8px 24px rgba(20, 45, 80, 0.09);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .hub-card-top {
+      padding: 25px;
+      background: #edf3fa;
+      color: #142d50;
+    }
+
+    .hub-card-top h2 {
+      font-size: 1.65rem;
+      margin: 12px 0 7px;
+    }
+
+    .hub-symbol {
+      font-size: 2.5rem;
+    }
+
+    .hub-card-top p,
+    .hub-card-body p {
+      font-size: 1.08rem;
+      line-height: 1.75;
+    }
+
+    .hub-card-body {
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .hub-card-body ul {
+      padding-left: 22px;
+      margin: 12px 0 22px;
+    }
+
+    .hub-card-body li {
+      font-size: 1.05rem;
+      line-height: 1.9;
+    }
+
+    .hub-card .btn {
+      display: inline-block;
+      text-align: center;
+      text-decoration: none;
+      font-size: 1.05rem;
+      font-weight: 700;
+      padding: 15px 18px;
+      border-radius: 10px;
+      margin-top: auto;
+    }
+
+    .live-card {
+      grid-column: 1 / -1;
+      background: #142d50;
+      color: #fff;
+      border: none;
+    }
+
+    .live-card .hub-card-top {
+      background: #142d50;
+      color: #fff;
+      padding-bottom: 5px;
+    }
+
+    .live-card .hub-card-body {
+      padding-top: 10px;
+    }
+
+    .live-card .hub-card-top h2 {
+      color: #fff;
+      font-size: 1.9rem;
+    }
+
+    .live-card .hub-card-top p,
+    .live-card .hub-card-body p {
+      color: #f0f4fa;
+    }
+
+    .live-status {
+      display: inline-block;
+      background: #d9f5e5;
+      color: #155b35;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 30px;
+      font-size: 0.95rem;
+      margin: 10px 0;
+      width: fit-content;
+    }
+
+    .session-notice {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      padding: 16px;
+      border-radius: 12px;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin: 12px 0 20px;
+    }
+
+    .live-button {
+      background: #fff;
+      color: #142d50 !important;
+      align-self: flex-start;
+    }
+
+    .group-a-top {
+      background: #eaf2ff;
+    }
+
+    .group-b-top {
+      background: #fff2e4;
+      color: #70400d;
+    }
+
+    .group-a-button {
+      background: #173f75;
+      color: #fff;
+    }
+
+    .group-b-button {
+      background: #a85b17;
+      color: #fff;
+    }
+
+    .back-link {
+      font-size: 1.05rem;
+      display: inline-block;
+      margin: 10px 0;
+    }
+
+    @media (max-width: 650px) {
+      .hub-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .live-card {
+        grid-column: auto;
+      }
+
+      .hub-card-top,
+      .hub-card-body {
+        padding: 21px;
+      }
+
+      .hub-card-top h2 {
+        font-size: 1.5rem;
+      }
+
+      .hub-card-body p,
+      .hub-card-top p,
+      .hub-card-body li {
+        font-size: 1.05rem;
+      }
+
+      .live-button {
+        align-self: stretch;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
 <body>
-<header class="site-header"><div class="container navbar"><a class="brand" href="index.html"><span class="brand-mark">✦</span><span>TUTOR SALLY<small>LEARNING SPACE</small></span></a><nav class="nav-links"><a href="index.html">Home</a><a class="nav-cta" href="learning-groups.html">Learning Groups</a></nav></div></header>
-<main><section class="page-hero"><div class="container"><span class="eyebrow">Your classroom is waiting</span><h1>Choose Your Learning Group</h1><p>Welcome! Select the learning space that applies to you. Each group has its own classroom area with lessons, exercises, assessments and learning resources.</p></div></section>
-<section class="section"><div class="container"><a class="back-link" href="index.html">← Back to Home</a>
-<div class="group-grid">
-<article class="group-card"><div class="group-card-top"><div class="group-symbol">🎓</div><h2>GROUP A</h2><p>Registered Grade 6A Learners</p></div><div class="group-card-body"><p>Your class learning space for guided lessons, class activities and examination preparation.</p><ul><li>Lessons and class notes</li><li>Practice exercises</li><li>Assessments and revision</li><li>Learning resources</li></ul><a class="btn btn-blue" href="group-a.html">Enter Group A Classroom →</a></div></article>
-<article class="group-card extra"><div class="group-card-top"><div class="group-symbol">🌟</div><h2>GROUP B</h2><p>Extra Learning Programme</p></div><div class="group-card-body"><p>A learning space for additional learners taking part in the Grade 6 learning programme.</p><ul><li>Extra lessons and notes</li><li>Practice and revision exercises</li><li>Learning assessments</li><li>Helpful learning resources</li></ul><a class="btn btn-warm" href="group-b.html">Explore Group B Learning →</a></div></article>
-</div></div></section></main>
-<footer class="site-footer"><div class="container footer-inner"><div><div class="footer-brand">TUTOR SALLY LEARNING SPACE</div><div class="footer-note">Every Learner Can Excel.</div></div><div class="footer-note"><a href="index.html">Return to homepage</a></div></div></footer>
-</body></html>
+
+<header class="site-header">
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">✦</span>
+      <span>TUTOR SALLY<small>LEARNING SPACE</small></span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="nav-cta" href="learning-groups.html">Revision Hub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Your digital classroom</span>
+      <h1>Grade 6 Revision Hub</h1>
+      <p class="hub-intro">
+        Welcome to your learning centre! You can join a live classroom
+        session or enter your own learning group to study, practise
+        and prepare for your examinations.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container revision-hub">
+
+      <a class="back-link" href="index.html">← Back to Home</a>
+
+      <div class="hub-grid">
+
+        <!-- SHARED LIVE CLASSROOM -->
+
+        <article class="hub-card live-card">
+          <div class="hub-card-top">
+            <div class="hub-symbol">🎥</div>
+            <h2>Live Classroom</h2>
+            <p>Learn together, wherever you are!</p>
+            <span class="live-status">Shared by Group A and Group B</span>
+          </div>
+
+          <div class="hub-card-body">
+            <p>
+              Welcome to our shared online classroom. Both Group A
+              and Group B learners can join scheduled live lessons,
+              discussions and revision sessions here.
+            </p>
+
+            <div class="session-notice">
+              <strong>Next live session:</strong><br>
+              To be announced by your teacher.<br>
+              The lesson date, time and Google Meet joining link
+              will be provided here when a session is scheduled.
+            </div>
+
+            <a class="btn live-button"
+               href="#"
+               onclick="return false;">
+              Live session link will appear here
+            </a>
+          </div>
+        </article>
+
+        <!-- GROUP A -->
+
+        <article class="hub-card">
+          <div class="hub-card-top group-a-top">
+            <div class="hub-symbol">🎓</div>
+            <h2>GROUP A</h2>
+            <p>Registered Grade 6A Learners</p>
+          </div>
+
+          <div class="hub-card-body">
+            <p>
+              This is your class learning space for guided lessons,
+              class activities, practice and examination preparation.
+            </p>
+
+            <ul>
+              <li>Lessons and class notes</li>
+              <li>Practice exercises</li>
+              <li>Assessments and revision</li>
+              <li>Learning resources</li>
+            </ul>
+
+            <a class="btn group-a-button" href="group-a.html">
+              Enter Group A Classroom →
+            </a>
+          </div>
+        </article>
+
+        <!-- GROUP B -->
+
+        <article class="hub-card">
+          <div class="hub-card-top group-b-top">
+            <div class="hub-symbol">🌟</div>
+            <h2>GROUP B</h2>
+            <p>Extra Learning Programme</p>
+          </div>
+
+          <div class="hub-card-body">
+            <p>
+              This is your separate learning space for additional
+              learners taking part in the Grade 6 learning programme.
+            </p>
+
+            <ul>
+              <li>Extra lessons and notes</li>
+              <li>Practice and revision exercises</li>
+              <li>Learning assessments</li>
+              <li>Helpful learning resources</li>
+            </ul>
+
+            <a class="btn group-b-button" href="group-b.html">
+              Enter Group B Learning →
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
+      <div class="footer-note">Every Learner Can Excel.</div>
+    </div>
+    <div class="footer-note">
+      <a href="index.html">Return to homepage</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
