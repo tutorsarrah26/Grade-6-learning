@@ -6,23 +6,87 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grade 6A Classroom | Tutor Sally Learning Space</title>
 <link rel="stylesheet" href="assets/style.css">
+
 <style>
+.area-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 28px;
+}
+
 .area-card {
   text-decoration: none;
-  color: inherit;
+  color: #26364a;
+  background: #ffffff;
+  border: 1px solid #dce5ef;
+  border-radius: 18px;
+  padding: 30px 26px;
   display: flex;
-  gap: 16px;
+  flex-direction: column;
   align-items: flex-start;
-  transition: transform 0.2s ease;
+  gap: 16px;
+  min-height: 220px;
+  box-shadow: 0 5px 18px rgba(23, 54, 93, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
 .area-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(23, 54, 93, 0.15);
 }
+
+.area-card:focus-visible {
+  outline: 3px solid #e3a52b;
+  outline-offset: 4px;
+}
+
+.area-icon {
+  width: 66px;
+  height: 66px;
+  border-radius: 16px;
+  background: #edf3fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+}
+
 .area-card h2 {
   color: #17365d;
+  font-size: 23px;
+  margin: 0 0 9px;
+}
+
+.area-card p {
+  color: #526174;
+  font-size: 17px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 650px) {
+  .area-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .area-card {
+    min-height: auto;
+    padding: 24px 22px;
+  }
+
+  .area-card h2 {
+    font-size: 21px;
+  }
+
+  .area-card p {
+    font-size: 16px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header class="site-header">
