@@ -4,7 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Lessons and Notes | Tutor Sally Learning Space</title>
+
 <link rel="stylesheet" href="assets/style.css">
 
 <style>
@@ -12,72 +14,86 @@
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 24px;
-  margin-top: 30px;
+  margin: 30px 0;
 }
 
 .subject-card {
-  background: #ffffff;
-  border: 1px solid #dce5f0;
+  border: 1px solid rgba(23, 54, 93, 0.10);
   border-radius: 18px;
   padding: 28px;
-  box-shadow: 0 5px 18px rgba(23, 54, 93, 0.08);
+  box-shadow: 0 5px 14px rgba(0,0,0,0.06);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .subject-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 10px 25px rgba(23, 54, 93, 0.14);
+  box-shadow: 0 9px 20px rgba(0,0,0,0.10);
+}
+
+.subject-card h2 {
+  color: #17365D;
+  font-size: 23px;
+  margin: 0 0 16px;
+}
+
+.subject-card ul {
+  padding-left: 22px;
+  margin: 0;
+}
+
+.subject-card li {
+  color: #26384A;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 5px;
 }
 
 .subject-heading {
   display: flex;
   align-items: center;
-  gap: 17px;
-  margin-bottom: 20px;
+  gap: 16px;
+  margin-bottom: 15px;
 }
 
 .subject-icon {
   width: 66px;
   height: 66px;
-  flex-shrink: 0;
-  border-radius: 17px;
-  background: #eaf1fa;
+  border-radius: 15px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 36px;
+  font-size: 34px;
+  flex-shrink: 0;
+  background: rgba(255,255,255,0.65);
 }
 
-.subject-card h2 {
-  color: #17365d;
-  font-size: 23px;
-  line-height: 1.3;
-  margin: 0;
+/* Individual subject colours */
+.mathematics {
+  background: #EAF2FF;
 }
 
-.subject-card ul {
-  padding-left: 23px;
-  margin: 0;
+.english {
+  background: #FFF1E8;
 }
 
-.subject-card li {
-  color: #536477;
-  font-size: 17px;
-  line-height: 1.7;
-  margin-bottom: 7px;
+.science {
+  background: #EAF7EF;
 }
 
-.subject-card p {
-  color: #536477;
-  font-size: 17px;
-  line-height: 1.65;
+.social-a {
+  background: #F3EDFF;
 }
 
-.subject-card .subheading {
-  color: #17365d;
-  font-size: 17px;
-  font-weight: 700;
-  margin: 14px 0 7px;
+.social-b {
+  background: #FFF8DF;
+}
+
+.ict {
+  background: #E8F5FA;
+}
+
+.vocational {
+  background: #FCECF3;
 }
 
 @media (max-width: 650px) {
@@ -87,26 +103,21 @@
   }
 
   .subject-card {
-    padding: 23px 21px;
-  }
-
-  .subject-heading {
-    gap: 14px;
-  }
-
-  .subject-icon {
-    width: 58px;
-    height: 58px;
-    font-size: 32px;
+    padding: 22px;
   }
 
   .subject-card h2 {
     font-size: 21px;
   }
 
-  .subject-card li,
-  .subject-card p {
+  .subject-card li {
     font-size: 16px;
+  }
+
+  .subject-icon {
+    width: 58px;
+    height: 58px;
+    font-size: 30px;
   }
 }
 </style>
@@ -115,152 +126,117 @@
 <body>
 
 <header class="site-header">
-<div class="container navbar">
-<a class="brand" href="index.html">
-<span class="brand-mark">✦</span>
-<span>TUTOR SALLY<small>LEARNING SPACE</small></span>
-</a>
-<nav class="nav-links">
-<a href="index.html">Home</a>
-<a href="group-a.html">Group A Classroom</a>
-</nav>
-</div>
+  <div class="container">
+    <h1>Tutor Sally Learning Space</h1>
+    <p>Every Learner Can Excel</p>
+  </div>
 </header>
 
-<main>
-<section class="section">
-<div class="container">
+<main class="container">
 
-<div class="breadcrumb">
-<a href="index.html">Home</a> /
-<a href="group-a.html">Group A</a> / Lessons and Notes
-</div>
+  <section class="page-intro">
+    <h1>Lessons and Notes</h1>
+    <p>Explore your subjects and the topics you will learn and revise.</p>
+  </section>
 
-<div class="classroom-welcome">
-<div class="classroom-label">GROUP A · GRADE 6A</div>
-<h1>Lessons and Notes</h1>
-<p>
-Welcome to your learning corner. Select a subject to explore
-lesson notes, explanations and important learning points.
-</p>
-</div>
+  <div class="subject-grid">
 
-<div class="section-heading">
-<span class="eyebrow">Explore your subjects</span>
-<h2>Our Learning Subjects</h2>
-<p>Explore the different subjects and the topics you will study.</p>
-</div>
+    <article class="subject-card mathematics">
+      <div class="subject-heading">
+        <div class="subject-icon">🔢</div>
+        <h2>Mathematics</h2>
+      </div>
+      <ul>
+        <li>Sets and Logic</li>
+        <li>Numbers and Numeration</li>
+        <li>Numbers and Operations</li>
+        <li>Measurement and Size</li>
+        <li>Geometry and Space</li>
+        <li>Graphs and Statistics</li>
+      </ul>
+    </article>
 
-<div class="subject-grid">
+    <article class="subject-card english">
+      <div class="subject-heading">
+        <div class="subject-icon">📖</div>
+        <h2>English Language</h2>
+      </div>
+      <ul>
+        <li>Grammar and Tenses</li>
+        <li>Comprehension</li>
+        <li>Composition and Letter Writing</li>
+        <li>Guided Writing</li>
+        <li>Reading Comprehension</li>
+        <li>Correcting a Text</li>
+        <li>Phonics and Pronunciation</li>
+      </ul>
+    </article>
 
-<article class="subject-card">
-<div class="subject-heading">
-<div class="subject-icon">🔢</div>
-<h2>Mathematics</h2>
-</div>
-<ul>
-<li>Sets and Logic</li>
-<li>Numbers and Numeration</li>
-<li>Numbers and Operations</li>
-<li>Measurement and Size</li>
-<li>Geometry and Space</li>
-<li>Graphs and Statistics</li>
-</ul>
-</article>
+    <article class="subject-card science">
+      <div class="subject-heading">
+        <div class="subject-icon">🔬</div>
+        <h2>Science and Technology</h2>
+      </div>
+      <ul>
+        <li>Health Education</li>
+        <li>Environmental Education</li>
+        <li>Techno Engineering</li>
+      </ul>
+    </article>
 
-<article class="subject-card">
-<div class="subject-heading">
-<div class="subject-icon">📖</div>
-<h2>English Language</h2>
-</div>
-<ul>
-<li>Grammar and Tenses</li>
-<li>Comprehension</li>
-<li>Composition and Letter Writing</li>
-<li>Guided Writing</li>
-<li>Reading Comprehension</li>
-<li>Correcting a Text</li>
-<li>Phonics and Pronunciation: odd sounds, diphthongs, triphthongs and tongue twisters</li>
-</ul>
-</article>
+    <article class="subject-card social-a">
+      <div class="subject-heading">
+        <div class="subject-icon">🌍</div>
+        <h2>Social Studies A</h2>
+      </div>
+      <ul>
+        <li>History</li>
+        <li>Geography</li>
+      </ul>
+    </article>
 
-<article class="subject-card">
-<div class="subject-heading">
-<div class="subject-icon">🔬</div>
-<h2>Science and Technology</h2>
-</div>
-<ul>
-<li>Health Education</li>
-<li>Environmental Education</li>
-<li>Techno Engineering</li>
-</ul>
-</article>
+    <article class="subject-card social-b">
+      <div class="subject-heading">
+        <div class="subject-icon">🤝</div>
+        <h2>Social Studies B</h2>
+      </div>
+      <ul>
+        <li>Citizenship</li>
+        <li>Moral Instruction</li>
+        <li>Civics</li>
+        <li>Human Rights</li>
+      </ul>
+    </article>
 
-<article class="subject-card">
-<div class="subject-heading">
-<div class="subject-icon">🌍</div>
-<h2>Social Studies</h2>
-</div>
+    <article class="subject-card ict">
+      <div class="subject-heading">
+        <div class="subject-icon">💻</div>
+        <h2>ICT</h2>
+      </div>
+      <ul>
+        <li>Information and Communication Technology</li>
+      </ul>
+    </article>
 
-<p class="subheading">Social Studies A</p>
-<ul>
-<li>History</li>
-<li>Geography</li>
-</ul>
+    <article class="subject-card vocational">
+      <div class="subject-heading">
+        <div class="subject-icon">🎨</div>
+        <h2>Vocational Studies</h2>
+      </div>
+      <ul>
+        <li>Arts and Crafts</li>
+        <li>Agro-pastoral</li>
+        <li>Home Economics</li>
+      </ul>
+    </article>
 
-<p class="subheading">Social Studies B</p>
-<ul>
-<li>Citizenship</li>
-<li>Moral Instruction</li>
-<li>Civics</li>
-<li>Human Rights</li>
-</ul>
-</article>
+  </div>
 
-<article class="subject-card">
-<div class="subject-heading">
-<div class="subject-icon">💻</div>
-<h2>ICT</h2>
-</div>
-<p>Information and Communication Technology.</p>
-</article>
+  <p>
+    <a href="group-a.html">← Back to Group A Classroom</a>
+  </p>
 
-<article class="subject-card">
-<div class="subject-heading">
-<div class="subject-icon">🎨</div>
-<h2>Vocational Studies</h2>
-</div>
-<ul>
-<li>Arts and Crafts</li>
-<li>Agro-pastoral</li>
-<li>Home Economics</li>
-</ul>
-</article>
-
-</div>
-
-<div class="notice">
-<strong>Learning reminder:</strong>
-Read your notes carefully, understand the examples and ask your teacher whenever you need help.
-</div>
-
-<p style="margin-top:26px">
-<a class="back-link" href="group-a.html">← Back to Grade 6A Classroom</a>
-</p>
-
-</div>
-</section>
 </main>
-
-<footer class="site-footer">
-<div class="container footer-inner">
-<div>
-<div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
-<div class="footer-note">Every Learner Can Excel.</div>
-</div>
-<div class="footer-note">GROUP A · Lessons and Notes</div>
-</div>
-</footer>
 
 </body>
 </html>
