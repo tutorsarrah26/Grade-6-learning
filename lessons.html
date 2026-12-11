@@ -6,38 +6,72 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>Lessons and Notes | Tutor Sally Learning Space</title>
-
 <link rel="stylesheet" href="assets/style.css">
 
 <style>
 .subject-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  gap: 25px;
   margin: 30px 0;
 }
 
 .subject-card {
-  border: 1px solid rgba(23, 54, 93, 0.10);
-  border-radius: 18px;
-  padding: 28px;
-  box-shadow: 0 5px 14px rgba(0,0,0,0.06);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 22px;
+  padding: 27px;
+  border: 1px solid rgba(23,54,93,0.10);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.07);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .subject-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 9px 20px rgba(0,0,0,0.10);
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.12);
+}
+
+.subject-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.subject-illustration {
+  width: 82px;
+  height: 82px;
+  border-radius: 21px;
+  background: rgba(255,255,255,0.75);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.subject-illustration svg {
+  width: 53px;
+  height: 53px;
 }
 
 .subject-card h2 {
   color: #17365D;
   font-size: 23px;
-  margin: 0 0 16px;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.subject-label {
+  display: inline-block;
+  margin-top: 7px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #536477;
+  text-transform: uppercase;
+  letter-spacing: 0.7px;
 }
 
 .subject-card ul {
-  padding-left: 22px;
+  padding-left: 23px;
   margin: 0;
 }
 
@@ -45,55 +79,28 @@
   color: #26384A;
   font-size: 17px;
   line-height: 1.8;
-  margin-bottom: 5px;
+  padding-left: 3px;
+  margin-bottom: 4px;
 }
 
-.subject-heading {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin-bottom: 15px;
+.subject-card li::marker {
+  color: #315C91;
 }
 
-.subject-icon {
-  width: 66px;
-  height: 66px;
-  border-radius: 15px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 34px;
-  flex-shrink: 0;
-  background: rgba(255,255,255,0.65);
+.mathematics { background: #EAF2FF; }
+.english { background: #FFF1E8; }
+.science { background: #EAF7EF; }
+.social-a { background: #F3EDFF; }
+.social-b { background: #FFF8DF; }
+.ict { background: #E8F5FA; }
+.vocational { background: #FCECF3; }
+
+.page-intro {
+  margin-bottom: 25px;
 }
 
-/* Individual subject colours */
-.mathematics {
-  background: #EAF2FF;
-}
-
-.english {
-  background: #FFF1E8;
-}
-
-.science {
-  background: #EAF7EF;
-}
-
-.social-a {
-  background: #F3EDFF;
-}
-
-.social-b {
-  background: #FFF8DF;
-}
-
-.ict {
-  background: #E8F5FA;
-}
-
-.vocational {
-  background: #FCECF3;
+.page-intro h1 {
+  color: #17365D;
 }
 
 @media (max-width: 650px) {
@@ -106,18 +113,22 @@
     padding: 22px;
   }
 
+  .subject-illustration {
+    width: 70px;
+    height: 70px;
+  }
+
+  .subject-illustration svg {
+    width: 45px;
+    height: 45px;
+  }
+
   .subject-card h2 {
     font-size: 21px;
   }
 
   .subject-card li {
     font-size: 16px;
-  }
-
-  .subject-icon {
-    width: 58px;
-    height: 58px;
-    font-size: 30px;
   }
 }
 </style>
@@ -134,107 +145,191 @@
 
 <main class="container">
 
-  <section class="page-intro">
-    <h1>Lessons and Notes</h1>
-    <p>Explore your subjects and the topics you will learn and revise.</p>
-  </section>
-
-  <div class="subject-grid">
-
-    <article class="subject-card mathematics">
-      <div class="subject-heading">
-        <div class="subject-icon">🔢</div>
-        <h2>Mathematics</h2>
-      </div>
-      <ul>
-        <li>Sets and Logic</li>
-        <li>Numbers and Numeration</li>
-        <li>Numbers and Operations</li>
-        <li>Measurement and Size</li>
-        <li>Geometry and Space</li>
-        <li>Graphs and Statistics</li>
-      </ul>
-    </article>
-
-    <article class="subject-card english">
-      <div class="subject-heading">
-        <div class="subject-icon">📖</div>
-        <h2>English Language</h2>
-      </div>
-      <ul>
-        <li>Grammar and Tenses</li>
-        <li>Comprehension</li>
-        <li>Composition and Letter Writing</li>
-        <li>Guided Writing</li>
-        <li>Reading Comprehension</li>
-        <li>Correcting a Text</li>
-        <li>Phonics and Pronunciation</li>
-      </ul>
-    </article>
-
-    <article class="subject-card science">
-      <div class="subject-heading">
-        <div class="subject-icon">🔬</div>
-        <h2>Science and Technology</h2>
-      </div>
-      <ul>
-        <li>Health Education</li>
-        <li>Environmental Education</li>
-        <li>Techno Engineering</li>
-      </ul>
-    </article>
-
-    <article class="subject-card social-a">
-      <div class="subject-heading">
-        <div class="subject-icon">🌍</div>
-        <h2>Social Studies A</h2>
-      </div>
-      <ul>
-        <li>History</li>
-        <li>Geography</li>
-      </ul>
-    </article>
-
-    <article class="subject-card social-b">
-      <div class="subject-heading">
-        <div class="subject-icon">🤝</div>
-        <h2>Social Studies B</h2>
-      </div>
-      <ul>
-        <li>Citizenship</li>
-        <li>Moral Instruction</li>
-        <li>Civics</li>
-        <li>Human Rights</li>
-      </ul>
-    </article>
-
-    <article class="subject-card ict">
-      <div class="subject-heading">
-        <div class="subject-icon">💻</div>
-        <h2>ICT</h2>
-      </div>
-      <ul>
-        <li>Information and Communication Technology</li>
-      </ul>
-    </article>
-
-    <article class="subject-card vocational">
-      <div class="subject-heading">
-        <div class="subject-icon">🎨</div>
-        <h2>Vocational Studies</h2>
-      </div>
-      <ul>
-        <li>Arts and Crafts</li>
-        <li>Agro-pastoral</li>
-        <li>Home Economics</li>
-      </ul>
-    </article>
-
-  </div>
-
+<section class="page-intro">
+  <h1>Lessons and Notes</h1>
   <p>
-    <a href="group-a.html">← Back to Group A Classroom</a>
+    Welcome to your learning corner! Explore the subjects,
+    discover their components and prepare to learn something new.
   </p>
+</section>
+
+<div class="subject-grid">
+
+  <!-- MATHEMATICS -->
+  <article class="subject-card mathematics">
+    <div class="subject-top">
+      <div class="subject-illustration">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#2862A3"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="12" y="7" width="40" height="50" rx="6"/>
+          <rect x="19" y="14" width="26" height="10" rx="2"/>
+          <path d="M21 33h4m-2-2v4M34 33h5M34 42h5M21 43h4m-2-2v4"/>
+          <circle cx="43" cy="47" r="2"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Mathematics</h2>
+        <span class="subject-label">Explore • Calculate • Solve</span>
+      </div>
+    </div>
+    <ul>
+      <li>Sets and Logic</li>
+      <li>Numbers and Numeration</li>
+      <li>Numbers and Operations</li>
+      <li>Measurement and Size</li>
+      <li>Geometry and Space</li>
+      <li>Graphs and Statistics</li>
+    </ul>
+  </article>
+
+  <!-- ENGLISH -->
+  <article class="subject-card english">
+    <div class="subject-top">
+      <div class="subject-illustration">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#C66B35"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 13c9-4 17-2 24 3v39c-7-5-15-7-24-3z"/>
+          <path d="M56 13c-9-4-17-2-24 3v39c7-5 15-7 24-3z"/>
+          <path d="M15 23c5-2 9-1 12 1M15 32c5-2 9-1 12 1M37 24c4-2 8-3 12-1M37 33c4-2 8-3 12-1"/>
+        </svg>
+      </div>
+      <div>
+        <h2>English Language</h2>
+        <span class="subject-label">Read • Write • Communicate</span>
+      </div>
+    </div>
+    <ul>
+      <li>Grammar and Tenses</li>
+      <li>Comprehension</li>
+      <li>Composition and Letter Writing</li>
+      <li>Guided Writing</li>
+      <li>Reading Comprehension</li>
+      <li>Correcting a Text</li>
+      <li>Phonics and Pronunciation</li>
+    </ul>
+  </article>
+
+  <!-- SCIENCE -->
+  <article class="subject-card science">
+    <div class="subject-top">
+      <div class="subject-illustration">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#32865A"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M24 8h16M28 8v18L14 48a5 5 0 0 0 4 8h28a5 5 0 0 0 4-8L36 26V8"/>
+          <path d="M20 43h24M25 36l3 3m11-6 3 3"/>
+          <circle cx="32" cy="47" r="2"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Science and Technology</h2>
+        <span class="subject-label">Discover • Investigate • Create</span>
+      </div>
+    </div>
+    <ul>
+      <li>Health Education</li>
+      <li>Environmental Education</li>
+      <li>Techno Engineering</li>
+    </ul>
+  </article>
+
+  <!-- SOCIAL STUDIES A -->
+  <article class="subject-card social-a">
+    <div class="subject-top">
+      <div class="subject-illustration">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#7651B5"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="32" cy="32" r="24"/>
+          <path d="M8 32h48M32 8c8 8 11 16 11 24S40 48 32 56M32 8c-8 8-11 16-11 24s3 16 11 24"/>
+          <path d="M13 19h38M13 45h38"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Social Studies A</h2>
+        <span class="subject-label">Understand our world</span>
+      </div>
+    </div>
+    <ul>
+      <li>History</li>
+      <li>Geography</li>
+    </ul>
+  </article>
+
+  <!-- SOCIAL STUDIES B -->
+  <article class="subject-card social-b">
+    <div class="subject-top">
+      <div class="subject-illustration">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#B38A24"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="32" cy="17" r="7"/>
+          <circle cx="15" cy="27" r="6"/>
+          <circle cx="49" cy="27" r="6"/>
+          <path d="M19 51v-5c0-8 6-13 13-13s13 5 13 13v5z"/>
+          <path d="M5 49v-4c0-6 4-10 10-10 3 0 5 1 7 3M59 49v-4c0-6-4-10-10-10-3 0-5 1-7 3"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Social Studies B</h2>
+        <span class="subject-label">Values • Rights • Citizenship</span>
+      </div>
+    </div>
+    <ul>
+      <li>Citizenship</li>
+      <li>Moral Instruction</li>
+      <li>Civics</li>
+      <li>Human Rights</li>
+    </ul>
+  </article>
+
+  <!-- ICT -->
+  <article class="subject-card ict">
+    <div class="subject-top">
+      <div class="subject-illustration">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#287C9C"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="7" y="9" width="50" height="34" rx="4"/>
+          <path d="M25 53h14M32 43v10M19 53h26"/>
+          <path d="m25 21-6 6 6 6m14-12 6 6-6 6m-3-13-7 15"/>
+        </svg>
+      </div>
+      <div>
+        <h2>ICT</h2>
+        <span class="subject-label">Technology • Digital Skills</span>
+      </div>
+    </div>
+    <ul>
+      <li>Information and Communication Technology</li>
+    </ul>
+  </article>
+
+  <!-- VOCATIONAL STUDIES -->
+  <article class="subject-card vocational">
+    <div class="subject-top">
+      <div class="subject-illustration">
+        <svg viewBox="0 0 64 64" fill="none" stroke="#B34D78"
+             stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13 48 43 18l8 8-30 30H13z"/>
+          <path d="m38 23 8 8M13 48l8 8M11 57h42"/>
+          <circle cx="18" cy="16" r="7"/>
+          <path d="M18 5v3m0 16v3M7 16h3m16 0h3"/>
+        </svg>
+      </div>
+      <div>
+        <h2>Vocational Studies</h2>
+        <span class="subject-label">Practical Skills • Creativity</span>
+      </div>
+    </div>
+    <ul>
+      <li>Arts and Crafts</li>
+      <li>Agro-pastoral</li>
+      <li>Home Economics</li>
+    </ul>
+  </article>
+
+</div>
+
+<p>
+  <a href="group-a.html">← Back to Group A Classroom</a>
+</p>
 
 </main>
 
