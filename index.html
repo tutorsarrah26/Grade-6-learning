@@ -23,8 +23,18 @@
       color: var(--brand-ink);
     }
 
-    .site-header {
+   .site-header {
       background: #102b55;
+      color: #ffffff;
+      border-bottom: 3px solid #ffcf4d;
+    }
+
+.site-header a {
+      color: #ffffff;
+    }
+
+.site-header .brand small {
+      color: #ffdb72;
     }
 
     .brand-mark {
@@ -35,6 +45,15 @@
     .nav-links {
       gap: 18px;
     }
+   .site-header .nav-links a {
+      color: #ffffff;
+      font-weight: 700;
+      opacity: 1;
+    }
+
+.site-header .nav-links a:hover {
+      color: #ffdb72;
+    } 
 
     .language-switch {
       display: flex;
@@ -45,15 +64,18 @@
       border-radius: 999px;
     }
 
-    .language-switch button {
-      border: 0;
-      background: transparent;
-      color: #dce8f8;
-      font-weight: 800;
-      padding: 7px 10px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 12px;
+    .site-header {
+      background: #102b55;
+      color: #ffffff;
+      border-bottom: 3px solid #ffcf4d;
+    }
+
+.site-header a {
+      color: #ffffff;
+    }
+
+.site-header .brand small {
+      color: #ffdb72;
     }
 
     .language-switch button.active {
@@ -678,9 +700,12 @@
 <body>
 
 <header class="site-header">
-  <div class="container navbar">
+  
+<div class="container navbar">
     <a class="brand" href="index.html" aria-label="Tutor Sally Learning Space home">
-      <span class="brand-mark">✦</span>
+      <img src="assets/Tutor Sally Learning Space logo.png"
+           alt="Tutor Sally Learning Space Logo"
+           style="width:90px;height:90px;object-fit:contain;flex-shrink:0;">
       <span>TUTOR SALLY<small>LEARNING SPACE</small></span>
     </a>
 
@@ -698,6 +723,7 @@
 </header>
 
 <main>
+
 
   <section class="home-hero">
     <div class="container home-hero-inner">
