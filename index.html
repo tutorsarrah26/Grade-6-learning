@@ -23,16 +23,50 @@
       color: var(--brand-ink);
     }
 
-   .site-header {
+ .site-header {
+      min-height: 110px;
+      height: auto;
+      padding: 10px 24px;
       background: #102b55;
       color: #ffffff;
       border-bottom: 3px solid #ffcf4d;
+      display: flex;
+      align-items: center;
     }
 
 .site-header a {
       color: #ffffff;
     }
+.site-header .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      width: 100%;
+    }
 
+.site-header .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+   .site-header .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+.site-header .nav-links a {
+      color: #ffffff;
+      font-weight: 700;
+      opacity: 1;
+    }
+
+.site-header .nav-links a:hover {
+      color: #ffdb72;
+    } 
 .site-header .brand small {
       color: #ffdb72;
     }
