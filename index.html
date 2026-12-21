@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,7 +23,7 @@
       color: var(--brand-ink);
     }
 
- .site-header {
+    .site-header {
       min-height: 110px;
       height: auto;
       padding: 10px 24px;
@@ -34,10 +34,11 @@
       align-items: center;
     }
 
-.site-header a {
+    .site-header a {
       color: #ffffff;
     }
-.site-header .navbar {
+
+    .site-header .navbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
@@ -45,29 +46,31 @@
       width: 100%;
     }
 
-.site-header .brand {
+    .site-header .brand {
       display: flex;
       align-items: center;
       gap: 12px;
       flex-shrink: 0;
     }
-   .site-header .nav-links {
+
+    .site-header .nav-links {
       display: flex;
       align-items: center;
       gap: 18px;
       flex-wrap: wrap;
     }
 
-.site-header .nav-links a {
+    .site-header .nav-links a {
       color: #ffffff;
       font-weight: 700;
       opacity: 1;
     }
 
-.site-header .nav-links a:hover {
+    .site-header .nav-links a:hover {
       color: #ffdb72;
-    } 
-.site-header .brand small {
+    }
+
+    .site-header .brand small {
       color: #ffdb72;
     }
 
@@ -79,34 +82,26 @@
     .nav-links {
       gap: 18px;
     }
-   .site-header .nav-links a {
-      color: #ffffff;
-      font-weight: 700;
-      opacity: 1;
+
+    .language-switch button {
+      background: #ffffff;
+      color: #102b55;
+      font-weight: 800;
+      border: 1px solid #ffcf4d;
     }
 
-.site-header .nav-links a:hover {
-      color: #ffdb72;
-    } 
-
-   .language-switch button {
-  background: #ffffff;
-  color: #102b55;
-  font-weight: 800;
-  border: 1px solid #ffcf4d;
-}
-
-.language-switch button.active {
-  background: #ffcf4d;
-  color: #102b55;
-}
+    .language-switch button.active {
+      background: #ffcf4d;
+      color: #102b55;
+    }
 
     .home-hero {
-  background: linear-gradient(125deg,#102b55 0%,#174b91 58%,#2468b8 100%);
-  color: #fff;
-  overflow: hidden;
-  position: relative;
-}
+      background: linear-gradient(125deg,#102b55 0%,#174b91 58%,#2468b8 100%);
+      color: #fff;
+      overflow: hidden;
+      position: relative;
+    }
+
     .home-hero:before {
       content: "";
       position: absolute;
@@ -277,7 +272,8 @@
       line-height: 1.7;
     }
 
-    /* Four programme cards: two columns on larger screens */
+    /* FOUR PROGRAMME CARDS */
+
     .learning-areas {
       display: grid;
       grid-template-columns: repeat(2,minmax(0,1fr));
@@ -378,6 +374,8 @@
       background: #fff5dc;
       color: #88651c;
     }
+
+    /* MEET TUTOR SALLY SECTION */
 
     .about-section {
       background: #edf4fc;
@@ -485,7 +483,7 @@
       margin: 0 0 13px;
     }
 
-    .about-copy>p {
+    .about-copy > p {
       color: #52647a;
       font-size: 15px;
       line-height: 1.8;
@@ -561,6 +559,167 @@
       font-weight: 700;
     }
 
+    /* ONLINE LESSONS AND TUTORING SECTION */
+
+    .online-tutoring-section {
+      background: #ffffff;
+      border-top: 1px solid #e1eaf5;
+      border-bottom: 1px solid #e1eaf5;
+    }
+
+    .online-tutoring-grid {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .online-tutoring-photo-card {
+      background: #ffffff;
+      padding: 12px;
+      border: 1px solid #dce6f1;
+      border-radius: 22px;
+      box-shadow: 0 16px 38px rgba(18,48,83,.12);
+    }
+
+    .online-tutoring-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+    }
+
+    .online-tutoring-copy h2 {
+      color: #153765;
+      font-size: clamp(28px,3.4vw,40px);
+      line-height: 1.16;
+      margin: 12px 0 16px;
+    }
+
+    .online-tutoring-copy > p {
+      color: #52647a;
+      font-size: 16px;
+      line-height: 1.8;
+      margin: 0 0 18px;
+    }
+
+    .online-tutoring-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .online-tutoring-list li {
+      background: #edf4ff;
+      border-left: 4px solid #e2b33d;
+      border-radius: 10px;
+      padding: 13px 15px;
+      color: #34506f;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .online-tutoring-note {
+      margin: 20px 0;
+      padding: 18px 20px;
+      background: #f7f9fd;
+      border: 1px solid #dce6f1;
+      border-radius: 14px;
+      color: #193c6d;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    .online-tutoring-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .online-tutoring-actions .home-btn.secondary {
+      color: #175bb0;
+      border: 1px solid #175bb0;
+      background: #ffffff;
+    }
+
+    /* TEACHER MENTORSHIP SECTION */
+
+    .teacher-mentorship-section {
+      background: #edf4fc;
+      border-top: 1px solid #e1eaf5;
+      border-bottom: 1px solid #e1eaf5;
+    }
+
+    .teacher-mentorship-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.05fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .teacher-mentorship-photo-card {
+      background: #ffffff;
+      padding: 12px;
+      border: 1px solid #dce6f1;
+      border-radius: 22px;
+      box-shadow: 0 16px 38px rgba(18,48,83,.12);
+    }
+
+    .teacher-mentorship-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+    }
+
+    .teacher-mentorship-copy h2 {
+      color: #153765;
+      font-size: clamp(28px,3.4vw,40px);
+      line-height: 1.16;
+      margin: 12px 0 16px;
+    }
+
+    .teacher-mentorship-copy > p {
+      color: #52647a;
+      font-size: 16px;
+      line-height: 1.8;
+      margin: 0 0 18px;
+    }
+
+    .teacher-mentorship-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .teacher-mentorship-list li {
+      background: #ffffff;
+      border-left: 4px solid #8064b5;
+      border-radius: 10px;
+      padding: 13px 15px;
+      color: #34506f;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .teacher-mentorship-note {
+      margin: 20px 0;
+      padding: 18px 20px;
+      background: #ffffff;
+      border: 1px solid #dce6f1;
+      border-radius: 14px;
+      color: #193c6d;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    /* CLOSING BAND AND FOOTER */
+
     .closing-band {
       background: #122f5a;
       color: #fff;
@@ -594,103 +753,8 @@
       color: #fff;
     }
 
-   /* ONLINE LESSONS AND TUTORING SECTION */
+    /* RESPONSIVE DESIGN */
 
-.online-tutoring-section {
-  background: #ffffff;
-  border-top: 1px solid #e1eaf5;
-  border-bottom: 1px solid #e1eaf5;
-}
-
-.online-tutoring-grid {
-  display: grid;
-  grid-template-columns: 1.05fr .95fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.online-tutoring-photo-card {
-  background: #ffffff;
-  padding: 12px;
-  border: 1px solid #dce6f1;
-  border-radius: 22px;
-  box-shadow: 0 16px 38px rgba(18,48,83,.12);
-}
-
-.online-tutoring-photo {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 15px;
-}
-
-.online-tutoring-copy h2 {
-  color: #153765;
-  font-size: clamp(28px,3.4vw,40px);
-  line-height: 1.16;
-  margin: 12px 0 16px;
-}
-
-.online-tutoring-copy > p {
-  color: #52647a;
-  font-size: 16px;
-  line-height: 1.8;
-  margin: 0 0 18px;
-}
-
-.online-tutoring-list {
-  list-style: none;
-  padding: 0;
-  margin: 20px 0;
-  display: grid;
-  gap: 12px;
-}
-
-.online-tutoring-list li {
-  background: #edf4ff;
-  border-left: 4px solid #e2b33d;
-  border-radius: 10px;
-  padding: 13px 15px;
-  color: #34506f;
-  font-size: 15px;
-  font-weight: 700;
-}
-
-.online-tutoring-note {
-  margin: 20px 0;
-  padding: 18px 20px;
-  background: #f7f9fd;
-  border: 1px solid #dce6f1;
-  border-radius: 14px;
-  color: #193c6d;
-  font-weight: 700;
-  line-height: 1.7;
-}
-
-.online-tutoring-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 22px;
-}
-
-.online-tutoring-actions .home-btn.secondary {
-  color: #175bb0;
-  border: 1px solid #175bb0;
-  background: #ffffff;
-}
-
-@media(max-width:900px) {
-  .online-tutoring-grid {
-    grid-template-columns: 1fr;
-    gap: 28px;
-  }
-
-  .online-tutoring-photo-card {
-    max-width: 680px;
-    margin: 0 auto;
-  }
- 
     @media(max-width:900px) {
       .home-hero-inner {
         grid-template-columns: 1fr;
@@ -726,6 +790,18 @@
 
       .about-mark {
         min-height: 170px;
+      }
+
+      .online-tutoring-grid,
+      .teacher-mentorship-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .online-tutoring-photo-card,
+      .teacher-mentorship-photo-card {
+        max-width: 680px;
+        margin: 0 auto;
       }
     }
 
@@ -814,8 +890,8 @@
 <body>
 
 <header class="site-header">
-  
-<div class="container navbar">
+
+  <div class="container navbar">
     <a class="brand" href="index.html" aria-label="Tutor Sally Learning Space home">
       <img src="assets/Tutor Sally Learning Space Logo.png"
            alt="Tutor Sally Learning Space Logo"
@@ -825,6 +901,8 @@
 
     <nav class="nav-links" aria-label="Main navigation">
       <a href="#learning-areas" data-en="Learning Areas" data-fr="Nos espaces d’apprentissage">Learning Areas</a>
+      <a href="#online-tutoring" data-en="Online Lessons" data-fr="Cours en ligne">Online Lessons</a>
+      <a href="#teacher-mentorship" data-en="Teacher Mentorship" data-fr="Mentorat des enseignants">Teacher Mentorship</a>
       <a href="#meet-sally" data-en="Meet Tutor Sally" data-fr="Rencontrer Tutor Sally">Meet Tutor Sally</a>
       <a class="nav-cta" href="learning-groups.html" data-en="Grade 6 Revision Hub →" data-fr="Espace de révision 6e année →">Grade 6 Revision Hub →</a>
 
@@ -837,7 +915,6 @@
 </header>
 
 <main>
-
 
   <section class="home-hero">
     <div class="container home-hero-inner">
@@ -961,87 +1038,150 @@
       </div>
     </div>
   </section>
-<section class="home-section online-tutoring-section" id="online-tutoring">
-  <div class="container online-tutoring-grid">
 
-    <div class="online-tutoring-photo-card">
-      <img
-        class="online-tutoring-photo"
-      src="assets/tutor sally one to one  tutoring.png"
-        alt="An African learner attending an online lesson with Tutor Sally">
-    </div>
+  <!-- ONLINE LESSONS AND TUTORING -->
 
-    <div class="online-tutoring-copy">
+  <section class="home-section online-tutoring-section" id="online-tutoring">
+    <div class="container online-tutoring-grid">
 
-      <span class="eyebrow"
-        data-en="LEARN FROM ANYWHERE"
-        data-fr="APPRENEZ OÙ QUE VOUS SOYEZ">
-        LEARN FROM ANYWHERE
-      </span>
-
-      <h2
-        data-en="Online Lessons & Tutoring"
-        data-fr="Cours et tutorat en ligne">
-        Online Lessons &amp; Tutoring
-      </h2>
-
-      <p
-        data-en="Quality learning can reach you wherever you are. Through Tutor Sally Learning Space, African learners can access supportive, interactive online lessons, while African educators can share their expertise with learners near and far."
-        data-fr="Un apprentissage de qualité est accessible où que vous soyez. Grâce à Tutor Sally Learning Space, les apprenants africains peuvent suivre des cours en ligne interactifs et bénéficier d’un accompagnement, tandis que les éducateurs africains partagent leur expertise avec des apprenants proches ou éloignés.">
-        Quality learning can reach you wherever you are. Through Tutor Sally Learning Space, African learners can access supportive, interactive online lessons, while African educators can share their expertise with learners near and far.
-      </p>
-
-      <ul class="online-tutoring-list">
-        <li
-          data-en="Primary learning support and revision"
-          data-fr="Accompagnement scolaire et révisions au primaire">
-          Primary learning support and revision
-        </li>
-
-        <li
-          data-en="English lessons for different learning levels"
-          data-fr="Cours d’anglais adaptés à différents niveaux">
-          English lessons for different learning levels
-        </li>
-
-        <li
-          data-en="Interactive lessons and personalised guidance"
-          data-fr="Cours interactifs et accompagnement personnalisé">
-          Interactive lessons and personalised guidance
-        </li>
-
-        <li
-          data-en="Flexible online learning from home"
-          data-fr="Apprentissage en ligne flexible depuis la maison">
-          Flexible online learning from home
-        </li>
-      </ul>
-
-      <div class="online-tutoring-note"
-        data-en="From Cameroon to the world: African educators can teach online, and African learners can excel."
-        data-fr="Du Cameroun au monde : les éducateurs africains peuvent enseigner en ligne et les apprenants africains peuvent exceller.">
-        From Cameroon to the world: African educators can teach online, and African learners can excel.
+      <div class="online-tutoring-photo-card">
+        <img
+          class="online-tutoring-photo"
+          src="assets/tutor sally one to one  tutoring.png"
+          alt="An African learner attending an online lesson with Tutor Sally">
       </div>
 
-      <div class="online-tutoring-actions">
-        <a class="home-btn primary"
-          href="#meet-sally"
-          data-en="Meet Tutor Sally →"
-          data-fr="Rencontrez Tutor Sally →">
-          Meet Tutor Sally →
-        </a>
+      <div class="online-tutoring-copy">
 
-        <a class="home-btn secondary"
-          href="#learning-areas"
-          data-en="Explore Our Programmes"
-          data-fr="Découvrir nos programmes">
-          Explore Our Programmes
-        </a>
+        <span class="eyebrow"
+          data-en="LEARN FROM ANYWHERE"
+          data-fr="APPRENEZ OÙ QUE VOUS SOYEZ">
+          LEARN FROM ANYWHERE
+        </span>
+
+        <h2
+          data-en="Online Lessons & Tutoring"
+          data-fr="Cours et tutorat en ligne">
+          Online Lessons &amp; Tutoring
+        </h2>
+
+        <p
+          data-en="Quality learning can reach you wherever you are. Through Tutor Sally Learning Space, African learners can access supportive, interactive online lessons, while African educators can share their expertise with learners near and far."
+          data-fr="Un apprentissage de qualité est accessible où que vous soyez. Grâce à Tutor Sally Learning Space, les apprenants africains peuvent suivre des cours en ligne interactifs et bénéficier d’un accompagnement, tandis que les éducateurs africains partagent leur expertise avec des apprenants proches ou éloignés.">
+          Quality learning can reach you wherever you are. Through Tutor Sally Learning Space, African learners can access supportive, interactive online lessons, while African educators can share their expertise with learners near and far.
+        </p>
+
+        <ul class="online-tutoring-list">
+          <li data-en="Primary learning support and revision" data-fr="Accompagnement scolaire et révisions au primaire">Primary learning support and revision</li>
+          <li data-en="English lessons for different learning levels" data-fr="Cours d’anglais adaptés à différents niveaux">English lessons for different learning levels</li>
+          <li data-en="Interactive lessons and personalised guidance" data-fr="Cours interactifs et accompagnement personnalisé">Interactive lessons and personalised guidance</li>
+          <li data-en="Flexible online learning from home" data-fr="Apprentissage en ligne flexible depuis la maison">Flexible online learning from home</li>
+        </ul>
+
+        <div class="online-tutoring-note"
+          data-en="From Cameroon to the world: African educators can teach online, and African learners can excel."
+          data-fr="Du Cameroun au monde : les éducateurs africains peuvent enseigner en ligne et les apprenants africains peuvent exceller.">
+          From Cameroon to the world: African educators can teach online, and African learners can excel.
+        </div>
+
+        <div class="online-tutoring-actions">
+          <a class="home-btn primary"
+            href="#meet-sally"
+            data-en="Meet Tutor Sally →"
+            data-fr="Rencontrez Tutor Sally →">
+            Meet Tutor Sally →
+          </a>
+
+          <a class="home-btn secondary"
+            href="#learning-areas"
+            data-en="Explore Our Programmes"
+            data-fr="Découvrir nos programmes">
+            Explore Our Programmes
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TEACHER MENTORSHIP AND PROFESSIONAL DEVELOPMENT -->
+
+  <section class="home-section teacher-mentorship-section" id="teacher-mentorship">
+    <div class="container teacher-mentorship-grid">
+
+      <div class="teacher-mentorship-photo-card">
+        <img
+          class="teacher-mentorship-photo"
+          src="assets/tutor sally teachers mentorship pic.png"
+          alt="Teachers participating in professional development and mentorship">
       </div>
 
+      <div class="teacher-mentorship-copy">
+
+        <span class="eyebrow"
+          data-en="GROW PROFESSIONALLY"
+          data-fr="DÉVELOPPEZ VOTRE CARRIÈRE">
+          GROW PROFESSIONALLY
+        </span>
+
+        <h2
+          data-en="Teacher Mentorship & Professional Development"
+          data-fr="Mentorat des enseignants et développement professionnel">
+          Teacher Mentorship &amp; Professional Development
+        </h2>
+
+        <p
+          data-en="Teaching is a journey of continuous learning and growth. Tutor Sally Learning Space aims to support teachers and educators as they strengthen their professional knowledge, improve classroom practice and discover new ways to inspire learners."
+          data-fr="L’enseignement est un parcours d’apprentissage et de développement continus. Tutor Sally Learning Space souhaite accompagner les enseignants et les éducateurs dans le renforcement de leurs connaissances professionnelles, l’amélioration de leurs pratiques pédagogiques et la découverte de nouvelles façons d’inspirer les apprenants.">
+          Teaching is a journey of continuous learning and growth. Tutor Sally Learning Space aims to support teachers and educators as they strengthen their professional knowledge, improve classroom practice and discover new ways to inspire learners.
+        </p>
+
+        <ul class="teacher-mentorship-list">
+
+          <li
+            data-en="Teacher mentorship and professional coaching"
+            data-fr="Mentorat et accompagnement professionnel des enseignants">
+            Teacher mentorship and professional coaching
+          </li>
+
+          <li
+            data-en="Curriculum development and implementation"
+            data-fr="Élaboration et mise en œuvre des programmes scolaires">
+            Curriculum development and implementation
+          </li>
+
+          <li
+            data-en="Competency-Based Approach (CBA) teaching and assessment"
+            data-fr="Enseignement et évaluation selon l’approche par compétences">
+            Competency-Based Approach (CBA) teaching and assessment
+          </li>
+
+          <li
+            data-en="Professional growth and effective teaching practices"
+            data-fr="Développement professionnel et pratiques pédagogiques efficaces">
+            Professional growth and effective teaching practices
+          </li>
+
+        </ul>
+
+        <div class="teacher-mentorship-note"
+          data-en="Our vision is to empower teachers to grow professionally, teach confidently and make a lasting difference in the lives of learners."
+          data-fr="Notre vision est de donner aux enseignants les moyens de se développer professionnellement, d’enseigner avec confiance et de faire une différence durable dans la vie des apprenants.">
+          Our vision is to empower teachers to grow professionally, teach confidently and make a lasting difference in the lives of learners.
+        </div>
+
+        <span class="status-label soon"
+          data-en="Professional development programmes coming soon"
+          data-fr="Programmes de développement professionnel bientôt disponibles">
+          Professional development programmes coming soon
+        </span>
+
+      </div>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- MEET TUTOR SALLY -->
+
   <section class="home-section about-section" id="meet-sally">
     <div class="container about-grid">
 
@@ -1145,3 +1285,4 @@
 
 </body>
 </html>
+'''
