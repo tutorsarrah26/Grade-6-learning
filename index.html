@@ -594,6 +594,103 @@
       color: #fff;
     }
 
+   /* ONLINE LESSONS AND TUTORING SECTION */
+
+.online-tutoring-section {
+  background: #ffffff;
+  border-top: 1px solid #e1eaf5;
+  border-bottom: 1px solid #e1eaf5;
+}
+
+.online-tutoring-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.online-tutoring-photo-card {
+  background: #ffffff;
+  padding: 12px;
+  border: 1px solid #dce6f1;
+  border-radius: 22px;
+  box-shadow: 0 16px 38px rgba(18,48,83,.12);
+}
+
+.online-tutoring-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+}
+
+.online-tutoring-copy h2 {
+  color: #153765;
+  font-size: clamp(28px,3.4vw,40px);
+  line-height: 1.16;
+  margin: 12px 0 16px;
+}
+
+.online-tutoring-copy > p {
+  color: #52647a;
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+
+.online-tutoring-list {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  display: grid;
+  gap: 12px;
+}
+
+.online-tutoring-list li {
+  background: #edf4ff;
+  border-left: 4px solid #e2b33d;
+  border-radius: 10px;
+  padding: 13px 15px;
+  color: #34506f;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.online-tutoring-note {
+  margin: 20px 0;
+  padding: 18px 20px;
+  background: #f7f9fd;
+  border: 1px solid #dce6f1;
+  border-radius: 14px;
+  color: #193c6d;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.online-tutoring-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.online-tutoring-actions .home-btn.secondary {
+  color: #175bb0;
+  border: 1px solid #175bb0;
+  background: #ffffff;
+}
+
+@media(max-width:900px) {
+  .online-tutoring-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .online-tutoring-photo-card {
+    max-width: 680px;
+    margin: 0 auto;
+  }
+ 
     @media(max-width:900px) {
       .home-hero-inner {
         grid-template-columns: 1fr;
@@ -864,7 +961,87 @@
       </div>
     </div>
   </section>
+<section class="home-section online-tutoring-section" id="online-tutoring">
+  <div class="container online-tutoring-grid">
 
+    <div class="online-tutoring-photo-card">
+      <img
+        class="online-tutoring-photo"
+        src="assets/tutor sally one to one tutoring.png"
+        alt="An African learner attending an online lesson with Tutor Sally">
+    </div>
+
+    <div class="online-tutoring-copy">
+
+      <span class="eyebrow"
+        data-en="LEARN FROM ANYWHERE"
+        data-fr="APPRENEZ OÙ QUE VOUS SOYEZ">
+        LEARN FROM ANYWHERE
+      </span>
+
+      <h2
+        data-en="Online Lessons & Tutoring"
+        data-fr="Cours et tutorat en ligne">
+        Online Lessons &amp; Tutoring
+      </h2>
+
+      <p
+        data-en="Quality learning can reach you wherever you are. Through Tutor Sally Learning Space, African learners can access supportive, interactive online lessons, while African educators can share their expertise with learners near and far."
+        data-fr="Un apprentissage de qualité est accessible où que vous soyez. Grâce à Tutor Sally Learning Space, les apprenants africains peuvent suivre des cours en ligne interactifs et bénéficier d’un accompagnement, tandis que les éducateurs africains partagent leur expertise avec des apprenants proches ou éloignés.">
+        Quality learning can reach you wherever you are. Through Tutor Sally Learning Space, African learners can access supportive, interactive online lessons, while African educators can share their expertise with learners near and far.
+      </p>
+
+      <ul class="online-tutoring-list">
+        <li
+          data-en="Primary learning support and revision"
+          data-fr="Accompagnement scolaire et révisions au primaire">
+          Primary learning support and revision
+        </li>
+
+        <li
+          data-en="English lessons for different learning levels"
+          data-fr="Cours d’anglais adaptés à différents niveaux">
+          English lessons for different learning levels
+        </li>
+
+        <li
+          data-en="Interactive lessons and personalised guidance"
+          data-fr="Cours interactifs et accompagnement personnalisé">
+          Interactive lessons and personalised guidance
+        </li>
+
+        <li
+          data-en="Flexible online learning from home"
+          data-fr="Apprentissage en ligne flexible depuis la maison">
+          Flexible online learning from home
+        </li>
+      </ul>
+
+      <div class="online-tutoring-note"
+        data-en="From Cameroon to the world: African educators can teach online, and African learners can excel."
+        data-fr="Du Cameroun au monde : les éducateurs africains peuvent enseigner en ligne et les apprenants africains peuvent exceller.">
+        From Cameroon to the world: African educators can teach online, and African learners can excel.
+      </div>
+
+      <div class="online-tutoring-actions">
+        <a class="home-btn primary"
+          href="#meet-sally"
+          data-en="Meet Tutor Sally →"
+          data-fr="Rencontrez Tutor Sally →">
+          Meet Tutor Sally →
+        </a>
+
+        <a class="home-btn secondary"
+          href="#learning-areas"
+          data-en="Explore Our Programmes"
+          data-fr="Découvrir nos programmes">
+          Explore Our Programmes
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
   <section class="home-section about-section" id="meet-sally">
     <div class="container about-grid">
 
