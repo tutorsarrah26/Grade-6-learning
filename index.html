@@ -1047,22 +1047,23 @@ grid-template-columns: 1fr 1fr;
   margin: 35px 0 15px;
 }
 
+
 /* FOUR LEARNING HUB PROGRAMME ROWS */
 
 .programme-list {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  gap: 22px;
   margin: 30px auto;
   max-width: 1100px;
 }
 
 .programme-row {
   display: grid;
- grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  align-items: center;
-  gap: 28px;
-  padding: 20px;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  gap: 0;
+  padding: 12px;
   background: #ffffff;
   border: 1px solid #dce6f1;
   border-left: 6px solid #1458b8;
@@ -1070,6 +1071,7 @@ grid-template-columns: 1fr 1fr;
   box-shadow: 0 8px 24px rgba(18, 48, 83, 0.08);
   text-decoration: none;
   color: inherit;
+  overflow: hidden;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -1081,33 +1083,42 @@ grid-template-columns: 1fr 1fr;
 .programme-image {
   display: block;
   width: 100%;
-  height: 180px;
+  height: 210px;
   object-fit: cover;
   object-position: center;
-  border-radius: 13px;
+  border-radius: 12px;
+}
+
+.programme-content {
+  background: #ffffff;
+  padding: 18px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }
 
 .programme-content h3 {
   color: #102f60;
-  font-size: 23px;
-  line-height: 1.3;
-  margin: 8px 0 12px;
+  font-size: 24px;
+  line-height: 1.35;
+  margin: 10px 0 12px;
 }
 
 .programme-content p {
-  color: #52647a;
-  font-size: 15px;
+  color: #344b65;
+  font-size: 17px;
   line-height: 1.75;
   margin: 0 0 14px;
 }
 
 .programme-label {
   display: inline-block;
+  align-self: flex-start;
   background: #edf4ff;
   color: #1458b8;
-  padding: 6px 11px;
+  padding: 7px 12px;
   border-radius: 20px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.5px;
 }
@@ -1120,7 +1131,7 @@ grid-template-columns: 1fr 1fr;
 .programme-link {
   display: inline-block;
   color: #1458b8;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   margin-top: 5px;
 }
@@ -1133,16 +1144,24 @@ grid-template-columns: 1fr 1fr;
 @media (max-width: 700px) {
   .programme-row {
     grid-template-columns: 1fr;
-    gap: 18px;
-    padding: 15px;
+    gap: 0;
+    padding: 10px;
   }
 
   .programme-image {
-    height: 210px;
+    height: 190px;
+  }
+
+  .programme-content {
+    padding: 20px 12px;
   }
 
   .programme-content h3 {
     font-size: 21px;
+  }
+
+  .programme-content p {
+    font-size: 16px;
   }
 }
 
