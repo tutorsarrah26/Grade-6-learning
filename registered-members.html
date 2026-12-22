@@ -113,20 +113,26 @@
   margin: 0;
 }
 
+/* LARGE AND PROMINENT STATUS LABELS */
 .member-status {
   display: inline-block;
   align-self: flex-start;
-  background: #e8f5ec;
-  color: #226b3b;
-  padding: 7px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 700;
+  background: #dff4e5;
+  color: #17632f;
+  padding: 11px 20px;
+  border-radius: 30px;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  border: 1px solid #a8dbb7;
+  margin-top: 5px;
 }
 
 .member-status.soon {
-  background: #fff4dc;
-  color: #805c16;
+  background: #fff0c7;
+  color: #805500;
+  border: 1px solid #f0d17a;
 }
 
 .member-button {
@@ -181,6 +187,11 @@
 
   .members-label {
     letter-spacing: 2px;
+  }
+
+  .member-status {
+    font-size: 16px;
+    padding: 10px 17px;
   }
 }
 </style>
@@ -287,7 +298,7 @@
         <li>Primary school subject support</li>
       </ul>
 
-      <span class="member-status soon">Coming soon</span>
+      <span class="member-status soon">Coming Soon</span>
 
       <span class="member-button disabled">
         Learning Hub coming soon
@@ -315,7 +326,7 @@
         <li>Advanced English</li>
       </ul>
 
-      <span class="member-status soon">Coming soon</span>
+      <span class="member-status soon">Coming Soon</span>
 
       <span class="member-button disabled">
         English Hub coming soon
