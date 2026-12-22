@@ -35,9 +35,11 @@
 
 .members-label {
   color: #ffcf4d;
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 2px;
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
 }
 
 .members-grid {
