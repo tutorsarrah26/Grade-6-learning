@@ -19,6 +19,12 @@
   margin-bottom: 38px;
 }
 
+.members-welcome h1 {
+  color: #ffffff;
+  font-size: clamp(30px, 5vw, 42px);
+  margin: 12px 0;
+}
+
 .members-label {
   color: #ffcf4d;
   font-size: clamp(30px, 4vw, 38px);
@@ -27,9 +33,7 @@
   margin-bottom: 15px;
   text-transform: uppercase;
 }
-.section-heading h2 {
-  font-size: clamp(30px, 4vw, 38px);
-}
+
 .members-welcome p {
   color: #ffffff;
   font-size: 18px;
@@ -38,13 +42,8 @@
   margin: 0 auto;
 }
 
-.members-label {
-  color: #ffcf4d;
-  font-size: 23px;
-  font-weight: 900;
-  letter-spacing: 3px;
-  margin-bottom: 15px;
-  text-transform: uppercase;
+.section-heading h2 {
+  font-size: clamp(30px, 4vw, 38px);
 }
 
 .members-grid {
@@ -100,6 +99,12 @@
   font-size: 16px;
   line-height: 1.65;
   margin: 0;
+}
+
+.member-card ul {
+  padding-left: 20px;
+  color: #526174;
+  line-height: 1.8;
 }
 
 .member-status {
@@ -190,20 +195,24 @@
 <div class="container">
 
   <div class="members-welcome">
-    <div class="members-label">TUTOR SALLY LEARNING SPACE</div>
 
-    <h1>Welcome, Registered Members!</h1>
+    <div class="members-label">REGISTERED MEMBERS</div>
+
+    <h1>Welcome to Your Learning Space!</h1>
 
     <p>
       Explore our learning groups and discover the learning
       opportunities available at Tutor Sally Learning Space.
       Choose the group that corresponds to your registration.
     </p>
+
   </div>
 
   <div class="section-heading">
     <span class="eyebrow">OUR LEARNING GROUPS</span>
+
     <h2>Choose Your Learning Group</h2>
+
     <p>
       Each group has its own learning programme, activities
       and educational resources.
@@ -214,6 +223,7 @@
 
     <!-- GROUP A -->
     <article class="member-card">
+
       <div class="member-icon">🎓</div>
 
       <div class="member-group">GROUP A</div>
@@ -236,10 +246,12 @@
       <a class="member-button" href="learning-groups.html">
         Enter Group A →
       </a>
+
     </article>
 
     <!-- GROUP B -->
     <article class="member-card">
+
       <div class="member-icon">📚</div>
 
       <div class="member-group">GROUP B</div>
@@ -262,10 +274,12 @@
       <span class="member-button disabled">
         Learning Hub coming soon
       </span>
+
     </article>
 
     <!-- GROUP C -->
     <article class="member-card">
+
       <div class="member-icon">🌍</div>
 
       <div class="member-group">GROUP C</div>
@@ -288,6 +302,7 @@
       <span class="member-button disabled">
         English Hub coming soon
       </span>
+
     </article>
 
   </div>
@@ -311,6 +326,7 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
+
     <div>
       <div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
       <div class="footer-note">Every Learner Can Excel.</div>
@@ -319,6 +335,7 @@
     <div class="footer-note">
       REGISTERED MEMBERS · LEARNING GROUPS
     </div>
+
   </div>
 </footer>
 
