@@ -19,10 +19,13 @@
   margin-bottom: 38px;
 }
 
-.members-welcome h1 {
-  color: #ffffff;
-  font-size: clamp(30px, 5vw, 42px);
-  margin: 12px 0;
+.members-label {
+  color: #ffcf4d;
+  font-size: clamp(30px, 4vw, 38px);
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
 }
 
 .members-welcome p {
@@ -35,7 +38,7 @@
 
 .members-label {
   color: #ffcf4d;
-  font-size: 50px;
+  font-size: 23px;
   font-weight: 900;
   letter-spacing: 3px;
   margin-bottom: 15px;
