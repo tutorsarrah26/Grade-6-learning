@@ -163,7 +163,7 @@
 }
 
 /* TABLETS AND SMALLER SCREENS */
-@media (max-width: 850px) {
+@media (max-width: 650px) {
   .members-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
