@@ -1,0 +1,1183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Book a trial lesson or regular online lesson with Tutor Sally Learning Space.">
+<title>Book a Lesson | Tutor Sally Learning Space</title>
+
+<style>
+:root {
+  --navy: #102b55;
+  --blue: #174b91;
+  --gold: #ffcf4d;
+  --green: #218747;
+  --green-pale: #eaf7ee;
+  --ink: #17243a;
+  --muted: #5c6c80;
+  --red: #c62828;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f8fd;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+a { text-decoration: none; }
+
+.site-header {
+  background: var(--navy);
+  color: white;
+  border-bottom: 4px solid var(--gold);
+  padding: 14px 20px;
+}
+
+.header-inner {
+  max-width: 1120px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  font-weight: 900;
+  font-size: 19px;
+}
+
+.brand img {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+}
+
+.brand small {
+  display: block;
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.home-link {
+  color: white;
+  font-weight: 700;
+}
+
+.language-switch button {
+  border: 1px solid var(--gold);
+  background: white;
+  color: var(--navy);
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.language-switch button.active {
+  background: var(--gold);
+}
+
+.container {
+  width: min(1120px, calc(100% - 32px));
+  margin: auto;
+}
+
+.page-intro {
+  text-align: center;
+  padding: 48px 0 30px;
+}
+
+.eyebrow {
+  color: var(--blue);
+  font-weight: 900;
+  letter-spacing: 1.5px;
+  font-size: 12px;
+}
+
+.page-intro h1 {
+  color: var(--navy);
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  margin: 12px 0;
+}
+
+.page-intro p {
+  color: var(--muted);
+  max-width: 720px;
+  margin: auto;
+}
+
+/* MAIN BOOKING CHOICES */
+
+.booking-choices {
+  display: grid;
+  gap: 24px;
+  margin: 20px auto 45px;
+}
+
+.choice-card {
+  border-radius: 23px;
+  padding: 30px;
+  color: white;
+  display: grid;
+  grid-template-columns: 90px 1fr auto;
+  align-items: center;
+  gap: 22px;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  font: inherit;
+  transition: .2s ease;
+  box-shadow: 0 12px 28px rgba(20,45,80,.13);
+}
+
+.choice-card:hover {
+  transform: translateY(-3px);
+}
+
+.choice-card.trial {
+  background: linear-gradient(125deg, #176b3b, #299653);
+  border: 3px solid #bce9c8;
+}
+
+.choice-card.regular {
+  background: linear-gradient(125deg, #102b55, #2468b8);
+  border: 3px solid var(--gold);
+}
+
+.choice-icon {
+  font-size: 58px;
+  text-align: center;
+}
+
+.choice-card h2 {
+  color: white;
+  font-size: clamp(23px, 3vw, 32px);
+  margin: 0 0 7px;
+}
+
+.choice-card p {
+  color: white;
+  margin: 0 0 8px;
+}
+
+.choice-price {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 900;
+  background: rgba(255,255,255,.16);
+  padding: 6px 13px;
+  border-radius: 9px;
+}
+
+.choice-action {
+  background: white;
+  color: var(--navy);
+  border-radius: 11px;
+  padding: 14px 19px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+/* BOOKING PANELS */
+
+.booking-panel {
+  display: none;
+  background: white;
+  border-radius: 22px;
+  padding: 30px;
+  margin: 0 auto 45px;
+  box-shadow: 0 12px 35px rgba(20,45,80,.09);
+  scroll-margin-top: 20px;
+}
+
+.booking-panel.visible {
+  display: block;
+  animation: appear .25s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.trial-panel { border-top: 7px solid var(--green); }
+.regular-panel { border-top: 7px solid var(--blue); }
+
+.panel-heading {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.panel-heading h2 {
+  color: var(--navy);
+  font-size: clamp(25px, 3vw, 34px);
+  margin: 5px 0;
+}
+
+.panel-heading p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.trial-panel .panel-heading h2 { color: var(--green); }
+
+.notice {
+  border-radius: 12px;
+  padding: 15px 18px;
+  margin: 18px 0;
+  font-weight: 700;
+}
+
+.trial-notice {
+  background: var(--green-pale);
+  color: #176b3b;
+  border-left: 5px solid var(--green);
+}
+
+.payment-notice {
+  background: #edf4ff;
+  color: #174b91;
+  border-left: 5px solid #2468b8;
+}
+
+.programme-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 20px 0 25px;
+}
+
+.programme-option {
+  display: block;
+  cursor: pointer;
+}
+
+.programme-option input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.programme-option span {
+  display: block;
+  height: 100%;
+  background: #f5f8fd;
+  border: 2px solid #dce6f1;
+  border-radius: 13px;
+  padding: 18px;
+  font-weight: 800;
+  color: var(--navy);
+  text-align: center;
+}
+
+.programme-option input:checked + span {
+  background: #eaf2ff;
+  border-color: var(--blue);
+  box-shadow: 0 0 0 2px rgba(23,75,145,.12);
+}
+
+.programme-option input:focus-visible + span {
+  outline: 3px solid var(--gold);
+}
+
+.programme-option small {
+  display: block;
+  color: var(--muted);
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.form-card {
+  border: 1px solid #dce6f1;
+  border-radius: 17px;
+  padding: 22px;
+  margin: 22px 0;
+  background: #fbfcff;
+}
+
+.form-card h3 {
+  color: var(--navy);
+  margin: 0 0 18px;
+  font-size: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.field.full { grid-column: 1 / -1; }
+
+.field label {
+  color: #263d5b;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #cbd7e6;
+  border-radius: 9px;
+  font: inherit;
+  color: var(--ink);
+  background: white;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid #8ab7ee;
+  border-color: var(--blue);
+}
+
+.field textarea {
+  min-height: 95px;
+  resize: vertical;
+}
+
+/* PACKAGE OPTIONS */
+
+.package-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+}
+
+.package-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  border: 2px solid #dce6f1;
+  background: white;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.package-option:has(input:checked) {
+  border-color: var(--blue);
+  background: #edf4ff;
+}
+
+.package-option input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--blue);
+  flex-shrink: 0;
+}
+
+.package-details {
+  flex: 1;
+  color: var(--navy);
+  font-weight: 800;
+}
+
+.package-details small {
+  display: block;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.package-price {
+  color: var(--blue);
+  font-size: 17px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.package-option.payg {
+  border-color: #e7aaaa;
+  background: #fff5f5;
+}
+
+.package-option.payg:has(input:checked) {
+  border-color: var(--red);
+  background: #ffe8e8;
+}
+
+.package-option.payg .package-details,
+.package-option.payg .package-price {
+  color: var(--red);
+}
+
+/* PAYMENT INFORMATION */
+
+.payment-methods {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 14px 0;
+}
+
+.payment-method {
+  background: #eaf2ff;
+  border: 1px solid #b9d2f2;
+  color: #1458b8;
+  padding: 11px 16px;
+  border-radius: 10px;
+  font-weight: 900;
+}
+
+.transaction-note {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* SUBMIT BUTTONS */
+
+.submit-button {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 12px;
+  padding: 17px 20px;
+  color: white;
+  font-size: 17px;
+  font-weight: 900;
+  cursor: pointer;
+  margin-top: 22px;
+  transition: .2s ease;
+}
+
+.submit-button:hover { filter: brightness(1.08); }
+
+.trial-submit { background: var(--green); }
+.regular-submit { background: var(--blue); }
+
+.back-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--blue);
+  font-weight: 800;
+  cursor: pointer;
+  background: none;
+  border: 0;
+  font-size: 14px;
+}
+
+.site-footer {
+  background: #0c203d;
+  color: white;
+  text-align: center;
+  padding: 27px 15px;
+  margin-top: 50px;
+}
+
+.site-footer strong { color: var(--gold); }
+
+@media (max-width: 750px) {
+  .choice-card {
+    grid-template-columns: 65px 1fr;
+    padding: 22px;
+  }
+
+  .choice-icon { font-size: 43px; }
+
+  .choice-action {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+
+  .programme-options { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 560px) {
+  .form-grid,
+  .package-list {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-panel { padding: 19px; }
+  .form-card { padding: 16px; }
+  .brand { font-size: 16px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img src="assets/Tutor Sally Learning Space Logo.png"
+           alt="Tutor Sally Learning Space logo">
+      <span>TUTOR SALLY<small>LEARNING SPACE</small></span>
+    </a>
+
+    <div class="header-actions">
+      <a href="index.html" class="home-link"
+         data-en="← Back to Home"
+         data-fr="← Retour à l’accueil">← Back to Home</a>
+
+      <div class="language-switch">
+        <button type="button" id="lang-en" class="active">EN</button>
+        <button type="button" id="lang-fr">FR</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+
+  <section class="page-intro">
+    <span class="eyebrow"
+      data-en="WELCOME TO TUTOR SALLY LEARNING SPACE"
+      data-fr="BIENVENUE CHEZ TUTOR SALLY LEARNING SPACE">
+      WELCOME TO TUTOR SALLY LEARNING SPACE
+    </span>
+
+    <h1 data-en="Let's Begin Your Learning Journey!"
+        data-fr="Commençons votre parcours d’apprentissage !">
+      Let's Begin Your Learning Journey!
+    </h1>
+
+    <p data-en="Choose the booking option that suits your learning needs. Complete the appropriate form and send your request directly to Tutor Sally through WhatsApp."
+       data-fr="Choisissez l’option de réservation qui correspond à vos besoins. Remplissez le formulaire approprié et envoyez votre demande directement à Tutor Sally par WhatsApp.">
+      Choose the booking option that suits your learning needs. Complete the appropriate form and send your request directly to Tutor Sally through WhatsApp.
+    </p>
+  </section>
+
+  <!-- TWO MAIN BOOKING CHOICES -->
+
+  <section class="booking-choices">
+
+    <button type="button" class="choice-card trial"
+            onclick="showPanel('trial-panel')">
+      <span class="choice-icon">🌱</span>
+      <span>
+        <h2 data-en="BOOK A TRIAL LESSON"
+            data-fr="RÉSERVER UNE SÉANCE D’ESSAI">BOOK A TRIAL LESSON</h2>
+        <p data-en="New learners can begin with one introductory session."
+           data-fr="Les nouveaux apprenants peuvent commencer par une séance de découverte.">
+          New learners can begin with one introductory session.
+        </p>
+        <span class="choice-price"
+          data-en="30 minutes • 1,000 FCFA"
+          data-fr="30 minutes • 1 000 FCFA">
+          30 minutes • 1,000 FCFA
+        </span>
+      </span>
+      <span class="choice-action"
+        data-en="BOOK TRIAL →"
+        data-fr="RÉSERVER L’ESSAI →">BOOK TRIAL →</span>
+    </button>
+
+    <button type="button" class="choice-card regular"
+            onclick="showPanel('regular-panel')">
+      <span class="choice-icon">📘</span>
+      <span>
+        <h2 data-en="BOOK A REGULAR LESSON"
+            data-fr="RÉSERVER UN COURS RÉGULIER">BOOK A REGULAR LESSON</h2>
+        <p data-en="Choose your programme and select a suitable learning package."
+           data-fr="Choisissez votre programme et sélectionnez une formule adaptée.">
+          Choose your programme and select a suitable learning package.
+        </p>
+        <span class="choice-price"
+          data-en="50-minute lessons • Flexible packages"
+          data-fr="Cours de 50 minutes • Formules flexibles">
+          50-minute lessons • Flexible packages
+        </span>
+      </span>
+      <span class="choice-action"
+        data-en="BOOK A LESSON →"
+        data-fr="RÉSERVER UN COURS →">BOOK A LESSON →</span>
+    </button>
+
+  </section>
+
+  <!-- TRIAL BOOKING SECTION -->
+
+  <section class="booking-panel trial-panel" id="trial-panel">
+
+    <div class="panel-heading">
+      <span class="eyebrow" style="color:#218747"
+        data-en="FOR NEW LEARNERS"
+        data-fr="POUR LES NOUVEAUX APPRENANTS">FOR NEW LEARNERS</span>
+
+      <h2 data-en="Book Your Trial Lesson"
+          data-fr="Réservez votre séance d’essai">Book Your Trial Lesson</h2>
+
+      <p data-en="A first opportunity to meet your educator and experience a lesson."
+         data-fr="Une première occasion de rencontrer votre enseignante et de découvrir un cours.">
+        A first opportunity to meet your educator and experience a lesson.
+      </p>
+    </div>
+
+    <div class="notice trial-notice"
+      data-en="Each learner is entitled to only ONE trial lesson. The 30-minute trial lesson costs 1,000 FCFA. Payment is required before the session."
+      data-fr="Chaque apprenant a droit à UNE seule séance d’essai. La séance de 30 minutes coûte 1 000 FCFA. Le paiement est requis avant la séance.">
+      Each learner is entitled to only ONE trial lesson. The 30-minute trial lesson costs 1,000 FCFA. Payment is required before the session.
+    </div>
+
+    <form class="booking-form" data-booking-type="trial">
+
+      <div class="form-card">
+        <h3 data-en="Choose Your Programme"
+            data-fr="Choisissez votre programme">Choose Your Programme</h3>
+
+        <div class="field">
+          <label for="trial-programme"
+            data-en="Learning programme"
+            data-fr="Programme d’apprentissage">Learning programme</label>
+
+          <select id="trial-programme" name="programme" required>
+            <option value="">-- Select a programme --</option>
+            <option value="Grade 6 Revision">Grade 6 Revision</option>
+            <option value="Primary 1–5 Learning Support">Primary 1–5 Learning Support</option>
+            <option value="Online English Programme">Online English Programme</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3 data-en="Parent and Learner Details"
+            data-fr="Informations sur le parent et l’apprenant">Parent and Learner Details</h3>
+
+        <div class="form-grid">
+          <div class="field">
+            <label data-en="Parent / Guardian's Name"
+                   data-fr="Nom du parent / tuteur">Parent / Guardian's Name</label>
+            <input name="parent" required placeholder="Enter parent or guardian's name">
+          </div>
+
+          <div class="field">
+            <label data-en="Learner's Name"
+                   data-fr="Nom de l’apprenant">Learner's Name</label>
+            <input name="learner" required placeholder="Enter learner's name">
+          </div>
+
+          <div class="field">
+            <label data-en="Learner's Class / Level"
+                   data-fr="Classe / Niveau de l’apprenant">Learner's Class / Level</label>
+            <input name="level" required placeholder="e.g. Class 6">
+          </div>
+
+          <div class="field">
+            <label data-en="Parent's WhatsApp Number"
+                   data-fr="Numéro WhatsApp du parent">Parent's WhatsApp Number</label>
+            <input name="phone" type="tel" required placeholder="Enter WhatsApp number">
+          </div>
+
+          <div class="field">
+            <label data-en="Preferred Days"
+                   data-fr="Jours préférés">Preferred Days</label>
+            <input name="days" required placeholder="e.g. Monday and Wednesday">
+          </div>
+
+          <div class="field">
+            <label data-en="Preferred Time"
+                   data-fr="Heure préférée">Preferred Time</label>
+            <input name="time" required placeholder="e.g. 4:00 pm">
+          </div>
+
+          <div class="field full">
+            <label data-en="Additional Information (Optional)"
+                   data-fr="Informations complémentaires (facultatif)">Additional Information (Optional)</label>
+            <textarea name="message" placeholder="Tell us anything else we should know."></textarea>
+          </div>
+        </div>
+      </div>
+
+      <button class="submit-button trial-submit" type="submit"
+        data-en="SEND TRIAL BOOKING REQUEST ON WHATSAPP →"
+        data-fr="ENVOYER LA DEMANDE D’ESSAI SUR WHATSAPP →">
+        SEND TRIAL BOOKING REQUEST ON WHATSAPP →
+      </button>
+    </form>
+
+    <button type="button" class="back-link" onclick="hidePanels()"
+      data-en="↑ Back to booking choices"
+      data-fr="↑ Retour aux options de réservation">↑ Back to booking choices</button>
+  </section>
+
+  <!-- REGULAR BOOKING SECTION -->
+
+  <section class="booking-panel regular-panel" id="regular-panel">
+
+    <div class="panel-heading">
+      <span class="eyebrow"
+        data-en="CONTINUE YOUR LEARNING JOURNEY"
+        data-fr="POURSUIVEZ VOTRE PARCOURS D’APPRENTISSAGE">
+        CONTINUE YOUR LEARNING JOURNEY
+      </span>
+
+      <h2 data-en="Book a Regular Lesson"
+          data-fr="Réservez un cours régulier">Book a Regular Lesson</h2>
+
+      <p data-en="Select your learning programme below. Each programme has its own booking form."
+         data-fr="Sélectionnez votre programme ci-dessous. Chaque programme possède son propre formulaire de réservation.">
+        Select your learning programme below. Each programme has its own booking form.
+      </p>
+    </div>
+
+    <div class="programme-options">
+      <label class="programme-option">
+        <input type="radio" name="regular-programme" value="grade6" onchange="showRegularForm('grade6')">
+        <span>🎓 Grade 6 Revision Hub
+          <small>Examination preparation</small>
+        </span>
+      </label>
+
+      <label class="programme-option">
+        <input type="radio" name="regular-programme" value="primary" onchange="showRegularForm('primary')">
+        <span>📚 Primary 1–5 Learning Support
+          <small>Primary school support</small>
+        </span>
+      </label>
+
+      <label class="programme-option">
+        <input type="radio" name="regular-programme" value="english" onchange="showRegularForm('english')">
+        <span>🌍 Online English Programme
+          <small>Beginner, intermediate and advanced</small>
+        </span>
+      </label>
+    </div>
+
+    <div class="notice payment-notice"
+      data-en="All regular lessons last 50 minutes. Choose ONE package only. Displayed prices apply to all three programmes."
+      data-fr="Tous les cours réguliers durent 50 minutes. Choisissez UNE seule formule. Les prix affichés s’appliquent aux trois programmes.">
+      All regular lessons last 50 minutes. Choose ONE package only. Displayed prices apply to all three programmes.
+    </div>
+
+    <!-- GRADE 6 FORM -->
+
+    <form class="booking-form regular-form" id="form-grade6"
+          data-programme="Grade 6 Revision Hub" style="display:none;">
+
+      <div class="form-card">
+        <h3>🎓 Grade 6 Revision Hub – Booking Form</h3>
+        <div class="form-grid">
+          <div class="field">
+            <label>Parent / Guardian's Name</label>
+            <input name="parent" required placeholder="Parent's full name">
+          </div>
+          <div class="field">
+            <label>Learner's Name</label>
+            <input name="learner" required placeholder="Learner's full name">
+          </div>
+          <div class="field">
+            <label>Class / Level</label>
+            <input name="level" required placeholder="e.g. Class 6">
+          </div>
+          <div class="field">
+            <label>Parent's WhatsApp Number</label>
+            <input name="phone" type="tel" required placeholder="WhatsApp number">
+          </div>
+          <div class="field">
+            <label>Preferred Days</label>
+            <input name="days" required placeholder="e.g. Monday and Wednesday">
+          </div>
+          <div class="field">
+            <label>Preferred Time</label>
+            <input name="time" required placeholder="e.g. 4:00 pm">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Choose ONE Learning Package</h3>
+        <div class="package-list">
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Once a week – 4 sessions/month – 10,000 FCFA">
+            <span class="package-details">Once a week<small>4 sessions per month</small></span>
+            <span class="package-price">10,000 FCFA</span>
+          </label>
+
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Twice a week – 8 sessions/month – 15,000 FCFA">
+            <span class="package-details">Twice a week<small>8 sessions per month</small></span>
+            <span class="package-price">15,000 FCFA</span>
+          </label>
+
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Three times a week – 12 sessions/month – 24,000 FCFA">
+            <span class="package-details">Three times a week<small>12 sessions per month</small></span>
+            <span class="package-price">24,000 FCFA</span>
+          </label>
+
+          <label class="package-option payg">
+            <input type="checkbox" name="package" value="Pay As You Go – One individual lesson – 2,500 FCFA">
+            <span class="package-details">Pay As You Go<small>One individual lesson</small></span>
+            <span class="package-price">2,500 FCFA</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Payment Information</h3>
+        <div class="payment-methods">
+          <span class="payment-method">📱 MTN Mobile Money (MoMo)</span>
+          <span class="payment-method">📱 Orange Money</span>
+        </div>
+        <p>Payment details will be provided directly by Tutor Sally after your booking request.</p>
+        <p class="transaction-note">Displayed prices do not include Mobile Money or Orange Money transaction charges. Applicable charges are paid by the parent. Registration and learning access are confirmed after payment verification.</p>
+        <div class="field">
+          <label>Additional Information (Optional)</label>
+          <textarea name="message" placeholder="Any additional information?"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-button regular-submit">SEND GRADE 6 BOOKING REQUEST ON WHATSAPP →</button>
+    </form>
+
+    <!-- PRIMARY 1–5 FORM -->
+
+    <form class="booking-form regular-form" id="form-primary"
+          data-programme="Primary 1–5 Learning Support" style="display:none;">
+
+      <div class="form-card">
+        <h3>📚 Primary 1–5 Learning Support – Booking Form</h3>
+        <div class="form-grid">
+          <div class="field">
+            <label>Parent / Guardian's Name</label>
+            <input name="parent" required placeholder="Parent's full name">
+          </div>
+          <div class="field">
+            <label>Learner's Name</label>
+            <input name="learner" required placeholder="Learner's full name">
+          </div>
+          <div class="field">
+            <label>Class / Level</label>
+            <input name="level" required placeholder="e.g. Class 3">
+          </div>
+          <div class="field">
+            <label>Parent's WhatsApp Number</label>
+            <input name="phone" type="tel" required placeholder="WhatsApp number">
+          </div>
+          <div class="field">
+            <label>Preferred Days</label>
+            <input name="days" required placeholder="e.g. Tuesday and Thursday">
+          </div>
+          <div class="field">
+            <label>Preferred Time</label>
+            <input name="time" required placeholder="e.g. 4:00 pm">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Choose ONE Learning Package</h3>
+        <div class="package-list">
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Once a week – 4 sessions/month – 10,000 FCFA">
+            <span class="package-details">Once a week<small>4 sessions per month</small></span>
+            <span class="package-price">10,000 FCFA</span>
+          </label>
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Twice a week – 8 sessions/month – 15,000 FCFA">
+            <span class="package-details">Twice a week<small>8 sessions per month</small></span>
+            <span class="package-price">15,000 FCFA</span>
+          </label>
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Three times a week – 12 sessions/month – 24,000 FCFA">
+            <span class="package-details">Three times a week<small>12 sessions per month</small></span>
+            <span class="package-price">24,000 FCFA</span>
+          </label>
+          <label class="package-option payg">
+            <input type="checkbox" name="package" value="Pay As You Go – One individual lesson – 2,500 FCFA">
+            <span class="package-details">Pay As You Go<small>One individual lesson</small></span>
+            <span class="package-price">2,500 FCFA</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Payment Information</h3>
+        <div class="payment-methods">
+          <span class="payment-method">📱 MTN Mobile Money (MoMo)</span>
+          <span class="payment-method">📱 Orange Money</span>
+        </div>
+        <p>Payment details will be provided directly by Tutor Sally after your booking request.</p>
+        <p class="transaction-note">Displayed prices do not include Mobile Money or Orange Money transaction charges. Applicable charges are paid by the parent. Registration and learning access are confirmed after payment verification.</p>
+        <div class="field">
+          <label>Additional Information (Optional)</label>
+          <textarea name="message" placeholder="Any additional information?"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-button regular-submit">SEND PRIMARY LEARNING SUPPORT REQUEST ON WHATSAPP →</button>
+    </form>
+
+    <!-- ENGLISH FORM -->
+
+    <form class="booking-form regular-form" id="form-english"
+          data-programme="Online English Programme" style="display:none;">
+
+      <div class="form-card">
+        <h3>🌍 Online English Programme – Booking Form</h3>
+        <div class="form-grid">
+          <div class="field">
+            <label>Parent / Guardian's Name (if learner is a child)</label>
+            <input name="parent" placeholder="Parent or guardian's name">
+          </div>
+          <div class="field">
+            <label>Learner's Name</label>
+            <input name="learner" required placeholder="Learner's full name">
+          </div>
+          <div class="field">
+            <label>Learner's Age / Level</label>
+            <input name="level" required placeholder="e.g. Adult / Beginner">
+          </div>
+          <div class="field">
+            <label>Parent's / Learner's WhatsApp Number</label>
+            <input name="phone" type="tel" required placeholder="WhatsApp number">
+          </div>
+          <div class="field">
+            <label>Preferred Days</label>
+            <input name="days" required placeholder="e.g. Monday and Wednesday">
+          </div>
+          <div class="field">
+            <label>Preferred Time</label>
+            <input name="time" required placeholder="e.g. 5:00 pm">
+          </div>
+          <div class="field full">
+            <label>English Learning Level</label>
+            <select name="english_level" required>
+              <option value="">Select your level</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Choose ONE Learning Package</h3>
+        <div class="package-list">
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Once a week – 4 sessions/month – 10,000 FCFA">
+            <span class="package-details">Once a week<small>4 sessions per month</small></span>
+            <span class="package-price">10,000 FCFA</span>
+          </label>
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Twice a week – 8 sessions/month – 15,000 FCFA">
+            <span class="package-details">Twice a week<small>8 sessions per month</small></span>
+            <span class="package-price">15,000 FCFA</span>
+          </label>
+          <label class="package-option">
+            <input type="checkbox" name="package" value="Three times a week – 12 sessions/month – 24,000 FCFA">
+            <span class="package-details">Three times a week<small>12 sessions per month</small></span>
+            <span class="package-price">24,000 FCFA</span>
+          </label>
+          <label class="package-option payg">
+            <input type="checkbox" name="package" value="Pay As You Go – One individual lesson – 2,500 FCFA">
+            <span class="package-details">Pay As You Go<small>One individual lesson</small></span>
+            <span class="package-price">2,500 FCFA</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Payment Information</h3>
+        <div class="payment-methods">
+          <span class="payment-method">📱 MTN Mobile Money (MoMo)</span>
+          <span class="payment-method">📱 Orange Money</span>
+        </div>
+        <p>Payment details will be provided directly by Tutor Sally after your booking request.</p>
+        <p class="transaction-note">Displayed prices do not include Mobile Money or Orange Money transaction charges. Applicable charges are paid by the parent. Registration and learning access are confirmed after payment verification.</p>
+        <div class="field">
+          <label>Additional Information (Optional)</label>
+          <textarea name="message" placeholder="Any additional information?"></textarea>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-button regular-submit">SEND ENGLISH BOOKING REQUEST ON WHATSAPP →</button>
+    </form>
+
+    <button type="button" class="back-link" onclick="hidePanels()">
+      ↑ Back to booking choices
+    </button>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <strong>TUTOR SALLY LEARNING SPACE</strong>
+  <p>Every Learner Can Excel.</p>
+  <p>Online Learning • Primary Support • English Programmes</p>
+</footer>
+
+<script>
+const whatsappNumber = "237693714090";
+
+function showPanel(panelId) {
+  document.querySelectorAll(".booking-panel").forEach(panel => {
+    panel.classList.remove("visible");
+  });
+
+  document.getElementById(panelId).classList.add("visible");
+
+  if (panelId === "regular-panel") {
+    document.querySelectorAll(".regular-form").forEach(form => {
+      form.style.display = "none";
+    });
+    document.querySelectorAll('input[name="regular-programme"]').forEach(input => {
+      input.checked = false;
+    });
+  }
+
+  document.getElementById(panelId).scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+function hidePanels() {
+  document.querySelectorAll(".booking-panel").forEach(panel => {
+    panel.classList.remove("visible");
+  });
+
+  document.querySelector(".booking-choices").scrollIntoView({
+    behavior: "smooth",
+    block: "center"
+  });
+}
+
+function showRegularForm(programme) {
+  document.querySelectorAll(".regular-form").forEach(form => {
+    form.style.display = "none";
+  });
+
+  const selectedForm = document.getElementById("form-" + programme);
+  selectedForm.style.display = "block";
+
+  selectedForm.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
+  });
+}
+
+/* Only one package may be selected at a time. */
+
+document.querySelectorAll(".regular-form").forEach(form => {
+  const packageBoxes = form.querySelectorAll('input[name="package"]');
+
+  packageBoxes.forEach(box => {
+    box.addEventListener("change", () => {
+      if (box.checked) {
+        packageBoxes.forEach(otherBox => {
+          if (otherBox !== box) otherBox.checked = false;
+        });
+      }
+    });
+  });
+});
+
+/* Send booking request to WhatsApp. */
+
+document.querySelectorAll(".booking-form").forEach(form => {
+  form.addEventListener("submit", function(event) {
+    event.preventDefault();
+
+    const formData = new FormData(form);
+    const type = form.dataset.bookingType;
+    let message = "";
+
+    if (type === "trial") {
+      message += "TRIAL LESSON BOOKING REQUEST\n\n";
+      message += "Programme: " + formData.get("programme") + "\n";
+      message += "Trial duration: 30 minutes\n";
+      message += "Trial fee: 1,000 FCFA\n";
+      message += "Parent / Guardian: " + formData.get("parent") + "\n";
+      message += "Learner: " + formData.get("learner") + "\n";
+      message += "Class / Level: " + formData.get("level") + "\n";
+      message += "Parent's WhatsApp: " + formData.get("phone") + "\n";
+      message += "Preferred days: " + formData.get("days") + "\n";
+      message += "Preferred time: " + formData.get("time") + "\n";
+      message += "Additional information: " + (formData.get("message") || "None") + "\n\n";
+      message += "Please provide the payment details and confirm availability.";
+    } else {
+      const packageChoice = form.querySelector('input[name="package"]:checked');
+
+      if (!packageChoice) {
+        alert("Please select one learning package before submitting.");
+        return;
+      }
+
+      message += "REGULAR LESSON BOOKING REQUEST\n\n";
+      message += "Programme: " + form.dataset.programme + "\n";
+      message += "Lesson duration: 50 minutes\n";
+      message += "Parent / Guardian: " + (formData.get("parent") || "Not provided") + "\n";
+      message += "Learner: " + formData.get("learner") + "\n";
+      message += "Class / Level: " + formData.get("level") + "\n";
+
+      if (formData.get("english_level")) {
+        message += "English level: " + formData.get("english_level") + "\n";
+      }
+
+      message += "WhatsApp number: " + formData.get("phone") + "\n";
+      message += "Preferred days: " + formData.get("days") + "\n";
+      message += "Preferred time: " + formData.get("time") + "\n";
+      message += "Selected package: " + packageChoice.value + "\n";
+      message += "Additional information: " + (formData.get("message") || "None") + "\n\n";
+      message += "Please provide payment details and confirm the next steps.";
+    }
+
+    message += "\n\nThank you. I look forward to learning with Tutor Sally!";
+
+    const whatsappURL =
+      "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message);
+
+    window.open(whatsappURL, "_blank");
+  });
+});
+
+/* English and French language switch. */
+
+const languageButtons = {
+  en: document.getElementById("lang-en"),
+  fr: document.getElementById("lang-fr")
+};
+
+function setLanguage(language) {
+  document.documentElement.lang = language;
+
+  document.querySelectorAll("[data-en][data-fr]").forEach(element => {
+    element.textContent = element.getAttribute("data-" + language);
+  });
+
+  Object.entries(languageButtons).forEach(([key, button]) => {
+    const active = key === language;
+    button.classList.toggle("active", active);
+    button.setAttribute("aria-pressed", String(active));
+  });
+}
+
+languageButtons.en.addEventListener("click", () => setLanguage("en"));
+languageButtons.fr.addEventListener("click", () => setLanguage("fr"));
+</script>
+
+</body>
+</html>
