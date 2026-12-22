@@ -35,7 +35,7 @@
 
 .members-label {
   color: #ffcf4d;
-  font-size: 23px;
+  font-size: 50px;
   font-weight: 900;
   letter-spacing: 3px;
   margin-bottom: 15px;
