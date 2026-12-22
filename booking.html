@@ -1153,7 +1153,16 @@ document.querySelectorAll(".booking-form").forEach(form => {
     window.open(whatsappURL, "_blank");
   });
 });
+/* Open the requested booking panel when arriving from the homepage. */
 
+window.addEventListener("DOMContentLoaded", () => {
+  const requestedPanel = window.location.hash.replace("#", "");
+
+  if (requestedPanel === "trial-panel" ||
+      requestedPanel === "regular-panel") {
+    showPanel(requestedPanel);
+  }
+});
 /* English and French language switch. */
 
 const languageButtons = {
