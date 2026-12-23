@@ -1056,15 +1056,25 @@ grid-template-columns: 1fr 1fr;
   max-width: 1100px;
 }
 
-.programme-row {
+
+/* FOUR HUBS - TWO-COLUMN CARD LAYOUT */
+
+.programme-list {
   display: grid;
-grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  margin: 30px auto;
+  max-width: 1100px;
+}
+
+.programme-row {
+  display: flex;
+  flex-direction: column;
   align-items: stretch;
-  gap: 0;
-  padding: 12px;
+  padding: 14px;
   background: #ffffff;
   border: 1px solid #dce6f1;
-  border-left: 6px solid #1458b8;
+  border-top: 6px solid #1458b8;
   border-radius: 18px;
   box-shadow: 0 8px 24px rgba(18, 48, 83, 0.08);
   text-decoration: none;
@@ -1080,32 +1090,32 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
 
 .programme-image {
   display: block;
-  width: 240px;
+  width: 100%;
   max-width: 100%;
-  height: auto;
-  object-fit: contain;
+  height: 210px;
+  object-fit: cover;
   border-radius: 12px;
 }
 
 .programme-content {
   background: #ffffff;
-  padding: 18px 24px;
+  padding: 18px 10px 12px;
   display: flex;
   flex-direction: column;
-  justify-content: center;
+  flex: 1;
 }
 
 .programme-content h3 {
   color: #102f60;
-  font-size: 24px;
+  font-size: 21px;
   line-height: 1.35;
   margin: 10px 0 12px;
 }
 
 .programme-content p {
   color: #344b65;
-  font-size: 17px;
-  line-height: 1.75;
+  font-size: 15px;
+  line-height: 1.65;
   margin: 0 0 14px;
 }
 
@@ -1129,9 +1139,10 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
 .programme-link {
   display: inline-block;
   color: #1458b8;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 800;
-  margin-top: 5px;
+  margin-top: auto;
+  padding-top: 10px;
 }
 
 .programme-row:focus-visible {
@@ -1139,26 +1150,30 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
   outline-offset: 4px;
 }
 
+/* MOBILE LAYOUT */
+
 @media (max-width: 700px) {
-  .programme-row {
+  .programme-list {
     grid-template-columns: 1fr;
-    gap: 0;
-    padding: 10px;
+    gap: 22px;
+  }
+
+  .programme-image {
+    height: 200px;
   }
 
   .programme-content {
-    padding: 20px 12px;
+    padding: 18px 10px 12px;
   }
 
   .programme-content h3 {
-    font-size: 21px;
+    font-size: 20px;
   }
 
   .programme-content p {
-    font-size: 16px;
+    font-size: 15px;
   }
 }
-
 </style>
 </head>
 
@@ -1367,9 +1382,9 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
       </h3>
 
       <p
-        data-en="A focused learning programme for Grade 6 learners preparing for the First School Leaving Certificate, Government Common Entrance and Form One entrance examinations."
-        data-fr="Un programme d’apprentissage ciblé pour les élèves de 6e année préparant le FSLC, le concours d’entrée en 6e et les examens d’entrée en première année du secondaire.">
-        A focused learning programme for Grade 6 learners preparing for the First School Leaving Certificate, Government Common Entrance and Form One entrance examinations.
+        data-en="Focused revision, guided practice and examination preparation to help Grade 6 learners build confidence and excel in their final examinations."
+        data-fr="Des révisions ciblées, des exercices pratiques et une préparation aux examens pour aider les élèves de 6e année à renforcer leur confiance et à réussir leurs examens de fin de cycle.">
+        Focused revision, guided practice and examination preparation to help Grade 6 learners build confidence and excel in their final examinations.
       </p>
 
       <span class="programme-link"
@@ -1401,9 +1416,9 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
       </h3>
 
       <p
-        data-en="Supportive and engaging learning activities for younger primary learners, including lessons, exercises, revision and guided practice across primary school subjects."
-        data-fr="Des activités d’apprentissage motivantes pour les jeunes élèves du primaire, comprenant des leçons, des exercices, des révisions et un accompagnement dans les différentes matières.">
-        Supportive and engaging learning activities for younger primary learners, including lessons, exercises, revision and guided practice across primary school subjects.
+        data-en="Personalised learning support designed to strengthen foundational skills, improve understanding and help young learners progress confidently across primary school subjects."
+        data-fr="Un accompagnement personnalisé visant à renforcer les compétences fondamentales, améliorer la compréhension et aider les jeunes élèves à progresser avec confiance dans les différentes matières du primaire.">
+        Personalised learning support designed to strengthen foundational skills, improve understanding and help young learners progress confidently across primary school subjects.
       </p>
 
       <span class="programme-link"
@@ -1415,7 +1430,7 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
   </a>
 
   <!-- HUB 3: ONLINE ENGLISH -->
- <div class="programme-row">
+  <div class="programme-row">
     <img
       class="programme-image"
       src="assets/hub-03-tutor-sally-teaching-english-online.png"
@@ -1423,9 +1438,9 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
 
     <div class="programme-content">
       <span class="programme-label"
-        data-en="HUB 3 · COMING SOON"
-        data-fr="ESPACE 3 · BIENTÔT DISPONIBLE">
-        HUB 3 · COMING SOON
+        data-en="HUB 3 · AVAILABLE"
+        data-fr="ESPACE 3 · DISPONIBLE">
+        HUB 3 · AVAILABLE
       </span>
 
       <h3
@@ -1435,15 +1450,15 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
       </h3>
 
       <p
-        data-en="Online English lessons designed to develop communication, listening, speaking, reading and writing skills for learners at beginner, intermediate and advanced levels."
-        data-fr="Des cours d’anglais en ligne conçus pour développer les compétences en communication, compréhension orale, expression orale, lecture et écriture, aux niveaux débutant, intermédiaire et avancé.">
-        Online English lessons designed to develop communication, listening, speaking, reading and writing skills for learners at beginner, intermediate and advanced levels.
+        data-en="Interactive online English lessons designed to develop speaking, listening, reading and writing skills while building confidence in everyday communication. Available to interested learners; lesson arrangements can be discussed upon enquiry."
+        data-fr="Des cours interactifs d’anglais en ligne visant à développer les compétences orales, auditives, écrites et de lecture tout en renforçant la confiance dans la communication quotidienne. Les apprenants intéressés peuvent nous contacter pour discuter des modalités des cours.">
+        Interactive online English lessons designed to develop speaking, listening, reading and writing skills while building confidence in everyday communication. Available to interested learners; lesson arrangements can be discussed upon enquiry.
       </p>
 
       <span class="programme-link"
-        data-en="English Learning Space Coming Soon"
-        data-fr="Espace d’anglais bientôt disponible">
-        English Learning Space Coming Soon
+        data-en="Enquire About English Lessons →"
+        data-fr="Se renseigner sur les cours d’anglais →">
+        Enquire About English Lessons →
       </span>
     </div>
   </div>
@@ -1469,9 +1484,9 @@ grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
       </h3>
 
       <p
-        data-en="A professional development programme designed to support teachers through mentorship, curriculum development, teaching practice and continuous professional growth."
-        data-fr="Un programme de développement professionnel destiné à accompagner les enseignants grâce au mentorat, à l’élaboration des programmes, aux pratiques pédagogiques et à la formation continue.">
-        A professional development programme designed to support teachers through mentorship, curriculum development, teaching practice and continuous professional growth.
+        data-en="A professional development programme designed to support teachers through mentorship, curriculum development, improved teaching practice and continuous professional growth."
+        data-fr="Un programme de développement professionnel destiné à accompagner les enseignants grâce au mentorat, à l’élaboration des programmes, à l’amélioration des pratiques pédagogiques et à la formation continue.">
+        A professional development programme designed to support teachers through mentorship, curriculum development, improved teaching practice and continuous professional growth.
       </p>
     </div>
   </div>
