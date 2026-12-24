@@ -236,10 +236,16 @@ body {
   font-weight: 800;
 }
 
-/* ACCESS RESTRICTION NOTICE BESIDE HEADING */
+/* CLASSROOM ACTIVITY HEADING */
 
 .activity-section-heading {
   flex-wrap: wrap;
+  margin-top: 28px;
+}
+
+.activity-section-heading h2 {
+  font-size: 19px;
+  padding: 9px 22px;
 }
 
 .activity-section-heading .access-heading-notice {
@@ -313,13 +319,15 @@ body {
   outline-offset: 4px;
 }
 
+/* ACTIVITY TITLES ARE NOW SMALLER CAPTIONS */
+
 .activity-heading {
   color: white;
   text-align: center;
-  padding: 13px 8px;
-  font-size: 19px;
-  font-weight: 900;
-  line-height: 1.2;
+  padding: 9px 7px;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.3;
 }
 
 .live-card { border-color: #2585df; }
@@ -348,7 +356,7 @@ body {
 .activity-description {
   padding: 12px 13px;
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.5;
   color: #243f62;
   font-weight: 700;
@@ -404,6 +412,18 @@ body {
   padding: 11px;
   text-align: center;
   box-shadow: 0 4px 12px rgba(23, 54, 93, 0.07);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.subject-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 9px 20px rgba(23, 54, 93, 0.16);
+}
+
+.subject-card:focus-visible {
+  outline: 4px solid var(--gold);
+  outline-offset: 4px;
 }
 
 .subject-card:nth-child(1) { background: #eef7ff; border-color: #5da9ed; }
@@ -444,41 +464,52 @@ body {
 
 .vocational-pictures .sprite { width: 100%; }
 
-/* BLUE ACCESS INFORMATION BAND */
+/* LARGE, PROMINENT BLUE ACCESS INFORMATION BAND */
 
 .access-information {
   display: flex;
   align-items: center;
-  gap: 15px;
-  background: #e6f1ff;
-  border: 2px solid #1764bd;
-  border-left: 8px solid #1764bd;
-  border-radius: 17px;
-  padding: 19px 22px;
-  margin: 28px 0 15px;
+  justify-content: center;
+  gap: 22px;
+  background: linear-gradient(115deg, #dcecff, #edf5ff);
+  border: 3px solid #1764bd;
+  border-left: 11px solid #1764bd;
+  border-radius: 22px;
+  padding: 32px 35px;
+  margin: 25px 0 30px;
   color: #173b68;
-  font-size: 17px;
-  line-height: 1.6;
+  font-size: 19px;
+  line-height: 1.7;
+  box-shadow: 0 8px 22px rgba(23, 54, 93, 0.12);
 }
 
 .access-information-icon {
   background: #1764bd;
   color: white;
+  border: 4px solid #c5ddff;
   border-radius: 50%;
-  min-width: 42px;
-  height: 42px;
+  min-width: 62px;
+  height: 62px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 23px;
+  font-size: 32px;
   font-weight: 900;
 }
 
 .access-information strong {
   display: block;
   color: #102b55;
-  font-size: 18px;
+  font-size: 25px;
   font-weight: 900;
+  line-height: 1.35;
+  margin-bottom: 9px;
+}
+
+.access-information span {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
 }
 
 /* IMPORTANT SAFETY NOTICE */
@@ -726,6 +757,10 @@ body {
     gap: 9px;
   }
 
+  .activity-section-heading h2 {
+    font-size: 17px;
+  }
+
   .activity-section-heading .access-heading-notice {
     max-width: 100%;
   }
@@ -741,12 +776,27 @@ body {
   .subject-card { padding: 9px; }
 
   .access-information {
-    align-items: flex-start;
-    font-size: 15px;
-    padding: 15px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 13px;
+    font-size: 16px;
+    padding: 23px 17px;
   }
 
-  .access-information strong { font-size: 16px; }
+  .access-information-icon {
+    min-width: 54px;
+    height: 54px;
+    font-size: 28px;
+  }
+
+  .access-information strong {
+    font-size: 20px;
+  }
+
+  .access-information span {
+    font-size: 15px;
+  }
 
   .hub-notice {
     align-items: flex-start;
@@ -845,6 +895,26 @@ body {
       >
     </div>
   </section>
+
+  <!-- LARGE BLUE ACCESS INFORMATION BAND -->
+
+  <div class="access-information">
+    <div class="access-information-icon" aria-hidden="true">i</div>
+
+    <div>
+      <strong
+        data-en="Welcome! You are free to explore this learning hub."
+        data-fr="Bienvenue ! Vous pouvez explorer librement cet espace d’apprentissage.">
+        Welcome! You are free to explore this learning hub.
+      </strong>
+
+      <span
+        data-en="Access to live lessons, assessments, exercises, automated practice and assignments is reserved for registered learners. Would you like to join us? Book a session with Tutor Sally to get started."
+        data-fr="L’accès aux cours en direct, aux évaluations, aux exercices, aux entraînements interactifs et aux devoirs est réservé aux apprenants inscrits. Vous souhaitez nous rejoindre ? Réservez une séance avec Tutor Sally pour commencer.">
+        Access to live lessons, assessments, exercises, automated practice and assignments is reserved for registered learners. Would you like to join us? Book a session with Tutor Sally to get started.
+      </span>
+    </div>
+  </div>
 
   <!-- CLASSROOM ACTIVITIES -->
 
@@ -1018,16 +1088,24 @@ body {
   </div>
 
   <p style="text-align:center; color:#53657a; margin:-5px 0 20px;"
-     data-en="Explore your subjects and develop your knowledge and skills."
-     data-fr="Explorez vos matières et développez vos connaissances et vos compétences.">
-    Explore your subjects and develop your knowledge and skills.
+     data-en="Explore your subjects and develop your knowledge and skills. Select a subject to learn how to join."
+     data-fr="Explorez vos matières et développez vos connaissances et vos compétences. Sélectionnez une matière pour découvrir comment nous rejoindre.">
+    Explore your subjects and develop your knowledge and skills. Select a subject to learn how to join.
   </p>
 
   <section class="subject-grid">
 
     <!-- MATHEMATICS -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Mathematics. Access reserved for registered learners."
+      data-en-aria="Mathematics. Access reserved for registered learners."
+      data-fr-aria="Mathématiques. Accès réservé aux apprenants inscrits.">
+
       <div class="sprite subject-maths"
            role="img" aria-label="Colourful mathematics symbols" data-en-aria="Colourful mathematics symbols" data-fr-aria="Symboles mathématiques colorés"></div>
 
@@ -1042,7 +1120,15 @@ body {
 
     <!-- ENGLISH LANGUAGE -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="English Language. Access reserved for registered learners."
+      data-en-aria="English Language. Access reserved for registered learners."
+      data-fr-aria="Langue anglaise. Accès réservé aux apprenants inscrits.">
+
       <div class="sprite subject-english"
            role="img" aria-label="Colourful books representing English language" data-en-aria="Colourful books representing English language" data-fr-aria="Livres colorés représentant la langue anglaise"></div>
 
@@ -1057,7 +1143,15 @@ body {
 
     <!-- SCIENCE AND TECHNOLOGY -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Science and Technology. Access reserved for registered learners."
+      data-en-aria="Science and Technology. Access reserved for registered learners."
+      data-fr-aria="Sciences et technologie. Accès réservé aux apprenants inscrits.">
+
       <div class="sprite subject-science"
            role="img" aria-label="Learner exploring human body systems and science" data-en-aria="Learner exploring human body systems and science" data-fr-aria="Élève qui découvre le corps humain et les sciences"></div>
 
@@ -1072,7 +1166,15 @@ body {
 
     <!-- SOCIAL STUDIES -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Social Studies. Access reserved for registered learners."
+      data-en-aria="Social Studies. Access reserved for registered learners."
+      data-fr-aria="Sciences sociales. Accès réservé aux apprenants inscrits.">
+
       <div class="sprite subject-social"
            role="img" aria-label="Globe and early human representing history and geography" data-en-aria="Globe and early human representing history and geography" data-fr-aria="Globe et homme préhistorique représentant l’histoire et la géographie"></div>
 
@@ -1087,7 +1189,15 @@ body {
 
     <!-- ICT -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="ICT. Access reserved for registered learners."
+      data-en-aria="ICT. Access reserved for registered learners."
+      data-fr-aria="TIC. Accès réservé aux apprenants inscrits.">
+
       <div class="sprite subject-ict"
            role="img" aria-label="Laptop representing information technology" data-en-aria="Laptop representing information technology" data-fr-aria="Ordinateur portable représentant les technologies de l’information"></div>
 
@@ -1101,7 +1211,15 @@ body {
 
     <!-- VOCATIONAL STUDIES -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Vocational Studies. Access reserved for registered learners."
+      data-en-aria="Vocational Studies. Access reserved for registered learners."
+      data-fr-aria="Développement personnel. Accès réservé aux apprenants inscrits.">
+
       <div class="vocational-pictures">
 
         <div class="sprite voc-art"
@@ -1128,26 +1246,6 @@ body {
     </article>
 
   </section>
-
-  <!-- BLUE ACCESS INFORMATION BAND -->
-
-  <div class="access-information">
-    <div class="access-information-icon" aria-hidden="true">i</div>
-
-    <div>
-      <strong
-        data-en="Welcome! You are free to explore this learning hub."
-        data-fr="Bienvenue ! Vous pouvez explorer librement cet espace d’apprentissage.">
-        Welcome! You are free to explore this learning hub.
-      </strong>
-
-      <span
-        data-en="Access to live lessons, assessments, exercises, automated practice and assignments is reserved for registered learners. Would you like to join us? Book a session with Tutor Sally to get started."
-        data-fr="L’accès aux cours en direct, aux évaluations, aux exercices, aux entraînements interactifs et aux devoirs est réservé aux apprenants inscrits. Vous souhaitez nous rejoindre ? Réservez une séance avec Tutor Sally pour commencer.">
-        Access to live lessons, assessments, exercises, automated practice and assignments is reserved for registered learners. Would you like to join us? Book a session with Tutor Sally to get started.
-      </span>
-    </div>
-  </div>
 
   <!-- IMPORTANT SAFETY NOTICE -->
 
@@ -1244,7 +1342,7 @@ body {
   const translatableElements = document.querySelectorAll("[data-en][data-fr]");
   const modal = document.getElementById("accessModal");
   const modalClose = document.getElementById("modalClose");
-  const activityCards = document.querySelectorAll("[data-restricted-activity]");
+  const restrictedCards = document.querySelectorAll("[data-restricted-activity]");
 
   let previousFocusedElement = null;
 
@@ -1294,7 +1392,7 @@ body {
     }
   }
 
-  activityCards.forEach(function (card) {
+  restrictedCards.forEach(function (card) {
     card.addEventListener("click", function () {
       openAccessModal(card);
     });
