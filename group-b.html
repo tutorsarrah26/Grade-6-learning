@@ -190,6 +190,51 @@ body {
   object-position: center 45%;
 }
 
+/* ACCESS INFORMATION BAND */
+
+.access-information {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: linear-gradient(110deg, #e4f1ff, #f2f8ff);
+  border: 2px solid #78b5f0;
+  border-left: 9px solid #1764bd;
+  border-radius: 19px;
+  padding: 25px 28px;
+  margin: 0 0 30px;
+  box-shadow: 0 5px 16px rgba(23, 100, 189, 0.10);
+}
+
+.access-information-icon {
+  min-width: 58px;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #1764bd;
+  color: white;
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.access-information-copy p:first-child {
+  color: #123d80;
+  font-size: 25px;
+  line-height: 1.3;
+  font-weight: 900;
+  margin: 0 0 8px;
+}
+
+.access-information-copy p:last-child {
+  color: #263f60;
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 600;
+  margin: 0;
+}
+
 /* SECTION HEADINGS */
 
 .section-heading {
@@ -199,6 +244,7 @@ body {
   gap: 18px;
   margin: 35px 0 20px;
   text-align: center;
+  flex-wrap: wrap;
 }
 
 .section-heading::before,
@@ -218,6 +264,16 @@ body {
   margin: 0;
   font-size: 23px;
   font-weight: 800;
+}
+
+/* RESTRICTED ACCESS CAPTION */
+
+.restriction-note {
+  color: #c62828;
+  font-size: 13px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.4;
 }
 
 /* IMAGE SPRITE SHEET */
@@ -275,9 +331,9 @@ body {
   color: white;
   text-align: center;
   padding: 13px 8px;
-  font-size: 19px;
+  font-size: 17px;
   font-weight: 900;
-  line-height: 1.2;
+  line-height: 1.3;
 }
 
 .live-card { border-color: #2585df; }
@@ -443,6 +499,120 @@ body {
   margin: 8px auto 25px;
 }
 
+/* INTERACTIVE CARD ACCESS */
+
+[data-restricted-activity] {
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+[data-restricted-activity]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(23, 54, 93, 0.16);
+}
+
+[data-restricted-activity]:focus-visible {
+  outline: 4px solid #ffca38;
+  outline-offset: 4px;
+}
+
+/* ACCESS MESSAGE MODAL */
+
+.access-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(8, 25, 52, 0.72);
+}
+
+.access-modal.show {
+  display: flex;
+}
+
+.access-modal-content {
+  position: relative;
+  width: min(540px, 100%);
+  background: white;
+  border-radius: 22px;
+  padding: 35px 30px 30px;
+  text-align: center;
+  border-top: 7px solid var(--gold);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  animation: accessModalAppear 0.2s ease-out;
+}
+
+@keyframes accessModalAppear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.access-modal-icon {
+  width: 66px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 17px;
+  border-radius: 50%;
+  background: #e7f1ff;
+  color: #1764bd;
+  font-size: 34px;
+  font-weight: 900;
+}
+
+.access-modal-content h2 {
+  color: #123d80;
+  font-size: 25px;
+  line-height: 1.3;
+  margin: 0 0 14px;
+}
+
+.access-modal-content p {
+  color: #344c68;
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0 0 23px;
+}
+
+.booking-button {
+  display: inline-block;
+  background: #1764bd;
+  color: white;
+  text-decoration: none;
+  padding: 13px 25px;
+  border-radius: 28px;
+  font-size: 16px;
+  font-weight: 900;
+  transition: background 0.2s ease;
+}
+
+.booking-button:hover {
+  background: #102b55;
+}
+
+.close-access-button {
+  display: block;
+  margin: 17px auto 0;
+  border: none;
+  background: transparent;
+  color: #53657a;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: underline;
+  cursor: pointer;
+  padding: 7px 12px;
+}
+
 /* BACK LINK AND FOOTER */
 
 .back-area {
@@ -528,6 +698,27 @@ body {
   .welcome-copy p { font-size: 15px; }
   .welcome-photo { height: 260px; }
 
+  .access-information {
+    align-items: flex-start;
+    padding: 19px 16px;
+    gap: 13px;
+  }
+
+  .access-information-icon {
+    min-width: 42px;
+    width: 42px;
+    height: 42px;
+    font-size: 23px;
+  }
+
+  .access-information-copy p:first-child {
+    font-size: 19px;
+  }
+
+  .access-information-copy p:last-child {
+    font-size: 15px;
+  }
+
   .section-heading { gap: 8px; }
 
   .section-heading::before,
@@ -546,6 +737,18 @@ body {
   .subject-card { padding: 9px; }
   .hub-notice { align-items: flex-start; font-size: 13px; }
 
+  .access-modal-content {
+    padding: 29px 20px 23px;
+  }
+
+  .access-modal-content h2 {
+    font-size: 21px;
+  }
+
+  .access-modal-content p {
+    font-size: 15px;
+  }
+
   .footer-inner {
     flex-direction: column;
     text-align: center;
@@ -555,6 +758,7 @@ body {
 }
 </style>
 </head>
+
 <body>
 
 <header class="hub-header">
@@ -627,17 +831,41 @@ body {
 
   </section>
 
+  <!-- ACCESS INFORMATION -->
+
+  <section class="access-information">
+
+    <div class="access-information-icon" aria-hidden="true">✓</div>
+
+    <div class="access-information-copy">
+      <p>Welcome! You are free to explore this learning hub.</p>
+      <p>
+        You can explore the subjects and learning activities available here.
+        Access to live lessons, assessments, exercises, automated practice
+        and assignments is reserved for registered learners.
+        Would you like to join us? Book a session with Tutor Sally to get started.
+      </p>
+    </div>
+
+  </section>
+
   <!-- CLASSROOM ACTIVITIES -->
 
   <div class="section-heading">
     <h2>Your Classroom Activities</h2>
+    <span class="restriction-note">
+      Access restricted to registered learners
+    </span>
   </div>
 
   <section class="activity-grid">
 
     <!-- LIVE LESSONS -->
 
-    <article class="activity-card live-card">
+    <article class="activity-card live-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="activity-heading">
         Live Lessons
@@ -682,7 +910,10 @@ body {
 
     <!-- ASSESSMENTS AND EXERCISES -->
 
-    <article class="activity-card assessment-card">
+    <article class="activity-card assessment-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="activity-heading">
         Assessments &amp; Exercises
@@ -703,7 +934,10 @@ body {
 
     <!-- AUTOMATED PRACTICE -->
 
-    <article class="activity-card practice-card">
+    <article class="activity-card practice-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="activity-heading">
         Automated Practice
@@ -724,7 +958,10 @@ body {
 
     <!-- ASSIGNMENTS AND HOMEWORK -->
 
-    <article class="activity-card homework-card">
+    <article class="activity-card homework-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="activity-heading">
         Assignments &amp; Homework
@@ -755,17 +992,24 @@ body {
 
   <div class="section-heading">
     <h2>Explore Your Learning Areas</h2>
+    <span class="restriction-note">
+      Access restricted to registered learners
+    </span>
   </div>
 
   <p style="text-align:center; color:#53657a; margin:-5px 0 20px;">
-    Discover, explore and develop your skills across different subjects.
+    Explore your subjects and develop your knowledge and skills.
+    Select a subject to learn how to join.
   </p>
 
   <section class="subject-grid">
 
     <!-- MATHEMATICS -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="sprite subject-maths"
            role="img" aria-label="Colourful mathematical symbols"></div>
@@ -781,7 +1025,10 @@ body {
 
     <!-- ENGLISH LANGUAGE -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="sprite subject-english"
            role="img" aria-label="Colourful books representing English language"></div>
@@ -797,7 +1044,10 @@ body {
 
     <!-- SCIENCE AND TECHNOLOGY -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="sprite subject-science"
            role="img" aria-label="Young learner exploring the human body and science"></div>
@@ -813,7 +1063,10 @@ body {
 
     <!-- SOCIAL STUDIES -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="sprite subject-social"
            role="img" aria-label="Globe and early human representing history and geography"></div>
@@ -829,7 +1082,10 @@ body {
 
     <!-- ICT -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="sprite subject-ict"
            role="img" aria-label="Laptop representing information technology"></div>
@@ -845,7 +1101,10 @@ body {
 
     <!-- VOCATIONAL STUDIES -->
 
-    <article class="subject-card">
+    <article class="subject-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button">
 
       <div class="vocational-pictures">
 
@@ -899,6 +1158,47 @@ body {
 </div>
 </main>
 
+<!-- REGISTERED LEARNER ACCESS MESSAGE -->
+
+<div
+  class="access-modal"
+  id="accessModal"
+  role="presentation"
+  aria-hidden="true">
+
+  <div
+    class="access-modal-content"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="accessModalTitle"
+    aria-describedby="accessModalMessage">
+
+    <div class="access-modal-icon" aria-hidden="true">🔒</div>
+
+    <h2 id="accessModalTitle">
+      Access Reserved for Registered Learners
+    </h2>
+
+    <p id="accessModalMessage">
+      This activity is available to registered learners.
+      Would you like to join us? Book a session with Tutor Sally to get started.
+    </p>
+
+    <a class="booking-button" href="booking.html#regular-panel">
+      Book a Session →
+    </a>
+
+    <button
+      type="button"
+      class="close-access-button"
+      id="closeAccessModal"
+      aria-label="Close access message">
+      Close
+    </button>
+
+  </div>
+</div>
+
 <footer class="hub-footer">
 
   <div class="footer-inner">
@@ -937,7 +1237,16 @@ const translations = {
   "Welcome, young learners! This is your special space to discover, practise new skills and enjoy learning. Explore exciting activities and build your confidence as you learn, one step at a time. Your teacher will guide you according to your class and learning needs.":
   "Bienvenue, chers jeunes apprenants ! Voici ton espace spécial pour découvrir, pratiquer de nouvelles compétences et apprendre avec plaisir. Explore des activités passionnantes et développe ta confiance en toi, étape par étape. Ton enseignante te guidera selon ta classe et tes besoins d’apprentissage.",
 
+  "Welcome! You are free to explore this learning hub.":
+  "Bienvenue ! Tu peux explorer librement cet espace d’apprentissage.",
+
+  "You can explore the subjects and learning activities available here. Access to live lessons, assessments, exercises, automated practice and assignments is reserved for registered learners. Would you like to join us? Book a session with Tutor Sally to get started.":
+  "Tu peux découvrir les matières et les activités proposées ici. L’accès aux cours en direct, aux évaluations, aux exercices interactifs et aux devoirs est réservé aux apprenants inscrits. Tu souhaites nous rejoindre ? Réserve une séance avec Tutor Sally pour commencer.",
+
   "Your Classroom Activities": "Les activités de ta classe",
+
+  "Access restricted to registered learners":
+  "Accès réservé aux apprenants inscrits",
 
   "Live Lessons": "Cours en direct",
   "Laptop": "Ordinateur portable",
@@ -968,8 +1277,8 @@ const translations = {
 
   "Explore Your Learning Areas": "Découvre tes domaines d’apprentissage",
 
-  "Discover, explore and develop your skills across different subjects.":
-  "Découvre différentes matières et développe tes compétences.",
+  "Explore your subjects and develop your knowledge and skills. Select a subject to learn how to join.":
+  "Explore tes matières et développe tes connaissances et tes compétences. Sélectionne une matière pour découvrir comment nous rejoindre.",
 
   "Mathematics": "Mathématiques",
 
@@ -1015,6 +1324,16 @@ const translations = {
   "Primary 1 to 5 (Classes 1 to 5) Learning Support Hub":
   "Accompagnement scolaire : SIL à CM1 (sous-système anglophone)",
 
+  "Access Reserved for Registered Learners":
+  "Accès réservé aux apprenants inscrits",
+
+  "This activity is available to registered learners. Would you like to join us? Book a session with Tutor Sally to get started.":
+  "Cette activité est réservée aux apprenants inscrits. Tu souhaites nous rejoindre ? Réserve une séance avec Tutor Sally pour commencer.",
+
+  "Book a Session →": "Réserver une séance →",
+
+  "Close": "Fermer",
+
   /* IMAGE DESCRIPTIONS */
 
   "Desktop computer": "Ordinateur de bureau",
@@ -1041,7 +1360,6 @@ const frenchBtn = document.getElementById("frenchBtn");
 const originalText = new Map();
 const originalAttributes = new Map();
 
-
 function setLanguage(language) {
 
   const walker = document.createTreeWalker(
@@ -1058,8 +1376,6 @@ function setLanguage(language) {
     }
 
     const original = originalText.get(node);
-
-    // Normalise spaces and line breaks before looking up translations
     const cleanText = original.trim().replace(/\s+/g, " ");
 
     if (language === "fr" && translations[cleanText]) {
@@ -1121,7 +1437,6 @@ function setLanguage(language) {
   localStorage.setItem("tutorSallyLanguage", language);
 }
 
-
 /* LANGUAGE BUTTON EVENTS */
 
 englishBtn.addEventListener("click", function() {
@@ -1130,6 +1445,85 @@ englishBtn.addEventListener("click", function() {
 
 frenchBtn.addEventListener("click", function() {
   setLanguage("fr");
+});
+
+/* REGISTERED LEARNER ACCESS MESSAGE */
+
+const accessModal = document.getElementById("accessModal");
+const closeAccessModal = document.getElementById("closeAccessModal");
+
+let previousFocusedElement = null;
+let previousBodyOverflow = "";
+
+function openAccessModal() {
+
+  previousFocusedElement = document.activeElement;
+  previousBodyOverflow = document.body.style.overflow;
+
+  accessModal.classList.add("show");
+  accessModal.setAttribute("aria-hidden", "false");
+
+  document.body.style.overflow = "hidden";
+
+  closeAccessModal.focus();
+}
+
+function closeAccessMessage() {
+
+  accessModal.classList.remove("show");
+  accessModal.setAttribute("aria-hidden", "true");
+
+  document.body.style.overflow = previousBodyOverflow;
+
+  if (previousFocusedElement) {
+    previousFocusedElement.focus();
+  }
+}
+
+/* All four classroom activities and all six learning areas */
+
+document.querySelectorAll("[data-restricted-activity]").forEach(card => {
+
+  card.addEventListener("click", function() {
+    openAccessModal();
+  });
+
+  card.addEventListener("keydown", function(event) {
+
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openAccessModal();
+    }
+
+  });
+
+});
+
+/* CLOSE BUTTON */
+
+closeAccessModal.addEventListener("click", closeAccessMessage);
+
+/* CLOSE WHEN THE BACKGROUND IS CLICKED */
+
+accessModal.addEventListener("click", function(event) {
+
+  if (event.target === accessModal) {
+    closeAccessMessage();
+  }
+
+});
+
+/* CLOSE WITH THE ESCAPE KEY */
+
+document.addEventListener("keydown", function(event) {
+
+  if (
+    event.key === "Escape" &&
+    accessModal.classList.contains("show")
+  ) {
+    closeAccessMessage();
+  }
+
 });
 
 /* RESTORE THE LAST SELECTED LANGUAGE */
