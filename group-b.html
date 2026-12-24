@@ -1041,6 +1041,7 @@ const frenchBtn = document.getElementById("frenchBtn");
 const originalText = new Map();
 const originalAttributes = new Map();
 
+
 function setLanguage(language) {
 
   const walker = document.createTreeWalker(
@@ -1057,14 +1058,19 @@ function setLanguage(language) {
     }
 
     const original = originalText.get(node);
-    const cleanText = original.trim();
+
+    // Normalise spaces and line breaks before looking up translations
+    const cleanText = original.trim().replace(/\s+/g, " ");
 
     if (language === "fr" && translations[cleanText]) {
 
-      node.nodeValue = original.replace(
-        cleanText,
-        translations[cleanText]
-      );
+      const leadingSpace = original.match(/^\s*/)[0];
+      const trailingSpace = original.match(/\s*$/)[0];
+
+      node.nodeValue =
+        leadingSpace +
+        translations[cleanText] +
+        trailingSpace;
 
     } else {
 
@@ -1114,6 +1120,7 @@ function setLanguage(language) {
 
   localStorage.setItem("tutorSallyLanguage", language);
 }
+
 
 /* LANGUAGE BUTTON EVENTS */
 
