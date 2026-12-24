@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,9 +19,7 @@
   --muted: #53657a;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -120,9 +119,7 @@ body {
   font-size: 16px;
 }
 
-.hub-nav-links a:hover {
-  color: var(--gold);
-}
+.hub-nav-links a:hover { color: var(--gold); }
 
 /* MAIN CONTAINER */
 
@@ -157,9 +154,7 @@ body {
   margin: 12px 0 28px;
 }
 
-.welcome-copy {
-  padding: 32px 30px;
-}
+.welcome-copy { padding: 32px 30px; }
 
 .hero-label {
   display: inline-block;
@@ -241,6 +236,20 @@ body {
   font-weight: 800;
 }
 
+/* ACCESS RESTRICTION NOTICE BESIDE HEADING */
+
+.activity-section-heading {
+  flex-wrap: wrap;
+}
+
+.activity-section-heading .access-heading-notice {
+  color: #c62828;
+  font-size: 13px;
+  font-weight: 900;
+  line-height: 1.4;
+  text-align: center;
+}
+
 /* THE 4 X 4 IMAGE SHEET */
 
 .sprite {
@@ -254,77 +263,25 @@ body {
   border-radius: 10px;
 }
 
-/* FIRST ROW: FOUR DEVICES */
+.device-laptop { background-position: 0% 0%; }
+.device-desktop { background-position: 33.333% 0%; }
+.device-tablet { background-position: 66.666% 0%; }
+.device-phone { background-position: 100% 0%; }
 
-.device-laptop {
-  background-position: 0% 0%;
-}
+.visual-assessment { background-position: 0% 33.333%; }
+.visual-practice { background-position: 33.333% 33.333%; }
+.visual-homework { background-position: 66.666% 33.333%; }
 
-.device-desktop {
-  background-position: 33.333% 0%;
-}
+.subject-maths { background-position: 100% 33.333%; }
+.subject-english { background-position: 0% 66.666%; }
+.subject-science { background-position: 33.333% 66.666%; }
+.subject-social { background-position: 66.666% 66.666%; }
+.subject-ict { background-position: 100% 66.666%; }
 
-.device-tablet {
-  background-position: 66.666% 0%;
-}
-
-.device-phone {
-  background-position: 100% 0%;
-}
-
-/* SECOND ROW: CLASSROOM ACTIVITIES */
-
-.visual-assessment {
-  background-position: 0% 33.333%;
-}
-
-.visual-practice {
-  background-position: 33.333% 33.333%;
-}
-
-.visual-homework {
-  background-position: 66.666% 33.333%;
-}
-
-/* THIRD ROW: LEARNING AREAS */
-
-.subject-maths {
-  background-position: 100% 33.333%;
-}
-
-.subject-english {
-  background-position: 0% 66.666%;
-}
-
-.subject-science {
-  background-position: 33.333% 66.666%;
-}
-
-.subject-social {
-  background-position: 66.666% 66.666%;
-}
-
-.subject-ict {
-  background-position: 100% 66.666%;
-}
-
-/* FOURTH ROW: VOCATIONAL STUDIES */
-
-.voc-art {
-  background-position: 0% 100%;
-}
-
-.voc-agro {
-  background-position: 33.333% 100%;
-}
-
-.voc-home {
-  background-position: 66.666% 100%;
-}
-
-.voc-laundry {
-  background-position: 100% 100%;
-}
+.voc-art { background-position: 0% 100%; }
+.voc-agro { background-position: 33.333% 100%; }
+.voc-home { background-position: 66.666% 100%; }
+.voc-laundry { background-position: 100% 100%; }
 
 /* CLASSROOM ACTIVITY CARDS */
 
@@ -342,6 +299,18 @@ body {
   box-shadow: 0 5px 15px rgba(23, 54, 93, 0.09);
   display: flex;
   flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 9px 22px rgba(23, 54, 93, 0.16);
+}
+
+.activity-card:focus-visible {
+  outline: 4px solid var(--gold);
+  outline-offset: 4px;
 }
 
 .activity-heading {
@@ -353,37 +322,17 @@ body {
   line-height: 1.2;
 }
 
-.live-card {
-  border-color: #2585df;
-}
+.live-card { border-color: #2585df; }
+.live-card .activity-heading { background: #0865cb; }
 
-.live-card .activity-heading {
-  background: #0865cb;
-}
+.assessment-card { border-color: #68bd62; }
+.assessment-card .activity-heading { background: #168e3b; }
 
-.assessment-card {
-  border-color: #68bd62;
-}
+.practice-card { border-color: #ae78df; }
+.practice-card .activity-heading { background: #791ac5; }
 
-.assessment-card .activity-heading {
-  background: #168e3b;
-}
-
-.practice-card {
-  border-color: #ae78df;
-}
-
-.practice-card .activity-heading {
-  background: #791ac5;
-}
-
-.homework-card {
-  border-color: #f1a04b;
-}
-
-.homework-card .activity-heading {
-  background: #ef7200;
-}
+.homework-card { border-color: #f1a04b; }
+.homework-card .activity-heading { background: #ef7200; }
 
 .activity-content {
   display: flex;
@@ -437,9 +386,7 @@ body {
   font-weight: 800;
 }
 
-.live-card .activity-description {
-  padding-top: 10px;
-}
+.live-card .activity-description { padding-top: 10px; }
 
 /* LEARNING AREA CARDS */
 
@@ -459,39 +406,14 @@ body {
   box-shadow: 0 4px 12px rgba(23, 54, 93, 0.07);
 }
 
-.subject-card:nth-child(1) {
-  background: #eef7ff;
-  border-color: #5da9ed;
-}
+.subject-card:nth-child(1) { background: #eef7ff; border-color: #5da9ed; }
+.subject-card:nth-child(2) { background: #f0f9e9; border-color: #8acb54; }
+.subject-card:nth-child(3) { background: #f5edff; border-color: #ba8be0; }
+.subject-card:nth-child(4) { background: #eff8e8; border-color: #8abb55; }
+.subject-card:nth-child(5) { background: #edf7ff; border-color: #65b3e3; }
+.subject-card:nth-child(6) { background: #fff2e5; border-color: #eea15d; }
 
-.subject-card:nth-child(2) {
-  background: #f0f9e9;
-  border-color: #8acb54;
-}
-
-.subject-card:nth-child(3) {
-  background: #f5edff;
-  border-color: #ba8be0;
-}
-
-.subject-card:nth-child(4) {
-  background: #eff8e8;
-  border-color: #8abb55;
-}
-
-.subject-card:nth-child(5) {
-  background: #edf7ff;
-  border-color: #65b3e3;
-}
-
-.subject-card:nth-child(6) {
-  background: #fff2e5;
-  border-color: #eea15d;
-}
-
-.subject-card > .sprite {
-  margin-bottom: 9px;
-}
+.subject-card > .sprite { margin-bottom: 9px; }
 
 .subject-card h3 {
   color: white;
@@ -520,11 +442,46 @@ body {
   margin-bottom: 9px;
 }
 
-.vocational-pictures .sprite {
-  width: 100%;
+.vocational-pictures .sprite { width: 100%; }
+
+/* BLUE ACCESS INFORMATION BAND */
+
+.access-information {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #e6f1ff;
+  border: 2px solid #1764bd;
+  border-left: 8px solid #1764bd;
+  border-radius: 17px;
+  padding: 19px 22px;
+  margin: 28px 0 15px;
+  color: #173b68;
+  font-size: 17px;
+  line-height: 1.6;
 }
 
-/* IMPORTANT NOTICE */
+.access-information-icon {
+  background: #1764bd;
+  color: white;
+  border-radius: 50%;
+  min-width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.access-information strong {
+  display: block;
+  color: #102b55;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+/* IMPORTANT SAFETY NOTICE */
 
 .hub-notice {
   display: flex;
@@ -534,7 +491,7 @@ body {
   border: 2px solid #f3c34c;
   border-radius: 17px;
   padding: 15px 19px;
-  margin: 25px 0;
+  margin: 15px 0 25px;
   color: #263e62;
   font-size: 14px;
   line-height: 1.55;
@@ -553,9 +510,7 @@ body {
   font-weight: 900;
 }
 
-.hub-notice strong {
-  color: #123d80;
-}
+.hub-notice strong { color: #123d80; }
 
 /* DEVICE GUIDANCE */
 
@@ -565,6 +520,106 @@ body {
   font-size: 13px;
   line-height: 1.6;
   margin: 8px auto 25px;
+}
+
+/* ACCESS MESSAGE MODAL */
+
+.access-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(9, 27, 53, 0.72);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.access-modal.is-open { display: flex; }
+
+.access-modal-content {
+  position: relative;
+  width: min(520px, 100%);
+  background: white;
+  border-radius: 22px;
+  padding: 35px 30px 30px;
+  text-align: center;
+  border-top: 7px solid var(--gold);
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+  animation: modalAppear 0.2s ease-out;
+}
+
+@keyframes modalAppear {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #edf2f8;
+  color: #203552;
+  font-size: 25px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.modal-close:hover { background: #dce8f7; }
+
+.modal-lock-icon {
+  width: 66px;
+  height: 66px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 4px auto 17px;
+  border-radius: 50%;
+  background: #e6f1ff;
+  color: #1764bd;
+  font-size: 31px;
+}
+
+.access-modal-content h2 {
+  color: var(--navy);
+  font-size: 25px;
+  line-height: 1.25;
+  margin: 0 0 14px;
+}
+
+.access-modal-content p {
+  color: #405773;
+  font-size: 16px;
+  line-height: 1.65;
+  margin: 0 0 23px;
+}
+
+.booking-button {
+  display: inline-block;
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+  padding: 14px 27px;
+  border-radius: 28px;
+  font-weight: 900;
+  font-size: 16px;
+  border: 2px solid var(--gold);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.booking-button:hover {
+  background: #1b5597;
+  transform: translateY(-2px);
+}
+
+.modal-close:focus-visible,
+.booking-button:focus-visible {
+  outline: 3px solid #1764bd;
+  outline-offset: 4px;
 }
 
 /* BACK LINK AND FOOTER */
@@ -586,9 +641,7 @@ body {
   transition: background 0.2s ease;
 }
 
-.back-link:hover {
-  background: #1b5597;
-}
+.back-link:hover { background: #1b5597; }
 
 .hub-footer {
   background: var(--navy);
@@ -626,17 +679,9 @@ body {
 /* TABLET AND SMALL LAPTOPS */
 
 @media (max-width: 1050px) {
-  .activity-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .live-card {
-    grid-column: span 2;
-  }
-
-  .subject-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+  .activity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .live-card { grid-column: span 2; }
+  .subject-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* MOBILE */
@@ -647,9 +692,7 @@ body {
     gap: 12px;
   }
 
-  .hub-brand {
-    font-size: 19px;
-  }
+  .hub-brand { font-size: 19px; }
 
   .hub-brand img {
     width: 64px;
@@ -662,77 +705,63 @@ body {
     gap: 12px;
   }
 
-  .hub-nav-links {
-    gap: 20px;
-  }
+  .hub-nav-links { gap: 20px; }
 
-  .welcome-hero {
-    grid-template-columns: 1fr;
-  }
+  .welcome-hero { grid-template-columns: 1fr; }
+  .welcome-copy { padding: 25px 20px; }
+  .welcome-copy h1 { font-size: 34px; }
+  .hero-motto { font-size: 17px; }
+  .welcome-copy p { font-size: 15px; }
+  .welcome-photo { height: 260px; }
 
-  .welcome-copy {
-    padding: 25px 20px;
-  }
-
-  .welcome-copy h1 {
-    font-size: 34px;
-  }
-
-  .hero-motto {
-    font-size: 17px;
-  }
-
-  .welcome-copy p {
-    font-size: 15px;
-  }
-
-  .welcome-photo {
-    height: 260px;
-  }
-
-  .section-heading {
-    gap: 8px;
-  }
+  .section-heading { gap: 8px; }
 
   .section-heading::before,
-  .section-heading::after {
-    display: none;
+  .section-heading::after { display: none; }
+
+  .section-heading h2 { font-size: 19px; }
+
+  .activity-section-heading {
+    flex-direction: column;
+    gap: 9px;
   }
 
-  .section-heading h2 {
-    font-size: 19px;
+  .activity-section-heading .access-heading-notice {
+    max-width: 100%;
   }
 
-  .activity-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .live-card {
-    grid-column: auto;
-  }
+  .activity-grid { grid-template-columns: 1fr; }
+  .live-card { grid-column: auto; }
 
   .subject-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
 
-  .subject-card {
-    padding: 9px;
+  .subject-card { padding: 9px; }
+
+  .access-information {
+    align-items: flex-start;
+    font-size: 15px;
+    padding: 15px;
   }
+
+  .access-information strong { font-size: 16px; }
 
   .hub-notice {
     align-items: flex-start;
     font-size: 13px;
   }
 
+  .access-modal-content { padding: 34px 20px 25px; }
+  .access-modal-content h2 { font-size: 22px; }
+
   .footer-inner {
     flex-direction: column;
     text-align: center;
   }
 
-  .footer-note {
-    text-align: center;
-  }
+  .footer-note { text-align: center; }
 }
 </style>
 </head>
@@ -740,21 +769,17 @@ body {
 <body>
 
 <header class="hub-header">
-
   <div class="hub-nav">
 
     <a class="hub-brand" href="index.html">
-
       <img
         src="assets/Tutor Sally Learning Space Logo.png"
         alt="Tutor Sally Learning Space circular logo"
       >
-
       <span>
         TUTOR SALLY
         <small>LEARNING SPACE</small>
       </span>
-
     </a>
 
     <div class="hub-header-actions">
@@ -770,11 +795,9 @@ body {
     </div>
 
   </div>
-
 </header>
 
 <main>
-
 <div class="hub-container">
 
   <div class="hub-breadcrumb">
@@ -787,7 +810,6 @@ body {
   <!-- WELCOME SECTION -->
 
   <section class="welcome-hero">
-
     <div class="welcome-copy">
 
       <div class="hero-label"
@@ -815,35 +837,44 @@ body {
     </div>
 
     <div class="welcome-photo">
-
       <img
         src="assets/live online session pic.png"
         alt="Tutor Sally working from her online teaching workspace"
         data-en-alt="Tutor Sally working from her online teaching workspace"
         data-fr-alt="Tutor Sally dans son espace de travail pour l’enseignement en ligne"
       >
-
     </div>
-
   </section>
-    <!-- CLASSROOM ACTIVITIES -->
 
-  <div class="section-heading">
+  <!-- CLASSROOM ACTIVITIES -->
+
+  <div class="section-heading activity-section-heading">
     <h2 data-en="Your Classroom Activities" data-fr="Vos activités de classe">Your Classroom Activities</h2>
+    <span class="access-heading-notice"
+      data-en="Access restricted to registered learners"
+      data-fr="Accès réservé aux apprenants inscrits">
+      Access restricted to registered learners
+    </span>
   </div>
 
   <section class="activity-grid">
 
     <!-- LIVE LESSONS -->
 
-    <article class="activity-card live-card">
+    <article class="activity-card live-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Live Lessons. Access reserved for registered learners."
+      data-en-aria="Live Lessons. Access reserved for registered learners."
+      data-fr-aria="Cours en direct. Accès réservé aux apprenants inscrits.">
 
       <div class="activity-heading">
         <span data-en="Live Lessons" data-fr="Cours en direct">Live Lessons</span>
       </div>
 
       <div class="activity-content">
-
         <div class="device-row">
 
           <div class="device-item">
@@ -877,21 +908,25 @@ body {
           data-fr="Suivez vos cours en direct à l’aide de l’un de ces quatre appareils.">
           Attend your live lessons using any of these four devices.
         </p>
-
       </div>
-
     </article>
 
     <!-- ASSESSMENTS AND EXERCISES -->
 
-    <article class="activity-card assessment-card">
+    <article class="activity-card assessment-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Assessments and Exercises. Access reserved for registered learners."
+      data-en-aria="Assessments and Exercises. Access reserved for registered learners."
+      data-fr-aria="Évaluations et exercices. Accès réservé aux apprenants inscrits.">
 
       <div class="activity-heading">
         <span data-en="Assessments &amp; Exercises" data-fr="Évaluations et exercices">Assessments &amp; Exercises</span>
       </div>
 
       <div class="activity-content">
-
         <div class="activity-visual">
           <div class="sprite visual-assessment"
                role="img"
@@ -903,21 +938,25 @@ body {
           data-fr="Évaluez vos connaissances grâce à des exercices et des évaluations stimulants.">
           Test your knowledge with engaging exercises and assessments.
         </p>
-
       </div>
-
     </article>
 
     <!-- AUTOMATED PRACTICE -->
 
-    <article class="activity-card practice-card">
+    <article class="activity-card practice-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Automated Practice. Access reserved for registered learners."
+      data-en-aria="Automated Practice. Access reserved for registered learners."
+      data-fr-aria="Entraînement interactif. Accès réservé aux apprenants inscrits.">
 
       <div class="activity-heading">
         <span data-en="Automated Practice" data-fr="Entraînement interactif">Automated Practice</span>
       </div>
 
       <div class="activity-content">
-
         <div class="activity-visual">
           <div class="sprite visual-practice"
                role="img"
@@ -929,21 +968,25 @@ body {
           data-fr="Apprenez à votre rythme grâce à des activités d’entraînement interactives.">
           Learn at your own pace with interactive practice activities.
         </p>
-
       </div>
-
     </article>
 
     <!-- ASSIGNMENTS AND HOMEWORK -->
 
-    <article class="activity-card homework-card">
+    <article class="activity-card homework-card"
+      data-restricted-activity
+      tabindex="0"
+      role="button"
+      aria-haspopup="dialog"
+      aria-label="Assignments and Homework. Access reserved for registered learners."
+      data-en-aria="Assignments and Homework. Access reserved for registered learners."
+      data-fr-aria="Devoirs et travaux à faire. Accès réservé aux apprenants inscrits.">
 
       <div class="activity-heading">
         <span data-en="Assignments &amp; Homework" data-fr="Devoirs et travaux à faire">Assignments &amp; Homework</span>
       </div>
 
       <div class="activity-content">
-
         <div class="activity-visual">
           <div class="sprite visual-homework"
                role="img"
@@ -955,9 +998,7 @@ body {
           data-fr="Effectuez les travaux qui vous sont confiés et développez vos compétences.">
           Complete your assigned tasks and build your skills.
         </p>
-
       </div>
-
     </article>
 
   </section>
@@ -987,7 +1028,6 @@ body {
     <!-- MATHEMATICS -->
 
     <article class="subject-card">
-
       <div class="sprite subject-maths"
            role="img" aria-label="Colourful mathematics symbols" data-en-aria="Colourful mathematics symbols" data-fr-aria="Symboles mathématiques colorés"></div>
 
@@ -998,13 +1038,11 @@ body {
         Sets &amp; Logic, Numbers &amp; Operations, Measurement &amp; Size,
         Geometry &amp; Space, Graphs &amp; Statistics.
       </p>
-
     </article>
 
     <!-- ENGLISH LANGUAGE -->
 
     <article class="subject-card">
-
       <div class="sprite subject-english"
            role="img" aria-label="Colourful books representing English language" data-en-aria="Colourful books representing English language" data-fr-aria="Livres colorés représentant la langue anglaise"></div>
 
@@ -1015,13 +1053,11 @@ body {
         Grammar, Vocabulary, Comprehension, Composition,
         Guided Writing, Reading, Phonics and Pronunciation.
       </p>
-
     </article>
 
     <!-- SCIENCE AND TECHNOLOGY -->
 
     <article class="subject-card">
-
       <div class="sprite subject-science"
            role="img" aria-label="Learner exploring human body systems and science" data-en-aria="Learner exploring human body systems and science" data-fr-aria="Élève qui découvre le corps humain et les sciences"></div>
 
@@ -1032,13 +1068,11 @@ body {
         Health Education, Environmental Education and
         Technology &amp; Engineering.
       </p>
-
     </article>
 
     <!-- SOCIAL STUDIES -->
 
     <article class="subject-card">
-
       <div class="sprite subject-social"
            role="img" aria-label="Globe and early human representing history and geography" data-en-aria="Globe and early human representing history and geography" data-fr-aria="Globe et homme préhistorique représentant l’histoire et la géographie"></div>
 
@@ -1049,13 +1083,11 @@ body {
         History, Geography and Citizenship Education, including
         Moral Instruction, Civics and Human Rights.
       </p>
-
     </article>
 
     <!-- ICT -->
 
     <article class="subject-card">
-
       <div class="sprite subject-ict"
            role="img" aria-label="Laptop representing information technology" data-en-aria="Laptop representing information technology" data-fr-aria="Ordinateur portable représentant les technologies de l’information"></div>
 
@@ -1065,13 +1097,11 @@ body {
          data-fr="Technologies de l’information et de la communication et compétences numériques.">
         Information and Communication Technology and digital skills.
       </p>
-
     </article>
 
     <!-- VOCATIONAL STUDIES -->
 
     <article class="subject-card">
-
       <div class="vocational-pictures">
 
         <div class="sprite voc-art"
@@ -1095,18 +1125,39 @@ body {
         Arts &amp; Crafts, Agro-pastoral Activities and Home Economics,
         including Laundry, Cookery, Needlework, Housecraft and Mothercraft.
       </p>
-
     </article>
 
   </section>
-   <!-- IMPORTANT NOTICE -->
+
+  <!-- BLUE ACCESS INFORMATION BAND -->
+
+  <div class="access-information">
+    <div class="access-information-icon" aria-hidden="true">i</div>
+
+    <div>
+      <strong
+        data-en="Welcome! You are free to explore this learning hub."
+        data-fr="Bienvenue ! Vous pouvez explorer librement cet espace d’apprentissage.">
+        Welcome! You are free to explore this learning hub.
+      </strong>
+
+      <span
+        data-en="Access to live lessons, assessments, exercises, automated practice and assignments is reserved for registered learners. Would you like to join us? Book a session with Tutor Sally to get started."
+        data-fr="L’accès aux cours en direct, aux évaluations, aux exercices, aux entraînements interactifs et aux devoirs est réservé aux apprenants inscrits. Vous souhaitez nous rejoindre ? Réservez une séance avec Tutor Sally pour commencer.">
+        Access to live lessons, assessments, exercises, automated practice and assignments is reserved for registered learners. Would you like to join us? Book a session with Tutor Sally to get started.
+      </span>
+    </div>
+  </div>
+
+  <!-- IMPORTANT SAFETY NOTICE -->
 
   <div class="hub-notice">
-
     <div class="notice-icon">!</div>
 
     <div>
-      <strong data-en="Important:" data-fr="Important :">Important:</strong>
+      <strong data-en="Important safety reminder:"
+              data-fr="Important : consigne de sécurité :">Important safety reminder:</strong>
+
       <span data-en="Follow your teacher's instructions to know which learning activities and assignments you should complete. Do not share private passwords or personal information on this website."
             data-fr="Suivez les consignes de votre enseignant(e) pour savoir quelles activités d’apprentissage et quels devoirs vous devez effectuer. Ne partagez pas vos mots de passe privés ni vos informations personnelles sur ce site.">
         Follow your teacher's instructions to know which learning
@@ -1115,23 +1166,63 @@ body {
         on this website.
       </span>
     </div>
-
   </div>
 
   <div class="back-area">
-
     <a class="back-link" href="index.html#learning-areas">
       <span data-en="← Back to Learning Hubs" data-fr="← Retour aux espaces d’apprentissage">← Back to Learning Hubs</span>
     </a>
-
   </div>
 
 </div>
-
 </main>
 
-<footer class="hub-footer">
+<!-- REGISTERED LEARNERS ACCESS MESSAGE -->
 
+<div class="access-modal"
+     id="accessModal"
+     role="dialog"
+     aria-modal="true"
+     aria-labelledby="modalTitle"
+     aria-describedby="modalMessage"
+     aria-hidden="true">
+
+  <div class="access-modal-content">
+
+    <button type="button"
+            class="modal-close"
+            id="modalClose"
+            aria-label="Close message"
+            data-en-aria="Close message"
+            data-fr-aria="Fermer le message">
+      &times;
+    </button>
+
+    <div class="modal-lock-icon" aria-hidden="true">🔒</div>
+
+    <h2 id="modalTitle"
+        data-en="Access Reserved for Registered Learners"
+        data-fr="Accès réservé aux apprenants inscrits">
+      Access Reserved for Registered Learners
+    </h2>
+
+    <p id="modalMessage"
+       data-en="This activity is available to registered learners. Would you like to join us? Book a session with Tutor Sally to get started."
+       data-fr="Cette activité est réservée aux apprenants inscrits. Vous souhaitez nous rejoindre ? Réservez une séance avec Tutor Sally pour commencer.">
+      This activity is available to registered learners. Would you like to join us? Book a session with Tutor Sally to get started.
+    </p>
+
+    <a class="booking-button"
+       href="booking.html#regular-panel"
+       data-en="Book a Session →"
+       data-fr="Réserver une séance →">
+      Book a Session →
+    </a>
+
+  </div>
+</div>
+
+<footer class="hub-footer">
   <div class="footer-inner">
 
     <div>
@@ -1145,13 +1236,17 @@ body {
     </div>
 
   </div>
-
 </footer>
 
 <script>
 (function () {
   const languageButtons = document.querySelectorAll(".language-btn");
   const translatableElements = document.querySelectorAll("[data-en][data-fr]");
+  const modal = document.getElementById("accessModal");
+  const modalClose = document.getElementById("modalClose");
+  const activityCards = document.querySelectorAll("[data-restricted-activity]");
+
+  let previousFocusedElement = null;
 
   function setLanguage(language) {
     document.documentElement.lang = language;
@@ -1181,6 +1276,51 @@ body {
     }
   }
 
+  function openAccessModal(card) {
+    previousFocusedElement = card;
+    modal.classList.add("is-open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.style.overflow = "hidden";
+    modalClose.focus();
+  }
+
+  function closeAccessModal() {
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden", "true");
+    document.body.style.overflow = "";
+
+    if (previousFocusedElement) {
+      previousFocusedElement.focus();
+    }
+  }
+
+  activityCards.forEach(function (card) {
+    card.addEventListener("click", function () {
+      openAccessModal(card);
+    });
+
+    card.addEventListener("keydown", function (event) {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openAccessModal(card);
+      }
+    });
+  });
+
+  modalClose.addEventListener("click", closeAccessModal);
+
+  modal.addEventListener("click", function (event) {
+    if (event.target === modal) {
+      closeAccessModal();
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && modal.classList.contains("is-open")) {
+      closeAccessModal();
+    }
+  });
+
   languageButtons.forEach(function (button) {
     button.addEventListener("click", function () {
       setLanguage(button.dataset.language);
@@ -1188,8 +1328,10 @@ body {
   });
 
   let savedLanguage = "en";
+
   try {
     const storedLanguage = localStorage.getItem("tutorSallyLanguage");
+
     if (storedLanguage === "en" || storedLanguage === "fr") {
       savedLanguage = storedLanguage;
     }
@@ -1202,4 +1344,4 @@ body {
 </script>
 
 </body>
-</html> 
+</html>
