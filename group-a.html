@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Grade 6A Classroom | Tutor Sally Learning Space</title>
+<title>Grade 6 Examination Preparation Hub | Tutor Sally Learning Space</title>
 <link rel="stylesheet" href="assets/style.css">
 
 <style>
@@ -26,7 +26,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 16px;
-  min-height: 220px;
+  min-height: 210px;
   box-shadow: 0 5px 18px rgba(23, 54, 93, 0.08);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -34,11 +34,6 @@
 .area-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 25px rgba(23, 54, 93, 0.15);
-}
-
-.area-card:focus-visible {
-  outline: 3px solid #e3a52b;
-  outline-offset: 4px;
 }
 
 .area-icon {
@@ -65,8 +60,43 @@
   margin: 0;
 }
 
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+}
+
+.subject-card {
+  background: #ffffff;
+  border: 1px solid #dce5ef;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 4px 14px rgba(23, 54, 93, 0.06);
+}
+
+.subject-card h3 {
+  color: #17365d;
+  font-size: 19px;
+  margin: 0 0 10px;
+}
+
+.subject-card p {
+  color: #526174;
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 800px) {
+  .subject-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 650px) {
-  .area-grid {
+  .area-grid,
+  .subject-grid {
     grid-template-columns: 1fr;
     gap: 18px;
   }
@@ -90,99 +120,184 @@
 <body>
 
 <header class="site-header">
-<div class="container navbar">
-<a class="brand" href="index.html">
-<span class="brand-mark">✦</span>
-<span>TUTOR SALLY<small>LEARNING SPACE</small></span>
-</a>
-<nav class="nav-links">
-<a href="index.html">Home</a>
-<a href="learning-groups.html">Learning Groups</a>
-</nav>
-</div>
+  <div class="container navbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">✦</span>
+      <span>TUTOR SALLY<small>LEARNING SPACE</small></span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#learning-areas">Learning Hubs</a>
+    </nav>
+  </div>
 </header>
 
 <main>
 <section class="section">
 <div class="container">
 
-<div class="breadcrumb">
-<a href="index.html">Home</a> /
-<a href="learning-groups.html">Learning Groups</a> / GROUP A
-</div>
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> /
+    <a href="index.html#learning-areas">Learning Hubs</a> /
+    Grade 6 Examination Preparation
+  </div>
 
-<div class="classroom-welcome">
-<div class="classroom-label">GROUP A · LEARNING SPACE</div>
-<h1>Welcome to Your Grade 6A Classroom</h1>
-<p>
-Welcome to your online classroom! Choose a learning area below
-to access your lessons, practise your skills and develop your knowledge.
-Your teacher will share activities and instructions.
-</p>
-</div>
+  <div class="classroom-welcome">
+    <div class="classroom-label">GRADE 6 EXAMINATION PREPARATION</div>
 
-<div class="section-heading" style="margin-bottom:26px">
-<span class="eyebrow">Your learning areas</span>
-<h2>Choose a Learner Area</h2>
-<p>Click on any section to enter your learning area.</p>
-</div>
+    <h1>Welcome to Your Grade 6 Learning Hub</h1>
 
-<div class="area-grid">
+    <p>
+      Welcome to your learning space! Here, you will develop your knowledge,
+      strengthen your skills and prepare confidently for your examinations.
+      Explore your learning activities and follow the instructions shared
+      by your teacher.
+    </p>
+  </div>
 
-<a class="area-card" href="lessons.html">
-<div class="area-icon">📘</div>
-<div>
-<h2>Lessons and Notes</h2>
-<p>Read lesson summaries, explanations and important class notes.</p>
-</div>
-</a>
+  <div class="section-heading" style="margin-bottom:26px">
+    <span class="eyebrow">Your classroom activities</span>
+    <h2>Choose Your Learning Activity</h2>
+    <p>
+      Explore the four main sections of your online classroom.
+      Your teacher will guide you on the activities to complete.
+    </p>
+  </div>
 
-<a class="area-card" href="exercises.html">
-<div class="area-icon">✏️</div>
-<div>
-<h2>Exercises</h2>
-<p>Practise your skills and apply what you have learnt.</p>
-</div>
-</a>
+  <div class="area-grid">
 
-<a class="area-card" href="assessments.html">
-<div class="area-icon">🏅</div>
-<div>
-<h2>Assessments</h2>
-<p>Attempt revision tasks and check your understanding.</p>
-</div>
-</a>
+    <article class="area-card">
+      <div class="area-icon">🎥</div>
+      <div>
+        <h2>Live Lessons</h2>
+        <p>
+          Join your scheduled online lessons and interact with your teacher
+          during live teaching sessions. Meeting details will be shared
+          when lessons are scheduled.
+        </p>
+      </div>
+    </article>
 
-<a class="area-card" href="resources.html">
-<div class="area-icon">📚</div>
-<div>
-<h2>Learning Resources</h2>
-<p>Find additional materials to support your learning.</p>
-</div>
-</a>
+    <article class="area-card">
+      <div class="area-icon">🏅</div>
+      <div>
+        <h2>Assessments &amp; Exercises</h2>
+        <p>
+          Access lesson notes, explanations, exercises and assessment
+          activities to strengthen your understanding.
+        </p>
+      </div>
+    </article>
 
-</div>
+    <article class="area-card">
+      <div class="area-icon">💻</div>
+      <div>
+        <h2>Automated Practice</h2>
+        <p>
+          Practise using interactive learning activities and receive
+          feedback as these features become available.
+        </p>
+      </div>
+    </article>
 
-<div class="notice">
-<strong>Important:</strong> Your teacher will share the correct class activity and assessment instructions. Do not post private passwords or personal details on this website.
-</div>
+    <article class="area-card">
+      <div class="area-icon">📚</div>
+      <div>
+        <h2>Assignments &amp; Homework</h2>
+        <p>
+          Find and complete the learning tasks assigned by your teacher
+          to reinforce what you have learnt.
+        </p>
+      </div>
+    </article>
 
-<p style="margin-top:26px">
-<a class="back-link" href="learning-groups.html">← Back to learning groups</a>
-</p>
+  </div>
+
+  <div class="section-heading" style="margin-top:55px; margin-bottom:20px">
+    <span class="eyebrow">Grade 6 curriculum</span>
+    <h2>Explore Your Learning Areas</h2>
+    <p>
+      Develop your knowledge and skills across the different areas
+      of the Grade 6 curriculum.
+    </p>
+  </div>
+
+  <div class="subject-grid">
+
+    <div class="subject-card">
+      <h3>🔢 Mathematics</h3>
+      <p>
+        Sets &amp; Logic, Numbers &amp; Operations, Measurement &amp; Size,
+        Geometry &amp; Space, Graphs &amp; Statistics.
+      </p>
+    </div>
+
+    <div class="subject-card">
+      <h3>📖 English Language</h3>
+      <p>
+        Grammar, Tenses, Comprehension, Composition, Guided Writing,
+        Reading, Phonics and Pronunciation.
+      </p>
+    </div>
+
+    <div class="subject-card">
+      <h3>🔬 Science &amp; Technology</h3>
+      <p>
+        Health, Environmental Studies and Technological Engineering.
+      </p>
+    </div>
+
+    <div class="subject-card">
+      <h3>🌍 Social Studies</h3>
+      <p>
+        History, Geography and Citizenship Education, including
+        Moral Instruction, Civics and Human Rights.
+      </p>
+    </div>
+
+    <div class="subject-card">
+      <h3>💡 ICT</h3>
+      <p>
+        Information and Communication Technology and digital skills.
+      </p>
+    </div>
+
+    <div class="subject-card">
+      <h3>🎨 Vocational Studies</h3>
+      <p>
+        Arts &amp; Crafts, Agro-pastoral Activities and Home Economics.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="notice" style="margin-top:32px">
+    <strong>Important:</strong>
+    Follow your teacher's instructions to know which learning activities
+    and assignments you should complete. Do not share private passwords
+    or personal information on this website.
+  </div>
+
+  <p style="margin-top:26px">
+    <a class="back-link" href="index.html#learning-areas">
+      ← Back to Learning Hubs
+    </a>
+  </p>
 
 </div>
 </section>
 </main>
 
 <footer class="site-footer">
-<div class="container footer-inner">
-<div>
-<div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
-<div class="footer-note">Every Learner Can Excel.</div>
-</div>
-<div class="footer-note">GROUP A · Grade 6A Classroom</div>
-</div>
+  <div class="container footer-inner">
+    <div>
+      <div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
+      <div class="footer-note">Every Learner Can Excel.</div>
+    </div>
+
+    <div class="footer-note">Grade 6 Examination Preparation Hub</div>
+  </div>
 </footer>
 
 </body>
