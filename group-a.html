@@ -4,114 +4,691 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Grade 6 Examination Preparation Hub | Tutor Sally Learning Space</title>
+
 <link rel="stylesheet" href="assets/style.css">
 
 <style>
-.area-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-  margin-top: 28px;
+:root {
+  --navy: #102b55;
+  --blue: #1764bd;
+  --gold: #ffca38;
+  --text: #203552;
+  --muted: #53657a;
 }
 
-.area-card {
-  text-decoration: none;
-  color: #26364a;
-  background: #ffffff;
-  border: 1px solid #dce5ef;
-  border-radius: 18px;
-  padding: 30px 26px;
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f6f9fe;
+  color: var(--text);
+}
+
+/* HEADER */
+
+.hub-header {
+  background: var(--navy);
+  border-bottom: 5px solid var(--gold);
+  padding: 10px 0;
+}
+
+.hub-nav {
+  width: min(1440px, 94%);
+  margin: auto;
   display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 16px;
-  min-height: 210px;
-  box-shadow: 0 5px 18px rgba(23, 54, 93, 0.08);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
 }
 
-.area-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 25px rgba(23, 54, 93, 0.15);
+.hub-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
 }
 
-.area-icon {
-  width: 66px;
-  height: 66px;
-  border-radius: 16px;
-  background: #edf3fa;
+.hub-brand img {
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+  border-radius: 50%;
+  background: white;
+}
+
+.hub-brand small {
+  display: block;
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+.hub-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.hub-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.hub-nav-links a:hover {
+  color: var(--gold);
+}
+
+/* MAIN CONTAINER */
+
+.hub-container {
+  width: min(1440px, 94%);
+  margin: auto;
+}
+
+.hub-breadcrumb {
+  padding: 18px 0 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.hub-breadcrumb a {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+/* WELCOME SECTION */
+
+.welcome-hero {
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  overflow: hidden;
+  background: linear-gradient(110deg, #ffffff, #eaf3ff);
+  border-radius: 22px;
+  border: 1px solid #dce8f7;
+  box-shadow: 0 7px 22px rgba(23, 54, 93, 0.09);
+  margin: 12px 0 28px;
+}
+
+.welcome-copy {
+  padding: 32px 30px;
+}
+
+.hero-label {
+  display: inline-block;
+  background: var(--navy);
+  color: white;
+  border: 3px solid var(--gold);
+  border-radius: 28px;
+  padding: 10px 20px;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: 0.6px;
+}
+
+.welcome-copy h1 {
+  color: #153d82;
+  font-size: clamp(32px, 4vw, 55px);
+  line-height: 1.08;
+  margin: 20px 0 12px;
+  font-weight: 900;
+}
+
+.hero-motto {
+  color: #1553a4;
+  font-size: 21px;
+  font-weight: 800;
+  font-style: italic;
+  margin: 12px 0;
+}
+
+.welcome-copy p {
+  color: #304a6b;
+  font-size: 17px;
+  line-height: 1.65;
+  max-width: 600px;
+  margin: 0;
+}
+
+.welcome-photo {
+  height: 330px;
+  min-height: 100%;
+  background: #e8f0fa;
+}
+
+.welcome-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 35%;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 36px;
+  gap: 18px;
+  margin: 35px 0 20px;
+  text-align: center;
 }
 
-.area-card h2 {
-  color: #17365d;
-  font-size: 23px;
-  margin: 0 0 9px;
+.section-heading::before,
+.section-heading::after {
+  content: "";
+  height: 4px;
+  background: var(--gold);
+  flex: 1;
+  border-radius: 5px;
 }
 
-.area-card p {
-  color: #526174;
-  font-size: 17px;
-  line-height: 1.6;
+.section-heading h2 {
+  background: var(--navy);
+  color: white;
+  padding: 11px 26px;
+  border-radius: 28px;
   margin: 0;
+  font-size: 23px;
+  font-weight: 800;
 }
+
+/* THE 4 X 4 IMAGE SHEET */
+
+.sprite {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  background-image: url("assets/tutor-sally-visuals.png");
+  background-repeat: no-repeat;
+  background-size: 400% 400%;
+  background-color: #edf4ff;
+  border-radius: 10px;
+}
+
+/* FIRST ROW: FOUR DEVICES */
+
+.device-laptop {
+  background-position: 0% 0%;
+}
+
+.device-desktop {
+  background-position: 33.333% 0%;
+}
+
+.device-tablet {
+  background-position: 66.666% 0%;
+}
+
+.device-phone {
+  background-position: 100% 0%;
+}
+
+/* SECOND ROW: CLASSROOM ACTIVITIES */
+
+.visual-assessment {
+  background-position: 0% 33.333%;
+}
+
+.visual-practice {
+  background-position: 33.333% 33.333%;
+}
+
+.visual-homework {
+  background-position: 66.666% 33.333%;
+}
+
+/* THIRD ROW: LEARNING AREAS */
+
+.subject-maths {
+  background-position: 100% 33.333%;
+}
+
+.subject-english {
+  background-position: 0% 66.666%;
+}
+
+.subject-science {
+  background-position: 33.333% 66.666%;
+}
+
+.subject-social {
+  background-position: 66.666% 66.666%;
+}
+
+.subject-ict {
+  background-position: 100% 66.666%;
+}
+
+/* FOURTH ROW: VOCATIONAL STUDIES */
+
+.voc-art {
+  background-position: 0% 100%;
+}
+
+.voc-agro {
+  background-position: 33.333% 100%;
+}
+
+.voc-home {
+  background-position: 66.666% 100%;
+}
+
+.voc-laundry {
+  background-position: 100% 100%;
+}
+
+/* CLASSROOM ACTIVITY CARDS */
+
+.activity-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.activity-card {
+  overflow: hidden;
+  background: white;
+  border: 2px solid #d9e5f4;
+  border-radius: 19px;
+  box-shadow: 0 5px 15px rgba(23, 54, 93, 0.09);
+  display: flex;
+  flex-direction: column;
+}
+
+.activity-heading {
+  color: white;
+  text-align: center;
+  padding: 13px 8px;
+  font-size: 19px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.live-card {
+  border-color: #2585df;
+}
+
+.live-card .activity-heading {
+  background: #0865cb;
+}
+
+.assessment-card {
+  border-color: #68bd62;
+}
+
+.assessment-card .activity-heading {
+  background: #168e3b;
+}
+
+.practice-card {
+  border-color: #ae78df;
+}
+
+.practice-card .activity-heading {
+  background: #791ac5;
+}
+
+.homework-card {
+  border-color: #f1a04b;
+}
+
+.homework-card .activity-heading {
+  background: #ef7200;
+}
+
+.activity-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.activity-visual {
+  width: 100%;
+  background: #f5f8fd;
+}
+
+.activity-description {
+  padding: 12px 13px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #243f62;
+  font-weight: 700;
+  margin: auto 0 0;
+}
+
+/* FOUR DEVICES UNDER LIVE LESSONS */
+
+.device-row {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+  padding: 10px 8px 0;
+  align-items: end;
+}
+
+.device-item {
+  min-width: 0;
+  text-align: center;
+}
+
+.device-item .sprite {
+  width: 100%;
+  border-radius: 7px;
+}
+
+.device-item span {
+  display: block;
+  color: #123d80;
+  background: #e8f1ff;
+  border-radius: 15px;
+  padding: 5px 2px;
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.live-card .activity-description {
+  padding-top: 10px;
+}
+
+/* LEARNING AREA CARDS */
 
 .subject-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  margin-top: 26px;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 13px;
+  margin: 0 0 28px;
 }
 
 .subject-card {
-  background: #ffffff;
-  border: 1px solid #dce5ef;
-  border-radius: 16px;
-  padding: 22px;
-  box-shadow: 0 4px 14px rgba(23, 54, 93, 0.06);
+  background: white;
+  border: 2px solid #c9d9ed;
+  border-radius: 17px;
+  padding: 11px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(23, 54, 93, 0.07);
+}
+
+.subject-card:nth-child(1) {
+  background: #eef7ff;
+  border-color: #5da9ed;
+}
+
+.subject-card:nth-child(2) {
+  background: #f0f9e9;
+  border-color: #8acb54;
+}
+
+.subject-card:nth-child(3) {
+  background: #f5edff;
+  border-color: #ba8be0;
+}
+
+.subject-card:nth-child(4) {
+  background: #eff8e8;
+  border-color: #8abb55;
+}
+
+.subject-card:nth-child(5) {
+  background: #edf7ff;
+  border-color: #65b3e3;
+}
+
+.subject-card:nth-child(6) {
+  background: #fff2e5;
+  border-color: #eea15d;
+}
+
+.subject-card > .sprite {
+  margin-bottom: 9px;
 }
 
 .subject-card h3 {
-  color: #17365d;
-  font-size: 19px;
-  margin: 0 0 10px;
+  color: white;
+  background: var(--navy);
+  border-radius: 16px;
+  padding: 8px 5px;
+  margin: 5px 0 9px;
+  font-size: 15px;
+  line-height: 1.25;
 }
 
 .subject-card p {
-  color: #526174;
-  font-size: 15px;
-  line-height: 1.6;
+  color: #344c68;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 600;
   margin: 0;
 }
 
-@media (max-width: 800px) {
-  .subject-grid {
+/* FOUR VOCATIONAL ILLUSTRATIONS */
+
+.vocational-pictures {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+  margin-bottom: 9px;
+}
+
+.vocational-pictures .sprite {
+  width: 100%;
+}
+
+/* IMPORTANT NOTICE */
+
+.hub-notice {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  background: #fff1bd;
+  border: 2px solid #f3c34c;
+  border-radius: 17px;
+  padding: 15px 19px;
+  margin: 25px 0;
+  color: #263e62;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.notice-icon {
+  background: #1764bd;
+  color: white;
+  border-radius: 50%;
+  min-width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 23px;
+  font-weight: 900;
+}
+
+.hub-notice strong {
+  color: #123d80;
+}
+
+/* DEVICE GUIDANCE */
+
+.device-guidance {
+  text-align: center;
+  color: #53657a;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 8px auto 25px;
+}
+
+/* BACK LINK AND FOOTER */
+
+.back-area {
+  display: flex;
+  justify-content: flex-end;
+  margin: 22px 0 30px;
+}
+
+.back-link {
+  display: inline-block;
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+  padding: 13px 23px;
+  border-radius: 28px;
+  font-weight: 800;
+  transition: background 0.2s ease;
+}
+
+.back-link:hover {
+  background: #1b5597;
+}
+
+.hub-footer {
+  background: var(--navy);
+  color: white;
+  border-top: 5px solid var(--gold);
+  padding: 24px 0;
+}
+
+.footer-inner {
+  width: min(1440px, 94%);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.footer-brand {
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.footer-motto {
+  color: var(--gold);
+  font-weight: 800;
+  font-style: italic;
+  margin-top: 4px;
+}
+
+.footer-note {
+  font-size: 14px;
+  text-align: right;
+}
+
+/* TABLET AND SMALL LAPTOPS */
+
+@media (max-width: 1050px) {
+  .activity-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .live-card {
+    grid-column: span 2;
+  }
+
+  .subject-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 
+/* MOBILE */
+
 @media (max-width: 650px) {
-  .area-grid,
-  .subject-grid {
+  .hub-nav {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hub-brand {
+    font-size: 19px;
+  }
+
+  .hub-brand img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .hub-nav-links {
+    gap: 20px;
+  }
+
+  .welcome-hero {
     grid-template-columns: 1fr;
-    gap: 18px;
   }
 
-  .area-card {
-    min-height: auto;
-    padding: 24px 22px;
+  .welcome-copy {
+    padding: 25px 20px;
   }
 
-  .area-card h2 {
-    font-size: 21px;
+  .welcome-copy h1 {
+    font-size: 34px;
   }
 
-  .area-card p {
-    font-size: 16px;
+  .hero-motto {
+    font-size: 17px;
+  }
+
+  .welcome-copy p {
+    font-size: 15px;
+  }
+
+  .welcome-photo {
+    height: 260px;
+  }
+
+  .section-heading {
+    gap: 8px;
+  }
+
+  .section-heading::before,
+  .section-heading::after {
+    display: none;
+  }
+
+  .section-heading h2 {
+    font-size: 19px;
+  }
+
+  .activity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .live-card {
+    grid-column: auto;
+  }
+
+  .subject-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .subject-card {
+    padding: 9px;
+  }
+
+  .hub-notice {
+    align-items: flex-start;
+    font-size: 13px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-note {
+    text-align: center;
   }
 }
 </style>
@@ -119,185 +696,377 @@
 
 <body>
 
-<header class="site-header">
-  <div class="container navbar">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">✦</span>
-      <span>TUTOR SALLY<small>LEARNING SPACE</small></span>
+<header class="hub-header">
+
+  <div class="hub-nav">
+
+    <a class="hub-brand" href="index.html">
+
+      <img
+        src="assets/Tutor Sally Learning Space Logo.png"
+        alt="Tutor Sally Learning Space circular logo"
+      >
+
+      <span>
+        TUTOR SALLY
+        <small>LEARNING SPACE</small>
+      </span>
+
     </a>
 
-    <nav class="nav-links">
+    <nav class="hub-nav-links">
       <a href="index.html">Home</a>
       <a href="index.html#learning-areas">Learning Hubs</a>
     </nav>
+
   </div>
+
 </header>
 
 <main>
-<section class="section">
-<div class="container">
 
-  <div class="breadcrumb">
+<div class="hub-container">
+
+  <div class="hub-breadcrumb">
     <a href="index.html">Home</a> /
     <a href="index.html#learning-areas">Learning Hubs</a> /
     Grade 6 Examination Preparation
   </div>
 
-  <div class="classroom-welcome">
-    <div class="classroom-label">GRADE 6 EXAMINATION PREPARATION</div>
+  <!-- WELCOME SECTION -->
 
-    <h1>Welcome to Your Grade 6 Learning Hub</h1>
+  <section class="welcome-hero">
 
-    <p>
-      Welcome to your learning space! Here, you will develop your knowledge,
-      strengthen your skills and prepare confidently for your examinations.
-      Explore your learning activities and follow the instructions shared
-      by your teacher.
-    </p>
+    <div class="welcome-copy">
+
+      <div class="hero-label">
+        GRADE 6 EXAMINATION PREPARATION HUB
+      </div>
+
+      <h1>Welcome to Your Grade 6 Learning Hub!</h1>
+
+      <div class="hero-motto">
+        Learn • Practise • Improve • Succeed
+      </div>
+
+      <p>
+        Welcome to your learning space! Here, you will develop your
+        knowledge, strengthen your skills and prepare confidently
+        for your examinations.
+      </p>
+
+    </div>
+
+    <div class="welcome-photo">
+
+      <img
+        src="assets/Tutor Sally hero.jpg"
+        alt="Tutor Sally working from her online teaching workspace"
+      >
+
+    </div>
+
+  </section>
+
+  <!-- CLASSROOM ACTIVITIES -->
+
+  <div class="section-heading">
+    <h2>Your Classroom Activities</h2>
   </div>
 
-  <div class="section-heading" style="margin-bottom:26px">
-    <span class="eyebrow">Your classroom activities</span>
-    <h2>Choose Your Learning Activity</h2>
-    <p>
-      Explore the four main sections of your online classroom.
-      Your teacher will guide you on the activities to complete.
-    </p>
-  </div>
+  <section class="activity-grid">
 
-  <div class="area-grid">
+    <!-- LIVE LESSONS -->
 
-    <article class="area-card">
-      <div class="area-icon">🎥</div>
-      <div>
-        <h2>Live Lessons</h2>
-        <p>
-          Join your scheduled online lessons and interact with your teacher
-          during live teaching sessions. Meeting details will be shared
-          when lessons are scheduled.
-        </p>
+    <article class="activity-card live-card">
+
+      <div class="activity-heading">
+        Live Lessons
       </div>
+
+      <div class="activity-content">
+
+        <div class="device-row">
+
+          <div class="device-item">
+            <div class="sprite device-laptop"
+                 role="img" aria-label="Laptop"></div>
+            <span>Laptop</span>
+          </div>
+
+          <div class="device-item">
+            <div class="sprite device-desktop"
+                 role="img" aria-label="Desktop computer"></div>
+            <span>Desktop</span>
+          </div>
+
+          <div class="device-item">
+            <div class="sprite device-tablet"
+                 role="img" aria-label="Tablet"></div>
+            <span>Tablet</span>
+          </div>
+
+          <div class="device-item">
+            <div class="sprite device-phone"
+                 role="img" aria-label="Smartphone"></div>
+            <span>Smartphone</span>
+          </div>
+
+        </div>
+
+        <p class="activity-description">
+          Attend your live lessons using any of these four devices.
+        </p>
+
+      </div>
+
     </article>
 
-    <article class="area-card">
-      <div class="area-icon">🏅</div>
-      <div>
-        <h2>Assessments &amp; Exercises</h2>
-        <p>
-          Access lesson notes, explanations, exercises and assessment
-          activities to strengthen your understanding.
-        </p>
+    <!-- ASSESSMENTS AND EXERCISES -->
+
+    <article class="activity-card assessment-card">
+
+      <div class="activity-heading">
+        Assessments &amp; Exercises
       </div>
+
+      <div class="activity-content">
+
+        <div class="activity-visual">
+          <div class="sprite visual-assessment"
+               role="img"
+               aria-label="Assessment checklist and pencil"></div>
+        </div>
+
+        <p class="activity-description">
+          Test your knowledge with engaging exercises and assessments.
+        </p>
+
+      </div>
+
     </article>
 
-    <article class="area-card">
-      <div class="area-icon">💻</div>
-      <div>
-        <h2>Automated Practice</h2>
-        <p>
-          Practise using interactive learning activities and receive
-          feedback as these features become available.
-        </p>
+    <!-- AUTOMATED PRACTICE -->
+
+    <article class="activity-card practice-card">
+
+      <div class="activity-heading">
+        Automated Practice
       </div>
+
+      <div class="activity-content">
+
+        <div class="activity-visual">
+          <div class="sprite visual-practice"
+               role="img"
+               aria-label="Learner practising on a tablet"></div>
+        </div>
+
+        <p class="activity-description">
+          Learn at your own pace with interactive practice activities.
+        </p>
+
+      </div>
+
     </article>
 
-    <article class="area-card">
-      <div class="area-icon">📚</div>
-      <div>
-        <h2>Assignments &amp; Homework</h2>
-        <p>
-          Find and complete the learning tasks assigned by your teacher
-          to reinforce what you have learnt.
-        </p>
+    <!-- ASSIGNMENTS AND HOMEWORK -->
+
+    <article class="activity-card homework-card">
+
+      <div class="activity-heading">
+        Assignments &amp; Homework
       </div>
+
+      <div class="activity-content">
+
+        <div class="activity-visual">
+          <div class="sprite visual-homework"
+               role="img"
+               aria-label="Books, notebook and pen"></div>
+        </div>
+
+        <p class="activity-description">
+          Complete your assigned tasks and build your skills.
+        </p>
+
+      </div>
+
     </article>
 
-  </div>
+  </section>
 
-  <div class="section-heading" style="margin-top:55px; margin-bottom:20px">
-    <span class="eyebrow">Grade 6 curriculum</span>
+  <p class="device-guidance">
+    A reliable internet connection is required for live lessons.
+    Headphones or earphones are recommended, but not compulsory.
+    A laptop is not compulsory.
+  </p>
+
+  <!-- GRADE 6 LEARNING AREAS -->
+
+  <div class="section-heading">
     <h2>Explore Your Learning Areas</h2>
-    <p>
-      Develop your knowledge and skills across the different areas
-      of the Grade 6 curriculum.
-    </p>
   </div>
 
-  <div class="subject-grid">
+  <p style="text-align:center; color:#53657a; margin:-5px 0 20px;">
+    Explore your subjects and develop your knowledge and skills.
+  </p>
 
-    <div class="subject-card">
-      <h3>🔢 Mathematics</h3>
+  <section class="subject-grid">
+
+    <!-- MATHEMATICS -->
+
+    <article class="subject-card">
+
+      <div class="sprite subject-maths"
+           role="img" aria-label="Colourful mathematics symbols"></div>
+
+      <h3>Mathematics</h3>
+
       <p>
         Sets &amp; Logic, Numbers &amp; Operations, Measurement &amp; Size,
         Geometry &amp; Space, Graphs &amp; Statistics.
       </p>
-    </div>
 
-    <div class="subject-card">
-      <h3>📖 English Language</h3>
+    </article>
+
+    <!-- ENGLISH LANGUAGE -->
+
+    <article class="subject-card">
+
+      <div class="sprite subject-english"
+           role="img" aria-label="Colourful books representing English language"></div>
+
+      <h3>English Language</h3>
+
       <p>
-        Grammar, Tenses, Comprehension, Composition, Guided Writing,
-        Reading, Phonics and Pronunciation.
+        Grammar, Vocabulary, Comprehension, Composition,
+        Guided Writing, Reading, Phonics and Pronunciation.
       </p>
-    </div>
 
-    <div class="subject-card">
-      <h3>🔬 Science &amp; Technology</h3>
+    </article>
+
+    <!-- SCIENCE AND TECHNOLOGY -->
+
+    <article class="subject-card">
+
+      <div class="sprite subject-science"
+           role="img" aria-label="Learner exploring human body systems and science"></div>
+
+      <h3>Science &amp; Technology</h3>
+
       <p>
-        Health, Environmental Studies and Technological Engineering.
+        Health Education, Environmental Education and
+        Technology &amp; Engineering.
       </p>
-    </div>
 
-    <div class="subject-card">
-      <h3>🌍 Social Studies</h3>
+    </article>
+
+    <!-- SOCIAL STUDIES -->
+
+    <article class="subject-card">
+
+      <div class="sprite subject-social"
+           role="img" aria-label="Globe and early human representing history and geography"></div>
+
+      <h3>Social Studies</h3>
+
       <p>
         History, Geography and Citizenship Education, including
         Moral Instruction, Civics and Human Rights.
       </p>
-    </div>
 
-    <div class="subject-card">
-      <h3>💡 ICT</h3>
+    </article>
+
+    <!-- ICT -->
+
+    <article class="subject-card">
+
+      <div class="sprite subject-ict"
+           role="img" aria-label="Laptop representing information technology"></div>
+
+      <h3>ICT</h3>
+
       <p>
         Information and Communication Technology and digital skills.
       </p>
-    </div>
 
-    <div class="subject-card">
-      <h3>🎨 Vocational Studies</h3>
+    </article>
+
+    <!-- VOCATIONAL STUDIES -->
+
+    <article class="subject-card">
+
+      <div class="vocational-pictures">
+
+        <div class="sprite voc-art"
+             role="img" aria-label="Arts and crafts materials"></div>
+
+        <div class="sprite voc-agro"
+             role="img" aria-label="Agro-pastoral gardening activities"></div>
+
+        <div class="sprite voc-home"
+             role="img" aria-label="Cookery and needlework"></div>
+
+        <div class="sprite voc-laundry"
+             role="img" aria-label="Laundry and household care"></div>
+
+      </div>
+
+      <h3>Vocational Studies</h3>
+
       <p>
-        Arts &amp; Crafts, Agro-pastoral Activities and Home Economics.
+        Arts &amp; Crafts, Agro-pastoral Activities and Home Economics,
+        including Laundry, Cookery, Needlework, Housecraft and Mothercraft.
       </p>
+
+    </article>
+
+  </section>
+
+  <!-- IMPORTANT NOTICE -->
+
+  <div class="hub-notice">
+
+    <div class="notice-icon">!</div>
+
+    <div>
+      <strong>Important:</strong>
+      Follow your teacher's instructions to know which learning
+      activities and assignments you should complete.
+      Do not share private passwords or personal information
+      on this website.
     </div>
 
   </div>
 
-  <div class="notice" style="margin-top:32px">
-    <strong>Important:</strong>
-    Follow your teacher's instructions to know which learning activities
-    and assignments you should complete. Do not share private passwords
-    or personal information on this website.
-  </div>
+  <div class="back-area">
 
-  <p style="margin-top:26px">
     <a class="back-link" href="index.html#learning-areas">
       ← Back to Learning Hubs
     </a>
-  </p>
+
+  </div>
 
 </div>
-</section>
+
 </main>
 
-<footer class="site-footer">
-  <div class="container footer-inner">
+<footer class="hub-footer">
+
+  <div class="footer-inner">
+
     <div>
       <div class="footer-brand">TUTOR SALLY LEARNING SPACE</div>
-      <div class="footer-note">Every Learner Can Excel.</div>
+      <div class="footer-motto">Every Learner Can Excel.</div>
     </div>
 
-    <div class="footer-note">Grade 6 Examination Preparation Hub</div>
+    <div class="footer-note">
+      Grade 6 Examination Preparation Hub
+    </div>
+
   </div>
+
 </footer>
 
 </body>
