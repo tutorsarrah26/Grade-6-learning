@@ -1,12 +1,9 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Primary 1–5 Learning Support Hub | Tutor Sally Learning Space</title>
-
 <link rel="stylesheet" href="assets/style.css">
 
 <style>
@@ -18,9 +15,7 @@
   --muted: #53657a;
 }
 
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -73,7 +68,8 @@ body {
 .hub-nav-links {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 22px;
+  flex-wrap: wrap;
 }
 
 .hub-nav-links a {
@@ -83,8 +79,29 @@ body {
   font-size: 16px;
 }
 
-.hub-nav-links a:hover {
-  color: var(--gold);
+.hub-nav-links a:hover { color: var(--gold); }
+
+/* LANGUAGE SWITCH */
+
+.language-switch {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.language-switch button {
+  border: 2px solid var(--gold);
+  background: transparent;
+  color: white;
+  padding: 7px 13px;
+  border-radius: 18px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.language-switch button.active {
+  background: var(--gold);
+  color: var(--navy);
 }
 
 /* MAIN CONTAINER */
@@ -120,9 +137,7 @@ body {
   margin: 12px 0 28px;
 }
 
-.welcome-copy {
-  padding: 32px 30px;
-}
+.welcome-copy { padding: 32px 30px; }
 
 .hero-label {
   display: inline-block;
@@ -204,7 +219,7 @@ body {
   font-weight: 800;
 }
 
-/* 4 X 4 IMAGE SHEET */
+/* IMAGE SPRITE SHEET */
 
 .sprite {
   display: block;
@@ -217,77 +232,25 @@ body {
   border-radius: 10px;
 }
 
-/* FIRST ROW: DEVICES */
+.device-laptop { background-position: 0% 0%; }
+.device-desktop { background-position: 33.333% 0%; }
+.device-tablet { background-position: 66.666% 0%; }
+.device-phone { background-position: 100% 0%; }
 
-.device-laptop {
-  background-position: 0% 0%;
-}
+.visual-assessment { background-position: 0% 33.333%; }
+.visual-practice { background-position: 33.333% 33.333%; }
+.visual-homework { background-position: 66.666% 33.333%; }
 
-.device-desktop {
-  background-position: 33.333% 0%;
-}
+.subject-maths { background-position: 100% 33.333%; }
+.subject-english { background-position: 0% 66.666%; }
+.subject-science { background-position: 33.333% 66.666%; }
+.subject-social { background-position: 66.666% 66.666%; }
+.subject-ict { background-position: 100% 66.666%; }
 
-.device-tablet {
-  background-position: 66.666% 0%;
-}
-
-.device-phone {
-  background-position: 100% 0%;
-}
-
-/* SECOND ROW: CLASSROOM ACTIVITIES */
-
-.visual-assessment {
-  background-position: 0% 33.333%;
-}
-
-.visual-practice {
-  background-position: 33.333% 33.333%;
-}
-
-.visual-homework {
-  background-position: 66.666% 33.333%;
-}
-
-/* THIRD ROW: LEARNING AREAS */
-
-.subject-maths {
-  background-position: 100% 33.333%;
-}
-
-.subject-english {
-  background-position: 0% 66.666%;
-}
-
-.subject-science {
-  background-position: 33.333% 66.666%;
-}
-
-.subject-social {
-  background-position: 66.666% 66.666%;
-}
-
-.subject-ict {
-  background-position: 100% 66.666%;
-}
-
-/* FOURTH ROW: VOCATIONAL STUDIES */
-
-.voc-art {
-  background-position: 0% 100%;
-}
-
-.voc-agro {
-  background-position: 33.333% 100%;
-}
-
-.voc-home {
-  background-position: 66.666% 100%;
-}
-
-.voc-laundry {
-  background-position: 100% 100%;
-}
+.voc-art { background-position: 0% 100%; }
+.voc-agro { background-position: 33.333% 100%; }
+.voc-home { background-position: 66.666% 100%; }
+.voc-laundry { background-position: 100% 100%; }
 
 /* ACTIVITY CARDS */
 
@@ -316,37 +279,17 @@ body {
   line-height: 1.2;
 }
 
-.live-card {
-  border-color: #2585df;
-}
+.live-card { border-color: #2585df; }
+.live-card .activity-heading { background: #0865cb; }
 
-.live-card .activity-heading {
-  background: #0865cb;
-}
+.assessment-card { border-color: #68bd62; }
+.assessment-card .activity-heading { background: #168e3b; }
 
-.assessment-card {
-  border-color: #68bd62;
-}
+.practice-card { border-color: #ae78df; }
+.practice-card .activity-heading { background: #791ac5; }
 
-.assessment-card .activity-heading {
-  background: #168e3b;
-}
-
-.practice-card {
-  border-color: #ae78df;
-}
-
-.practice-card .activity-heading {
-  background: #791ac5;
-}
-
-.homework-card {
-  border-color: #f1a04b;
-}
-
-.homework-card .activity-heading {
-  background: #ef7200;
-}
+.homework-card { border-color: #f1a04b; }
+.homework-card .activity-heading { background: #ef7200; }
 
 .activity-content {
   display: flex;
@@ -400,9 +343,7 @@ body {
   font-weight: 800;
 }
 
-.live-card .activity-description {
-  padding-top: 10px;
-}
+.live-card .activity-description { padding-top: 10px; }
 
 /* LEARNING AREAS */
 
@@ -422,39 +363,14 @@ body {
   box-shadow: 0 4px 12px rgba(23, 54, 93, 0.07);
 }
 
-.subject-card:nth-child(1) {
-  background: #eef7ff;
-  border-color: #5da9ed;
-}
+.subject-card:nth-child(1) { background: #eef7ff; border-color: #5da9ed; }
+.subject-card:nth-child(2) { background: #f0f9e9; border-color: #8acb54; }
+.subject-card:nth-child(3) { background: #f5edff; border-color: #ba8be0; }
+.subject-card:nth-child(4) { background: #eff8e8; border-color: #8abb55; }
+.subject-card:nth-child(5) { background: #edf7ff; border-color: #65b3e3; }
+.subject-card:nth-child(6) { background: #fff2e5; border-color: #eea15d; }
 
-.subject-card:nth-child(2) {
-  background: #f0f9e9;
-  border-color: #8acb54;
-}
-
-.subject-card:nth-child(3) {
-  background: #f5edff;
-  border-color: #ba8be0;
-}
-
-.subject-card:nth-child(4) {
-  background: #eff8e8;
-  border-color: #8abb55;
-}
-
-.subject-card:nth-child(5) {
-  background: #edf7ff;
-  border-color: #65b3e3;
-}
-
-.subject-card:nth-child(6) {
-  background: #fff2e5;
-  border-color: #eea15d;
-}
-
-.subject-card > .sprite {
-  margin-bottom: 9px;
-}
+.subject-card > .sprite { margin-bottom: 9px; }
 
 .subject-card h3 {
   color: white;
@@ -483,9 +399,7 @@ body {
   margin-bottom: 9px;
 }
 
-.vocational-pictures .sprite {
-  width: 100%;
-}
+.vocational-pictures .sprite { width: 100%; }
 
 /* IMPORTANT NOTICE */
 
@@ -516,9 +430,7 @@ body {
   font-weight: 900;
 }
 
-.hub-notice strong {
-  color: #123d80;
-}
+.hub-notice strong { color: #123d80; }
 
 /* DEVICE GUIDANCE */
 
@@ -549,9 +461,7 @@ body {
   transition: background 0.2s ease;
 }
 
-.back-link:hover {
-  background: #1b5597;
-}
+.back-link:hover { background: #1b5597; }
 
 .hub-footer {
   background: var(--navy);
@@ -589,17 +499,9 @@ body {
 /* TABLET AND SMALL LAPTOPS */
 
 @media (max-width: 1050px) {
-  .activity-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .live-card {
-    grid-column: span 2;
-  }
-
-  .subject-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
+  .activity-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .live-card { grid-column: span 2; }
+  .subject-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* MOBILE */
@@ -610,121 +512,78 @@ body {
     gap: 12px;
   }
 
-  .hub-brand {
-    font-size: 19px;
-  }
-
-  .hub-brand img {
-    width: 64px;
-    height: 64px;
-  }
+  .hub-brand { font-size: 19px; }
+  .hub-brand img { width: 64px; height: 64px; }
 
   .hub-nav-links {
-    gap: 20px;
+    justify-content: center;
+    gap: 14px;
   }
 
-  .welcome-hero {
-    grid-template-columns: 1fr;
-  }
+  .welcome-hero { grid-template-columns: 1fr; }
+  .welcome-copy { padding: 25px 20px; }
+  .welcome-copy h1 { font-size: 34px; }
+  .hero-motto { font-size: 17px; }
+  .welcome-copy p { font-size: 15px; }
+  .welcome-photo { height: 260px; }
 
-  .welcome-copy {
-    padding: 25px 20px;
-  }
-
-  .welcome-copy h1 {
-    font-size: 34px;
-  }
-
-  .hero-motto {
-    font-size: 17px;
-  }
-
-  .welcome-copy p {
-    font-size: 15px;
-  }
-
-  .welcome-photo {
-    height: 260px;
-  }
-
-  .section-heading {
-    gap: 8px;
-  }
+  .section-heading { gap: 8px; }
 
   .section-heading::before,
-  .section-heading::after {
-    display: none;
-  }
+  .section-heading::after { display: none; }
 
-  .section-heading h2 {
-    font-size: 19px;
-  }
+  .section-heading h2 { font-size: 19px; }
 
-  .activity-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .live-card {
-    grid-column: auto;
-  }
+  .activity-grid { grid-template-columns: 1fr; }
+  .live-card { grid-column: auto; }
 
   .subject-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
   }
 
-  .subject-card {
-    padding: 9px;
-  }
-
-  .hub-notice {
-    align-items: flex-start;
-    font-size: 13px;
-  }
+  .subject-card { padding: 9px; }
+  .hub-notice { align-items: flex-start; font-size: 13px; }
 
   .footer-inner {
     flex-direction: column;
     text-align: center;
   }
 
-  .footer-note {
-    text-align: center;
-  }
+  .footer-note { text-align: center; }
 }
 </style>
 </head>
-
 <body>
 
 <header class="hub-header">
-
   <div class="hub-nav">
 
     <a class="hub-brand" href="index.html">
-
       <img
         src="assets/Tutor Sally Learning Space Logo.png"
         alt="Tutor Sally Learning Space circular logo"
       >
-
       <span>
         TUTOR SALLY
         <small>LEARNING SPACE</small>
       </span>
-
     </a>
 
     <nav class="hub-nav-links">
       <a href="index.html">Home</a>
       <a href="index.html#learning-areas">Learning Hubs</a>
+
+      <div class="language-switch">
+        <button type="button" id="englishBtn" class="active">EN</button>
+        <button type="button" id="frenchBtn">FR</button>
+      </div>
     </nav>
 
   </div>
-
 </header>
 
 <main>
-
 <div class="hub-container">
 
   <div class="hub-breadcrumb">
@@ -759,12 +618,10 @@ body {
     </div>
 
     <div class="welcome-photo">
-
       <img
         src="assets/live online session pic.png"
         alt="Tutor Sally working from her online teaching workspace"
       >
-
     </div>
 
   </section>
@@ -820,7 +677,6 @@ body {
         </p>
 
       </div>
-
     </article>
 
     <!-- ASSESSMENTS AND EXERCISES -->
@@ -832,7 +688,6 @@ body {
       </div>
 
       <div class="activity-content">
-
         <div class="activity-visual">
           <div class="sprite visual-assessment"
                role="img"
@@ -842,9 +697,7 @@ body {
         <p class="activity-description">
           Try fun learning exercises and show what you have learnt.
         </p>
-
       </div>
-
     </article>
 
     <!-- AUTOMATED PRACTICE -->
@@ -856,7 +709,6 @@ body {
       </div>
 
       <div class="activity-content">
-
         <div class="activity-visual">
           <div class="sprite visual-practice"
                role="img"
@@ -866,9 +718,7 @@ body {
         <p class="activity-description">
           Practise your skills, learn from feedback and improve at your own pace.
         </p>
-
       </div>
-
     </article>
 
     <!-- ASSIGNMENTS AND HOMEWORK -->
@@ -880,7 +730,6 @@ body {
       </div>
 
       <div class="activity-content">
-
         <div class="activity-visual">
           <div class="sprite visual-homework"
                role="img"
@@ -890,9 +739,7 @@ body {
         <p class="activity-description">
           Complete the tasks your teacher gives you and practise what you learn.
         </p>
-
       </div>
-
     </article>
 
   </section>
@@ -1043,15 +890,12 @@ body {
   </div>
 
   <div class="back-area">
-
     <a class="back-link" href="index.html#learning-areas">
       ← Back to Learning Hubs
     </a>
-
   </div>
 
 </div>
-
 </main>
 
 <footer class="hub-footer">
@@ -1070,6 +914,236 @@ body {
   </div>
 
 </footer>
+<script>
+const translations = {
+
+  "Home": "Accueil",
+  "Learning Hubs": "Espaces d’apprentissage",
+  "Primary 1–5 Learning Support": "Accompagnement scolaire du primaire 1 au primaire 5",
+
+  "PRIMARY 1–5 LEARNING SUPPORT HUB": "ESPACE D’ACCOMPAGNEMENT SCOLAIRE DU PRIMAIRE 1 AU PRIMAIRE 5",
+
+  "Welcome to Your Primary 1–5 Learning Hub!": "Bienvenue dans ton espace d’apprentissage du primaire 1 au primaire 5 !",
+
+  "Learn • Explore • Practise • Grow": "Apprendre • Explorer • Pratiquer • Progresser",
+
+  "Welcome, young learners! This is your special space to discover, practise new skills and enjoy learning. Explore exciting activities and build your confidence as you learn, one step at a time. Your teacher will guide you according to your class and learning needs.":
+
+  "Bienvenue, chers jeunes apprenants ! Voici ton espace spécial pour découvrir, pratiquer de nouvelles compétences et apprendre avec plaisir. Explore des activités passionnantes et développe ta confiance en toi, étape par étape. Ton enseignante te guidera selon ta classe et tes besoins d’apprentissage.",
+
+  "Your Classroom Activities": "Les activités de ta classe",
+
+  "Live Lessons": "Cours en direct",
+  "Laptop": "Ordinateur portable",
+  "Desktop": "Ordinateur de bureau",
+  "Tablet": "Tablette",
+  "Smartphone": "Téléphone intelligent",
+
+  "Join your live lessons using any of these four devices.":
+
+  "Participe à tes cours en direct à l’aide de l’un de ces quatre appareils.",
+
+  "Assessments & Exercises": "Évaluations et exercices",
+
+  "Try fun learning exercises and show what you have learnt.":
+
+  "Fais des exercices amusants et montre ce que tu as appris.",
+
+  "Automated Practice": "Exercices interactifs",
+
+  "Practise your skills, learn from feedback and improve at your own pace.":
+
+  "Entraîne-toi, apprends grâce aux corrections et progresse à ton propre rythme.",
+
+  "Assignments & Homework": "Devoirs et travaux à faire",
+
+  "Complete the tasks your teacher gives you and practise what you learn.":
+
+  "Réalise les activités données par ton enseignante et mets en pratique ce que tu apprends.",
+
+  "A reliable internet connection is required for live lessons. Headphones or earphones are recommended, but not compulsory. A laptop is not compulsory.":
+
+  "Une connexion Internet fiable est nécessaire pour les cours en direct. Un casque ou des écouteurs sont recommandés, mais pas obligatoires. Il n’est pas nécessaire d’avoir un ordinateur portable.",
+
+  "Explore Your Learning Areas": "Découvre tes domaines d’apprentissage",
+
+  "Discover, explore and develop your skills across different subjects.":
+
+  "Découvre différentes matières et développe tes compétences.",
+
+  "Mathematics": "Mathématiques",
+
+  "Numbers and counting, basic operations, shapes, patterns, measurement and simple graphs.":
+
+  "Les nombres et le comptage, les opérations de base, les formes, les motifs, les mesures et les graphiques simples.",
+
+  "English Language": "Langue anglaise",
+
+  "Phonics, sounds, vocabulary, grammar, reading, comprehension, handwriting and guided writing.":
+
+  "Les sons, la phonétique, le vocabulaire, la grammaire, la lecture, la compréhension, l’écriture et la rédaction guidée.",
+
+  "Science & Technology": "Sciences et technologie",
+
+  "Our bodies, health, plants, animals, the environment and simple technology activities.":
+
+  "Le corps humain, la santé, les plantes, les animaux, l’environnement et des activités simples de technologie.",
+
+  "Social Studies": "Études sociales",
+
+  "Family, community, our environment, history, geography, citizenship and good values.":
+
+  "La famille, la communauté, notre environnement, l’histoire, la géographie, la citoyenneté et les bonnes valeurs.",
+
+  "ICT": "TIC",
+
+  "Getting to know computers and digital devices, basic computer skills and safe technology use.":
+
+  "La découverte des ordinateurs et des appareils numériques, les compétences informatiques de base et l’utilisation responsable de la technologie.",
+
+  "Vocational Studies": "Enseignement pratique",
+
+  "Arts & Crafts, Agro-pastoral Activities and Home Economics, including Laundry, Cookery, Needlework, Housecraft and Mothercraft.":
+
+  "Les arts et travaux manuels, les activités agro-pastorales et l’économie familiale, notamment la lessive, la cuisine, la couture, l’entretien de la maison et les soins maternels.",
+
+  "Important:": "Important :",
+
+  "Follow your teacher's instructions to know which activities and assignments you should complete. Ask for help whenever you need it. Do not share private passwords or personal information on this website.":
+
+  "Suis les consignes de ton enseignante pour savoir quelles activités et quels devoirs tu dois faire. Demande de l’aide chaque fois que tu en as besoin. Ne partage pas tes mots de passe ni tes informations personnelles sur ce site.",
+
+  "← Back to Learning Hubs": "← Retour aux espaces d’apprentissage",
+
+  "TUTOR SALLY LEARNING SPACE": "ESPACE D’APPRENTISSAGE TUTOR SALLY",
+
+  "Every Learner Can Excel.": "Chaque apprenant peut réussir.",
+
+  "Primary 1–5 Learning Support Hub": "Espace d’accompagnement scolaire du primaire 1 au primaire 5",
+
+  /* IMAGE DESCRIPTIONS */
+
+  "Laptop": "Ordinateur portable",
+  "Desktop computer": "Ordinateur de bureau",
+  "Tablet": "Tablette",
+  "Smartphone": "Téléphone intelligent",
+  "Assessment checklist and pencil": "Liste de contrôle et crayon pour les évaluations",
+  "Young learner practising on a tablet": "Jeune apprenant qui s’exerce sur une tablette",
+  "Colourful books, notebook and pen": "Livres colorés, cahier et stylo",
+  "Colourful mathematical symbols": "Symboles mathématiques colorés",
+  "Colourful books representing English language": "Livres colorés représentant la langue anglaise",
+  "Young learner exploring the human body and science": "Jeune apprenant découvrant le corps humain et les sciences",
+  "Globe and early human representing history and geography": "Globe et représentation de l’histoire et de la géographie",
+  "Laptop representing information technology": "Ordinateur représentant les technologies de l’information",
+  "Arts and crafts materials": "Matériel d’arts et travaux manuels",
+  "Plants and gardening tools": "Plantes et outils de jardinage",
+  "Cooking and needlework materials": "Matériel de cuisine et de couture",
+  "Laundry and household care materials": "Matériel de lessive et d’entretien ménager",
+  "Tutor Sally working from her online teaching workspace": "Tutor Sally dans son espace de travail et d’enseignement en ligne",
+  "Tutor Sally Learning Space circular logo": "Logo circulaire de Tutor Sally Learning Space"
+
+};
+
+const englishBtn = document.getElementById("englishBtn");
+const frenchBtn = document.getElementById("frenchBtn");
+
+const originalText = new Map();
+const originalAttributes = new Map();
+
+function setLanguage(language) {
+
+  const walker = document.createTreeWalker(
+    document.body,
+    NodeFilter.SHOW_TEXT
+  );
+
+  let node;
+
+  while (node = walker.nextNode()) {
+
+    if (!originalText.has(node)) {
+      originalText.set(node, node.nodeValue);
+    }
+
+    const original = originalText.get(node);
+    const cleanText = original.trim();
+
+    if (language === "fr" && translations[cleanText]) {
+
+      node.nodeValue = original.replace(
+        cleanText,
+        translations[cleanText]
+      );
+
+    } else {
+
+      node.nodeValue = original;
+
+    }
+  }
+
+  /* Translate image descriptions and alternative text */
+
+  document.querySelectorAll("[aria-label], img[alt]").forEach(element => {
+
+    ["aria-label", "alt"].forEach(attribute => {
+
+      if (!element.hasAttribute(attribute)) return;
+
+      const key = element.tagName + "-" + attribute;
+
+      if (!originalAttributes.has(element)) {
+        originalAttributes.set(element, {});
+      }
+
+      const saved = originalAttributes.get(element);
+
+      if (saved[attribute] === undefined) {
+        saved[attribute] = element.getAttribute(attribute);
+      }
+
+      const original = saved[attribute];
+
+      if (language === "fr" && translations[original]) {
+        element.setAttribute(attribute, translations[original]);
+      } else {
+        element.setAttribute(attribute, original);
+      }
+
+    });
+
+  });
+
+  document.documentElement.lang = language;
+
+  document.title = language === "fr"
+    ? "Espace d’accompagnement scolaire du primaire 1 au primaire 5 | Tutor Sally Learning Space"
+    : "Primary 1–5 Learning Support Hub | Tutor Sally Learning Space";
+
+  englishBtn.classList.toggle("active", language === "en");
+  frenchBtn.classList.toggle("active", language === "fr");
+
+  localStorage.setItem("tutorSallyLanguage", language);
+}
+
+/* LANGUAGE BUTTON EVENTS */
+
+englishBtn.addEventListener("click", function() {
+  setLanguage("en");
+});
+
+frenchBtn.addEventListener("click", function() {
+  setLanguage("fr");
+});
+
+/* RESTORE THE LAST SELECTED LANGUAGE */
+
+const savedLanguage =
+  localStorage.getItem("tutorSallyLanguage") || "en";
+
+setLanguage(savedLanguage);
+
+</script>
 
 </body>
 </html>
