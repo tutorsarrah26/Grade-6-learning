@@ -1,4 +1,4 @@
-```html  
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -17,12 +17,12 @@
       --brand-muted: #5c6c80;
       --brand-pale: #edf4ff;
     }
-    
+
     body {
       background: #f7f9fd;
       color: var(--brand-ink);
     }
-    
+
     .site-header {
       min-height: 110px;
       height: auto;
@@ -113,7 +113,7 @@
       top: -210px;
       box-shadow: 0 0 0 42px rgba(255,255,255,.035),0 0 0 84px rgba(255,255,255,.025);
     }
-    
+
     .home-hero-inner {
       position: relative;
       z-index: 1;
@@ -159,7 +159,7 @@
       letter-spacing: .2px;
       background: rgba(255,255,255,.08);
     }
-    
+
     .hero-actions {
       display: flex;
       gap: 12px;
@@ -271,64 +271,63 @@
       margin: 0;
       line-height: 1.7;
     }
-    
 
-/* WELCOME MESSAGE PANEL */
+    /* WELCOME MESSAGE PANEL */
 
-.welcome-programmes-panel {
-  background: #edf4ff;
-  border-left: 6px solid #f6c84d;
-  border-radius: 16px;
-  padding: 28px 32px;
-  margin: 0 auto 45px;
-  max-width: 100%;
-  box-shadow: 0 7px 22px rgba(18, 48, 83, 0.07);
-  text-align: left;
-}
+    .welcome-programmes-panel {
+      background: #edf4ff;
+      border-left: 6px solid #f6c84d;
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin: 0 auto 45px;
+      max-width: 100%;
+      box-shadow: 0 7px 22px rgba(18, 48, 83, 0.07);
+      text-align: left;
+    }
 
-.welcome-programmes-panel h2 {
-  color: #102f60;
-  font-size: 27px;
-  margin: 0 0 12px;
-}
+    .welcome-programmes-panel h2 {
+      color: #102f60;
+      font-size: 27px;
+      margin: 0 0 12px;
+    }
 
-.welcome-programmes-panel h3 {
-  color: #1458b8;
-  font-size: 20px;
-  margin: 20px 0 8px;
-}
+    .welcome-programmes-panel h3 {
+      color: #1458b8;
+      font-size: 20px;
+      margin: 20px 0 8px;
+    }
 
-.welcome-programmes-panel p {
-  color: #26384f;
-  font-size: 16px;
-  line-height: 1.8;
-  margin: 8px 0;
-}
+    .welcome-programmes-panel p {
+      color: #26384f;
+      font-size: 16px;
+      line-height: 1.8;
+      margin: 8px 0;
+    }
 
-/* REGISTERED MEMBERS HOLDER */
+    /* REGISTERED MEMBERS HOLDER */
 
-.registered-heading {
-  display: block;
-  width: 100%;
-  background: #102f60;
-  color: #ffffff !important;
-  font-size: 27px !important;
-  font-weight: 800;
-  text-align: center;
-  letter-spacing: 1.5px;
-  padding: 20px 15px;
-  border-radius: 12px;
-  margin: 35px 0 20px;
-  box-sizing: border-box;
-}
+    .registered-heading {
+      display: block;
+      width: 100%;
+      background: #102f60;
+      color: #ffffff !important;
+      font-size: 27px !important;
+      font-weight: 800;
+      text-align: center;
+      letter-spacing: 1.5px;
+      padding: 20px 15px;
+      border-radius: 12px;
+      margin: 35px 0 20px;
+      box-sizing: border-box;
+    }
 
     /* FOUR PROGRAMME CARDS */
 
-  .learning-areas {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
+    .learning-areas {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
 
     .learning-card {
       background: #fff;
@@ -369,14 +368,15 @@
     }
 
     .teacher-mentorship-image {
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 14px;
-  margin-bottom: 16px;
-  display: block;
-}
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 14px;
+      margin-bottom: 16px;
+      display: block;
+    }
+
     .learning-card h3 {
       color: #153765;
       font-size: 20px;
@@ -409,7 +409,7 @@
       color: #175bb0;
       font-size: 14px;
     }
-    
+
     .card-action.disabled {
       color: #8b98a9;
       cursor: default;
@@ -626,164 +626,289 @@
       border-bottom: 1px solid #e1eaf5;
     }
 
-   
-/* ONLINE LESSONS AND TUTORING */
+    .online-tutoring-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 30px;
+      align-items: start;
+    }
 
-.online-tutoring-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 30px;
-  align-items: start;
-}
+    /* Picture and booking card side by side */
 
-/* Picture and booking card side by side */
+    .online-tutoring-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      align-items: stretch;
+    }
 
-.online-tutoring-top {
-  display: grid;
-grid-template-columns: 1fr 1fr;
-  gap: 30px;
-  align-items: stretch;
-}
-/* Tutoring picture */
+    .online-tutoring-photo-card {
+      background: #ffffff;
+      padding: 12px;
+      border: 1px solid #dce6f1;
+      border-radius: 22px;
+      box-shadow: 0 16px 38px rgba(18,48,83,.12);
+      display: flex;
+      align-items: center;
+    }
 
-.online-tutoring-photo-card {
-  background: #ffffff;
-  padding: 12px;
-  border: 1px solid #dce6f1;
-  border-radius: 22px;
-  box-shadow: 0 16px 38px rgba(18,48,83,.12);
-  display: flex;
-  align-items: center;
-}
+    .online-tutoring-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 15px;
+    }
 
-.online-tutoring-photo {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-radius: 15px;
-}
+    /* BOOKING CARD */
 
-/* Booking card */
+    .booking-card {
+      background: #ffffff;
+      color: #102b55;
+      padding: 20px 22px;
+      border: 2px solid #ffcf4d;
+      border-radius: 22px;
+      box-shadow: 0 16px 38px rgba(18,48,83,.12);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      gap: 0;
+      box-sizing: border-box;
+    }
 
-.booking-card {
-  background: #174b91;
-  color: #ffffff;
-  padding: 28px 24px;
-  border: 2px solid #ffcf4d;
-  border-radius: 22px;
-  box-shadow: 0 16px 38px rgba(18,48,83,.18);
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-}
+    .booking-card-icon {
+      font-size: 29px;
+      line-height: 1;
+      margin-bottom: 7px;
+    }
 
-.booking-card-icon {
-  font-size: 38px;
-  margin-bottom: 10px;
-}
+    .booking-card h2 {
+      color: #102b55;
+      font-size: clamp(21px, 2.2vw, 27px);
+      line-height: 1.15;
+      margin: 0 0 10px;
+      font-weight: 900;
+    }
 
-.booking-card h2 {
-  color: #ffffff;
-  font-size: clamp(25px, 3vw, 34px);
-  line-height: 1.2;
-  margin: 0 0 14px;
-}
+    .booking-card p {
+      color: #34506f;
+      font-size: 14px;
+      line-height: 1.45;
+      margin: 0 0 10px;
+    }
 
-.booking-card p {
-  color: #ffffff;
-  font-size: 15px;
-  line-height: 1.7;
-  margin: 0 0 16px;
-}
+    /* MAIN RED BOOKING BUTTON */
 
-.trial-offer {
-  background: #fff8e8;
-  color: #17345e;
-  border: 2px solid #ffcf4d;
-  border-radius: 12px;
-  padding: 13px 16px;
-  font-weight: 800;
-  font-size: 15px;
-  text-align: center;
-  width: 100%;
-  margin: 4px 0 18px;
-}
+    .booking-main-button {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      background: #c93636;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 900;
+      font-size: clamp(21px, 2.4vw, 28px);
+      line-height: 1.15;
+      padding: 13px 12px;
+      border-radius: 12px;
+      margin: 0;
+      box-shadow: 0 6px 15px rgba(160, 30, 30, .2);
+      animation: bookingButtonMotion 2.1s ease-out both;
+    }
 
-.booking-card-button {
-  display: inline-block;
-  background: #ffcf4d;
-  color: #102b55;
-  text-decoration: none;
-  font-weight: 800;
-  font-size: 15px;
-  padding: 14px 22px;
-  border-radius: 10px;
-  margin-top: 5px;
-  transition: transform .2s ease, background .2s ease;
-}
+    .booking-main-button:hover {
+      background: #a92727;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
 
-.booking-card-button:hover {
-  background: #ffe18a;
-  transform: translateY(-2px);
-}
+    .booking-main-caption {
+      color: #52647a !important;
+      font-size: 13px !important;
+      font-weight: 700;
+      line-height: 1.3 !important;
+      margin: 5px 0 12px !important;
+    }
 
-/* Online tutoring information */
+    /* TWO GENTLE PULSES AFTER ENTRANCE */
 
-.online-tutoring-copy h2 {
-  color: #153765;
-  font-size: clamp(28px,3.4vw,40px);
-  line-height: 1.16;
-  margin: 12px 0 16px;
-}
+    @keyframes bookingButtonMotion {
+      0% {
+        opacity: 0;
+        transform: scale(.88) translateY(8px);
+      }
+      18% {
+        opacity: 1;
+        transform: scale(1.04) translateY(0);
+      }
+      28% {
+        transform: scale(1);
+      }
+      45% {
+        transform: scale(1.035);
+      }
+      57% {
+        transform: scale(1);
+      }
+      73% {
+        transform: scale(1.035);
+      }
+      85% {
+        transform: scale(1);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
 
-.online-tutoring-copy > p {
-  color: #52647a;
-  font-size: 16px;
-  line-height: 1.8;
-  margin: 0 0 18px;
-}
+    /* TRIAL LESSON CARD */
 
-.online-tutoring-list {
-  list-style: none;
-  padding: 0;
-  margin: 20px 0;
-  display: grid;
-  gap: 12px;
-}
+    .trial-offer {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      background: #2468b8;
+      color: #ffffff;
+      border: 2px solid #174b91;
+      border-radius: 12px;
+      padding: 11px 12px;
+      text-decoration: none;
+      text-align: center;
+      margin: 0 0 9px;
+      transition: transform .2s ease, background .2s ease;
+    }
 
-.online-tutoring-list li {
-  background: #edf4ff;
-  border-left: 4px solid #e2b33d;
-  border-radius: 10px;
-  padding: 13px 15px;
-  color: #34506f;
-  font-size: 15px;
-  font-weight: 700;
-}
+    .trial-offer:hover {
+      background: #174b91;
+      color: #ffffff;
+      transform: translateY(-2px);
+    }
 
-.online-tutoring-note {
-  margin: 20px 0;
-  padding: 18px 20px;
-  background: #f7f9fd;
-  border: 1px solid #dce6f1;
-  border-radius: 14px;
-  color: #193c6d;
-  font-weight: 700;
-  line-height: 1.7;
-}
+    .trial-offer-heading {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      column-gap: 10px;
+      row-gap: 3px;
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.3;
+    }
 
-/* Mobile layout */
+    .trial-offer-price {
+      font-size: 13px;
+      font-weight: 800;
+      color: #ffffff;
+      white-space: nowrap;
+    }
 
-@media (max-width: 700px) {
-  .online-tutoring-top {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
+    .trial-offer-description {
+      display: block;
+      font-size: 12px;
+      line-height: 1.35;
+      font-weight: 600;
+      margin-top: 5px;
+      color: #ffffff;
+    }
 
-  .booking-card {
-    padding: 25px 22px;
-  }
+    /* LEARNING PROGRAMME CARD */
+
+    .programme-offer {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      background: #ffcf4d;
+      color: #102b55;
+      border: 2px solid #e4b638;
+      border-radius: 12px;
+      padding: 11px 12px;
+      text-decoration: none;
+      text-align: center;
+      margin: 0;
+      transition: transform .2s ease, background .2s ease;
+    }
+
+    .programme-offer:hover {
+      background: #ffe18a;
+      color: #102b55;
+      transform: translateY(-2px);
+    }
+
+    .programme-offer strong {
+      display: block;
+      font-size: 16px;
+      font-weight: 900;
+      line-height: 1.3;
+    }
+
+    .programme-offer span {
+      display: block;
+      font-size: 12px;
+      line-height: 1.35;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .booking-main-button {
+        animation: none;
+      }
+
+      .booking-main-button,
+      .trial-offer,
+      .programme-offer {
+        transition: none;
+      }
+    }
+
+    /* ONLINE TUTORING INFORMATION */
+
+    .online-tutoring-copy h2 {
+      color: #153765;
+      font-size: clamp(28px,3.4vw,40px);
+      line-height: 1.16;
+      margin: 12px 0 16px;
+    }
+
+    .online-tutoring-copy > p {
+      color: #52647a;
+      font-size: 16px;
+      line-height: 1.8;
+      margin: 0 0 18px;
+    }
+
+    .online-tutoring-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+      display: grid;
+      gap: 12px;
+    }
+
+    .online-tutoring-list li {
+      background: #edf4ff;
+      border-left: 4px solid #e2b33d;
+      border-radius: 10px;
+      padding: 13px 15px;
+      color: #34506f;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .online-tutoring-note {
+      margin: 20px 0;
+      padding: 18px 20px;
+      background: #f7f9fd;
+      border: 1px solid #dce6f1;
+      border-radius: 14px;
+      color: #193c6d;
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
     .online-tutoring-actions {
       display: flex;
       flex-wrap: wrap;
@@ -957,6 +1082,17 @@ grid-template-columns: 1fr 1fr;
       }
     }
 
+    @media (max-width:700px) {
+      .online-tutoring-top {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .booking-card {
+        padding: 20px 18px;
+      }
+    }
+
     @media(max-width:620px) {
       .container {
         width: min(100% - 28px,1120px);
@@ -1035,233 +1171,216 @@ grid-template-columns: 1fr 1fr;
         font-size: 12px;
         gap: 8px;
       }
+
+      .trial-offer-heading {
+        column-gap: 7px;
+      }
+
+      .booking-card h2 {
+        font-size: 23px;
+      }
     }
-   }  
-  } 
-.registered-heading {
-  color: #102b55;
-  font-size: 2rem;
-  font-weight: 800;
-  text-align: center;
-  letter-spacing: 1px;
-  margin: 35px 0 15px;
-}
 
-/* FOUR LEARNING HUB PROGRAMME ROWS */
+    /* FOUR LEARNING HUB PROGRAMME ROWS */
 
-.programme-list {
-  display: flex;
-  flex-direction: column;
-  gap: 22px;
-  margin: 30px auto;
-  max-width: 1100px;
-}
+    .programme-list {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+      margin: 30px auto;
+      max-width: 1100px;
+    }
 
+    .programme-row {
+      display: flex;
+      flex-direction: column;
+      align-items: stretch;
+      padding: 14px;
+      background: #ffffff;
+      border: 1px solid #dce6f1;
+      border-top: 6px solid #1458b8;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(18, 48, 83, 0.08);
+      text-decoration: none;
+      color: inherit;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
 
-/* FOUR HUBS - TWO-COLUMN CARD LAYOUT */
+    .programme-row:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(18, 48, 83, 0.13);
+    }
 
-.programme-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 28px;
-  margin: 30px auto;
-  max-width: 1100px;
-}
+    .programme-image {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: 210px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
 
-.programme-row {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  padding: 14px;
-  background: #ffffff;
-  border: 1px solid #dce6f1;
-  border-top: 6px solid #1458b8;
-  border-radius: 18px;
-  box-shadow: 0 8px 24px rgba(18, 48, 83, 0.08);
-  text-decoration: none;
-  color: inherit;
-  overflow: hidden;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
+    .programme-row:nth-child(3) .programme-image {
+      object-position: center top;
+    }
 
-.programme-row:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 28px rgba(18, 48, 83, 0.13);
-}
+    .programme-content {
+      background: #ffffff;
+      padding: 18px 10px 12px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
 
-.programme-image {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: 210px;
-  object-fit: cover;
-  border-radius: 12px;
-}
-/* SHOW THE TOP OF THE HUB 3 IMAGE */
+    .programme-content h3 {
+      color: #102f60;
+      font-size: 21px;
+      line-height: 1.35;
+      margin: 10px 0 12px;
+    }
 
-.programme-row:nth-child(3) .programme-image {
-  object-position: center top;
-}
-.programme-content {
-  background: #ffffff;
-  padding: 18px 10px 12px;
-  display: flex;
-  flex-direction: column;
-  flex: 1;
-}
+    .programme-content p {
+      color: #344b65;
+      font-size: 15px;
+      line-height: 1.65;
+      margin: 0 0 14px;
+    }
 
-.programme-content h3 {
-  color: #102f60;
-  font-size: 21px;
-  line-height: 1.35;
-  margin: 10px 0 12px;
-}
+    .programme-label {
+      display: inline-block;
+      align-self: flex-start;
+      background: #edf4ff;
+      color: #1458b8;
+      padding: 7px 12px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
 
-.programme-content p {
-  color: #344b65;
-  font-size: 15px;
-  line-height: 1.65;
-  margin: 0 0 14px;
-}
+    .coming-soon-label {
+      background: #fff0f0;
+      color: #c62828;
+    }
 
-.programme-label {
-  display: inline-block;
-  align-self: flex-start;
-  background: #edf4ff;
-  color: #1458b8;
-  padding: 7px 12px;
-  border-radius: 20px;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.5px;
-}
+    .programme-link {
+      display: inline-block;
+      color: #1458b8;
+      font-size: 14px;
+      font-weight: 800;
+      margin-top: auto;
+      padding-top: 10px;
+    }
 
-.coming-soon-label {
-  background: #fff0f0;
-  color: #c62828;
-}
+    .programme-row:focus-visible {
+      outline: 3px solid #f6c84d;
+      outline-offset: 4px;
+    }
 
-.programme-link {
-  display: inline-block;
-  color: #1458b8;
-  font-size: 14px;
-  font-weight: 800;
-  margin-top: auto;
-  padding-top: 10px;
-}
+    /* MOBILE PROGRAMME CARDS */
 
-.programme-row:focus-visible {
-  outline: 3px solid #f6c84d;
-  outline-offset: 4px;
-}
+    @media (max-width: 700px) {
+      .programme-list {
+        grid-template-columns: 1fr;
+        gap: 22px;
+      }
 
-/* MOBILE LAYOUT */
+      .programme-image {
+        height: 200px;
+      }
 
-@media (max-width: 700px) {
-  .programme-list {
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
+      .programme-content {
+        padding: 18px 10px 12px;
+      }
 
-  .programme-image {
-    height: 200px;
-  }
+      .programme-content h3 {
+        font-size: 20px;
+      }
 
-  .programme-content {
-    padding: 18px 10px 12px;
-  }
+      .programme-content p {
+        font-size: 15px;
+      }
+    }
 
-  .programme-content h3 {
-    font-size: 20px;
-  }
+    /* FOUR WELCOME AUDIENCE CARDS */
 
-  .programme-content p {
-    font-size: 15px;
-  }
-}
+    .welcome-audience-list {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      width: 100%;
+      max-width: 900px;
+      margin: 18px auto 25px;
+      text-align: left;
+    }
 
-/* FOUR WELCOME AUDIENCE CARDS */
+    .welcome-audience-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 15px;
+      background: #ffffff;
+      border: 1px solid #dce6f1;
+      border-left: 5px solid #1458b8;
+      border-radius: 16px;
+      box-shadow: 0 6px 18px rgba(18, 48, 83, 0.07);
+    }
 
-.welcome-audience-list {
-  display: flex;
-  flex-direction: column;
-  gap: 18px;
-  width: 100%;
-  max-width: 900px;
-  margin: 18px auto 25px;
-  text-align: left;
-}
+    .welcome-audience-image {
+      display: block;
+      width: 28%;
+      max-width: 180px;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      border-radius: 11px;
+      flex-shrink: 0;
+    }
 
-.welcome-audience-card {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-  padding: 15px;
-  background: #ffffff;
-  border: 1px solid #dce6f1;
-  border-left: 5px solid #1458b8;
-  border-radius: 16px;
-  box-shadow: 0 6px 18px rgba(18, 48, 83, 0.07);
-}
+    .welcome-audience-content {
+      flex: 1;
+      min-width: 0;
+    }
 
-.welcome-audience-image {
-  display: block;
-  width: 28%;
-  max-width: 180px;
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  border-radius: 11px;
-  flex-shrink: 0;
-}
+    .welcome-audience-content h3 {
+      color: #153765;
+      font-size: 18px;
+      line-height: 1.35;
+      margin: 0 0 8px;
+    }
 
-.welcome-audience-content {
-  flex: 1;
-  min-width: 0;
-}
+    .welcome-audience-content p {
+      color: #52647a;
+      font-size: 15px;
+      line-height: 1.7;
+      margin: 0;
+    }
 
-.welcome-audience-content h3 {
-  color: #153765;
-  font-size: 18px;
-  line-height: 1.35;
-  margin: 0 0 8px;
-}
+    @media (max-width: 620px) {
+      .welcome-audience-list {
+        gap: 14px;
+      }
 
-.welcome-audience-content p {
-  color: #52647a;
-  font-size: 15px;
-  line-height: 1.7;
-  margin: 0;
-}
+      .welcome-audience-card {
+        gap: 12px;
+        padding: 11px;
+      }
 
-/* MOBILE DISPLAY */
+      .welcome-audience-image {
+        width: 30%;
+        max-width: 125px;
+      }
 
-@media (max-width: 620px) {
-  .welcome-audience-list {
-    gap: 14px;
-  }
+      .welcome-audience-content h3 {
+        font-size: 16px;
+      }
 
-  .welcome-audience-card {
-    gap: 12px;
-    padding: 11px;
-  }
-
-  .welcome-audience-image {
-    width: 30%;
-    max-width: 125px;
-  }
-
-  .welcome-audience-content h3 {
-    font-size: 16px;
-  }
-
-  .welcome-audience-content p {
-    font-size: 13px;
-    line-height: 1.55;
-  }
-}
-
-    
-</style>
+      .welcome-audience-content p {
+        font-size: 13px;
+        line-height: 1.55;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -1312,7 +1431,7 @@ grid-template-columns: 1fr 1fr;
       </div>
 
       <div class="hero-photo-wrap">
-   <img class="hero-photo" src="assets/hub-00-tutor-sally-homepage-pic.png" alt="Tutor Sally in her online learning space">
+        <img class="hero-photo" src="assets/hub-00-tutor-sally-homepage-pic.png" alt="Tutor Sally in her online learning space">
         <div class="photo-caption" data-en="Your educator and learning guide" data-fr="Votre enseignante et guide d’apprentissage">Your educator and learning guide</div>
       </div>
 
@@ -1333,491 +1452,536 @@ grid-template-columns: 1fr 1fr;
 
   <!-- ONLINE LESSONS AND TUTORING -->
 
-<section class="home-section online-tutoring-section" id="online-tutoring">
-  <div class="container online-tutoring-grid">
+  <section class="home-section online-tutoring-section" id="online-tutoring">
+    <div class="container online-tutoring-grid">
 
-    <!-- TOP ROW: PICTURE AND BOOKING CARD -->
-    <div class="online-tutoring-top">
+      <div class="online-tutoring-top">
 
-      <!-- TUTORING PICTURE -->
-      <div class="online-tutoring-photo-card">
-        <img
-          class="online-tutoring-photo"
-          src="assets/tutor sally one to one  tutoring.png"
-          alt="A learner attending an online lesson with Tutor Sally">
+        <div class="online-tutoring-photo-card">
+          <img
+            class="online-tutoring-photo"
+            src="assets/tutor sally one to one  tutoring.png"
+            alt="A learner attending an online lesson with Tutor Sally">
+        </div>
+
+        <!-- BOOKING CARD -->
+
+        <div class="booking-card">
+
+          <div class="booking-card-icon">📅</div>
+
+          <h2
+            data-en="START YOUR LEARNING JOURNEY"
+            data-fr="COMMENCEZ VOTRE PARCOURS D’APPRENTISSAGE">
+            START YOUR LEARNING JOURNEY
+          </h2>
+
+          <a class="booking-main-button"
+             href="booking.html"
+             data-en="BOOK A SESSION"
+             data-fr="RÉSERVER UNE SÉANCE">
+            BOOK A SESSION
+          </a>
+
+          <p class="booking-main-caption"
+             data-en="Take the first step towards learning success."
+             data-fr="Faites le premier pas vers la réussite de votre apprentissage.">
+            Take the first step towards learning success.
+          </p>
+
+          <!-- TRIAL LESSON -->
+
+          <a class="trial-offer"
+             href="booking.html#trial-panel">
+
+            <span class="trial-offer-heading">
+              <span
+                data-en="🎁 BOOK A TRIAL LESSON"
+                data-fr="🎁 RÉSERVER UNE SÉANCE D’ESSAI">
+                🎁 BOOK A TRIAL LESSON
+              </span>
+
+              <span class="trial-offer-price"
+                data-en="25 MINUTES · 1,000 FCFA"
+                data-fr="25 MINUTES · 1 000 FCFA">
+                25 MINUTES · 1,000 FCFA
+              </span>
+            </span>
+
+            <span class="trial-offer-description"
+              data-en="Book a trial lesson for us to assess your learning needs."
+              data-fr="Réservez une séance d’essai pour nous permettre d’évaluer vos besoins d’apprentissage.">
+              Book a trial lesson for us to assess your learning needs.
+            </span>
+
+          </a>
+
+          <!-- LEARNING PROGRAMME -->
+
+          <a class="programme-offer"
+             href="#learning-areas">
+
+            <strong
+              data-en="🎓 BOOK A PROGRAMME"
+              data-fr="🎓 RÉSERVER UN PROGRAMME">
+              🎓 BOOK A PROGRAMME
+            </strong>
+
+            <span
+              data-en="Choose the programme that meets your learning needs."
+              data-fr="Choisissez le programme qui répond à vos besoins d’apprentissage.">
+              Choose the programme that meets your learning needs.
+            </span>
+
+          </a>
+
+        </div>
       </div>
 
-     <!-- BOOK A LESSON CARD -->
-<div class="booking-card">
-
-  <div class="booking-card-icon">📅</div>
-
-  <h2
-    data-en="BOOK A LESSON"
-    data-fr="RÉSERVEZ UN COURS">
-    BOOK A LESSON
-  </h2>
-
-  <p
-    data-en="Choose the learning option that suits your needs."
-    data-fr="Choisissez l'option d'apprentissage qui vous convient.">
-    Choose the learning option that suits your needs.
-  </p>
-
-  <!-- TRIAL LESSON -->
-  <a class="booking-card-button"
-     href="booking.html#trial-panel"
-     style="display:block; width:100%; text-align:center; background:#218747; margin:10px 0;"
-     data-en="🌱 BOOK A TRIAL LESSON – 1,000 FCFA →"
-     data-fr="🌱 RÉSERVER UNE SÉANCE D'ESSAI – 1 000 FCFA →">
-    🌱 BOOK A TRIAL LESSON – 1,000 FCFA →
-  </a>
-
-  <!-- REGULAR LESSON -->
-  <a class="booking-card-button"
-     href="booking.html#regular-panel"
-     style="display:block; width:100%; text-align:center; margin:10px 0;"
-     data-en="📘 BOOK A REGULAR LESSON →"
-     data-fr="📘 RÉSERVER UN COURS RÉGULIER →">
-    📘 BOOK A REGULAR LESSON →
-  </a>
-
-</div>
-      
-  </div>
-</section>
-
-<section class="home-section" id="learning-areas">
-  <div class="container">
-
-
-<!-- WELCOME MESSAGE AND LEARNING HUB INTRODUCTION -->
-
-<div class="home-section-heading">
-
-  <h2 class="registered-heading"
-      data-en="WELCOME TO TUTOR SALLY LEARNING SPACE!"
-      data-fr="BIENVENUE À TUTOR SALLY LEARNING SPACE !">
-    WELCOME TO TUTOR SALLY LEARNING SPACE!
-  </h2>
-
- 
-<p
-  style="font-size:18px; font-weight:800; color:#1458b8; margin-bottom:14px;"
-  data-en="A place to learn, explore, grow and achieve excellence."
-  data-fr="Un espace pour apprendre, explorer, grandir et atteindre l'excellence.">
-  A place to learn, explore, grow and achieve excellence.
-</p>
-
-<p
-  style="font-size:18px; font-weight:800; margin-bottom:12px;"
-  data-en="We welcome:"
-  data-fr="Nous accueillons :">
-  We welcome:
-</p>
-<div class="welcome-audience-list">
-
-  <!-- PRIMARY 1–5 LEARNERS -->
-  <div class="welcome-audience-card">
-    <img
-      src="assets/intro_primary_1_to_5_small.webp"
-      alt="Primary learners studying together in a classroom"
-      class="welcome-audience-image">
-
-    <div class="welcome-audience-content">
-      <h3 data-en="Primary 1–5 Learning Support"
-          data-fr="Accompagnement scolaire du SIL au CM1">
-        Primary 1–5 Learning Support
-      </h3>
-
-      <p
-        data-en="Primary 1–5 (Class 1–Class 5) learners seeking support with homework, revision and reinforcement of classwork, strengthening areas of weakness and maintaining steady academic progress."
-        data-fr="Les apprenants du SIL au CM1 (sous-système anglophone) bénéficiant d'un accompagnement dans leurs devoirs, de la révision et du renforcement des leçons, de la consolidation de leurs points faibles et du maintien de leurs progrès scolaires.">
-        Primary 1–5 (Class 1–Class 5) learners seeking support with homework, revision and reinforcement of classwork, strengthening areas of weakness and maintaining steady academic progress.
-      </p>
     </div>
-  </div>
+  </section>
 
-  <!-- GRADE 6 LEARNERS -->
-  <div class="welcome-audience-card">
-    <img
-      src="assets/intro_grade_6_small.webp"
-      alt="Grade 6 learners celebrating their graduation"
-      class="welcome-audience-image">
+  <section class="home-section" id="learning-areas">
+    <div class="container">
 
-    <div class="welcome-audience-content">
-      <h3 data-en="Grade 6 Examination Preparation"
-          data-fr="Préparation aux examens du CM2">
-        Grade 6 Examination Preparation
-      </h3>
+      <!-- WELCOME MESSAGE AND LEARNING HUB INTRODUCTION -->
 
-      <p
-        data-en="Grade 6 learners preparing for Mock examinations, the First School Leaving Certificate (FSLC) and Government Common Entrance."
-        data-fr="Les élèves de CM2 (sous-système anglophone) préparant les examens blancs, le First School Leaving Certificate (FSLC) et le Government Common Entrance.">
-        Grade 6 learners preparing for Mock examinations, the First School Leaving Certificate (FSLC) and Government Common Entrance.
-      </p>
-    </div>
-  </div>
+      <div class="home-section-heading">
 
-  <!-- ENGLISH LANGUAGE LEARNERS -->
-  <div class="welcome-audience-card">
-    <img
-      src="assets/intro_english_small.webp"
-      alt="Learners developing their English language skills"
-      class="welcome-audience-image">
+        <h2 class="registered-heading"
+            data-en="WELCOME TO TUTOR SALLY LEARNING SPACE!"
+            data-fr="BIENVENUE À TUTOR SALLY LEARNING SPACE !">
+          WELCOME TO TUTOR SALLY LEARNING SPACE!
+        </h2>
 
-    <div class="welcome-audience-content">
-      <h3 data-en="English Language Learning"
-          data-fr="Apprentissage de la langue anglaise">
-        English Language Learning
-      </h3>
+        <p
+          style="font-size:18px; font-weight:800; color:#1458b8; margin-bottom:14px;"
+          data-en="A place to learn, explore, grow and achieve excellence."
+          data-fr="Un espace pour apprendre, explorer, grandir et atteindre l'excellence.">
+          A place to learn, explore, grow and achieve excellence.
+        </p>
 
-      <p
-        data-en="Children, teenagers and adults interested in improving their English language skills."
-        data-fr="Les enfants, les adolescents et les adultes souhaitant améliorer leurs compétences en anglais.">
-        Children, teenagers and adults interested in improving their English language skills.
-      </p>
-    </div>
-  </div>
+        <p
+          style="font-size:18px; font-weight:800; margin-bottom:12px;"
+          data-en="We welcome:"
+          data-fr="Nous accueillons :">
+          We welcome:
+        </p>
 
-  <!-- TEACHERS -->
-  <div class="welcome-audience-card">
-    <img
-      src="assets/intro_teacher_small.webp"
-      alt="Teachers participating in professional development"
-      class="welcome-audience-image">
+        <div class="welcome-audience-list">
 
-    <div class="welcome-audience-content">
-      <h3 data-en="Teacher Development"
-          data-fr="Développement professionnel des enseignants">
-        Teacher Development
-      </h3>
+          <!-- PRIMARY 1–5 LEARNERS -->
 
-      <p
-        data-en="Teachers seeking professional growth, mentorship and development."
-        data-fr="Les enseignants souhaitant progresser professionnellement et bénéficier d'un accompagnement.">
-        Teachers seeking professional growth, mentorship and development.
-      </p>
-    </div>
-  </div>
+          <div class="welcome-audience-card">
+            <img
+              src="assets/intro_primary_1_to_5_small.webp"
+              alt="Primary learners studying together in a classroom"
+              class="welcome-audience-image">
 
-</div>
-<p
-  style="font-size:18px; font-weight:700; color:#153765; margin-bottom:25px;"
-  data-en="Explore our four learning hubs and discover the opportunities waiting for you!"
-  data-fr="Explorez nos quatre espaces d'apprentissage et découvrez les opportunités qui vous attendent !">
-  Explore our four learning hubs and discover the opportunities waiting for you!
-</p>
+            <div class="welcome-audience-content">
+              <h3 data-en="Primary 1–5 Learning Support"
+                  data-fr="Accompagnement scolaire du SIL au CM1">
+                Primary 1–5 Learning Support
+              </h3>
 
-<h2
-  data-en="Explore Our Learning Hubs"
-  data-fr="Explorez nos espaces d’apprentissage">
-  Explore Our Learning Hubs
-</h2>
+              <p
+                data-en="Primary 1–5 (Class 1–Class 5) learners seeking support with homework, revision and reinforcement of classwork, strengthening areas of weakness and maintaining steady academic progress."
+                data-fr="Les apprenants du SIL au CM1 (sous-système anglophone) bénéficiant d'un accompagnement dans leurs devoirs, de la révision et du renforcement des leçons, de la consolidation de leurs points faibles et du maintien de leurs progrès scolaires.">
+                Primary 1–5 (Class 1–Class 5) learners seeking support with homework, revision and reinforcement of classwork, strengthening areas of weakness and maintaining steady academic progress.
+              </p>
+            </div>
+          </div>
 
-</div>
+          <!-- GRADE 6 LEARNERS -->
 
-<div class="programme-list">
+          <div class="welcome-audience-card">
+            <img
+              src="assets/intro_grade_6_small.webp"
+              alt="Grade 6 learners celebrating their graduation"
+              class="welcome-audience-image">
 
-  <!-- HUB 1: GRADE 6 -->
-  <a class="programme-row" href="group-a.html">
-    
-    <img
-      class="programme-image"
-      src="assets/hub-01-tutor-sally-grade-6.jpg"
-      alt="Grade 6 official examination preparation">
+            <div class="welcome-audience-content">
+              <h3 data-en="Grade 6 Examination Preparation"
+                  data-fr="Préparation aux examens du CM2">
+                Grade 6 Examination Preparation
+              </h3>
 
-    <div class="programme-content">
-      <span class="programme-label"
-        data-en="HUB 1 · AVAILABLE"
-        data-fr="ESPACE 1 · DISPONIBLE">
-        HUB 1 · AVAILABLE
-      </span>
+              <p
+                data-en="Grade 6 learners preparing for Mock examinations, the First School Leaving Certificate (FSLC) and Government Common Entrance."
+                data-fr="Les élèves de CM2 (sous-système anglophone) préparant les examens blancs, le First School Leaving Certificate (FSLC) et le Government Common Entrance.">
+                Grade 6 learners preparing for Mock examinations, the First School Leaving Certificate (FSLC) and Government Common Entrance.
+              </p>
+            </div>
+          </div>
 
-      <h3
-        data-en="Grade 6 Official Examination Preparation"
-        data-fr="Préparation aux examens officiels (sous-système anglophone)">
-        Grade 6 Official Examination Preparation
-      </h3>
+          <!-- ENGLISH LANGUAGE LEARNERS -->
 
-      <p
-        data-en="Focused revision, guided practice and examination preparation to help Grade 6 learners build confidence and excel in their final examinations."
-        data-fr="Des révisions ciblées, des exercices pratiques et une préparation aux examens pour aider les élèves de 6e année à renforcer leur confiance et à réussir leurs examens de fin de cycle.">
-        Focused revision, guided practice and examination preparation to help Grade 6 learners build confidence and excel in their final examinations.
-      </p>
+          <div class="welcome-audience-card">
+            <img
+              src="assets/intro_english_small.webp"
+              alt="Learners developing their English language skills"
+              class="welcome-audience-image">
 
-      <span class="programme-link"
-        data-en="Enter Grade 6 Classroom →"
-        data-fr="Accéder à la classe de 6e →">
-        Enter Grade 6 Classroom →
-      </span>
-    </div>
-  </a>
+            <div class="welcome-audience-content">
+              <h3 data-en="English Language Learning"
+                  data-fr="Apprentissage de la langue anglaise">
+                English Language Learning
+              </h3>
 
-  <!-- HUB 2: PRIMARY 1–5 -->
-  <a class="programme-row" href="group-b.html">
-    <img
-      class="programme-image"
-      src="assets/hub-02-tutor-sally-primary-1-to-5.png"
-      alt="Primary 1 to 5 learning support">
+              <p
+                data-en="Children, teenagers and adults interested in improving their English language skills."
+                data-fr="Les enfants, les adolescents et les adultes souhaitant améliorer leurs compétences en anglais.">
+                Children, teenagers and adults interested in improving their English language skills.
+              </p>
+            </div>
+          </div>
 
-    <div class="programme-content">
-      <span class="programme-label"
-        data-en="HUB 2 · AVAILABLE"
-        data-fr="ESPACE 2 · DISPONIBLE">
-        HUB 2 · AVAILABLE
-      </span>
+          <!-- TEACHERS -->
 
-      <h3
-        data-en="Primary 1–5 (Classes 1–5) Learning Support"
-        data-fr="Accompagnement des élèves de SIL au CM2 (sous-système anglophone)">
-        Primary 1–5 (Classes 1–5) Learning Support
-      </h3>
+          <div class="welcome-audience-card">
+            <img
+              src="assets/intro_teacher_small.webp"
+              alt="Teachers participating in professional development"
+              class="welcome-audience-image">
 
-      <p
-        data-en="Personalised learning support designed to strengthen foundational skills, improve understanding and help young learners progress confidently across primary school subjects."
-        data-fr="Un accompagnement personnalisé visant à renforcer les compétences fondamentales, améliorer la compréhension et aider les jeunes élèves à progresser avec confiance dans les différentes matières du primaire.">
-        Personalised learning support designed to strengthen foundational skills, improve understanding and help young learners progress confidently across primary school subjects.
-      </p>
+            <div class="welcome-audience-content">
+              <h3 data-en="Teacher Development"
+                  data-fr="Développement professionnel des enseignants">
+                Teacher Development
+              </h3>
 
-      <span class="programme-link"
-        data-en="Enter Primary Learning Classroom →"
-        data-fr="Accéder à la classe du primaire →">
-        Enter Primary Learning Classroom →
-      </span>
-    </div>
-  </a>
+              <p
+                data-en="Teachers seeking professional growth, mentorship and development."
+                data-fr="Les enseignants souhaitant progresser professionnellement et bénéficier d'un accompagnement.">
+                Teachers seeking professional growth, mentorship and development.
+              </p>
+            </div>
+          </div>
 
-  <!-- HUB 3: ONLINE ENGLISH -->
-  <a class="programme-row" href="group-c.html"
-     style="text-decoration:none; color:inherit;">
-    <img
-      class="programme-image"
-      src="assets/hub-03-tutor-sally-teaching-english-online.png"
-      alt="Online English language teaching">
+        </div>
 
-    <div class="programme-content">
-      <span class="programme-label"
-        data-en="HUB 3 · AVAILABLE"
-        data-fr="ESPACE 3 · DISPONIBLE">
-        HUB 3 · AVAILABLE
-      </span>
+        <p
+          style="font-size:18px; font-weight:700; color:#153765; margin-bottom:25px;"
+          data-en="Explore our four learning hubs and discover the opportunities waiting for you!"
+          data-fr="Explorez nos quatre espaces d'apprentissage et découvrez les opportunités qui vous attendent !">
+          Explore our four learning hubs and discover the opportunities waiting for you!
+        </p>
 
-      <h3
-        data-en="Online English Language Programme"
-        data-fr="Programme d’anglais en ligne">
-        Online English Language Programme
-      </h3>
-
-      <p
-        data-en="Interactive online English lessons designed to develop speaking, listening, reading and writing skills while building confidence in everyday communication. Available to interested learners; lesson arrangements can be discussed upon enquiry."
-        data-fr="Des cours interactifs d’anglais en ligne visant à développer les compétences orales, auditives, écrites et de lecture tout en renforçant la confiance dans la communication quotidienne. Les apprenants intéressés peuvent nous contacter pour discuter des modalités des cours.">
-        Interactive online English lessons designed to develop speaking, listening, reading and writing skills while building confidence in everyday communication. Available to interested learners; lesson arrangements can be discussed upon enquiry.
-      </p>
-
-      <span class="programme-link"
-        data-en="Enquire About English Lessons →"
-        data-fr="Se renseigner sur les cours d’anglais →">
-        Enquire About English Lessons →
-      </span>
-    </div>
-  </a>
-
-  <!-- HUB 4: TEACHER DEVELOPMENT -->
-  <a class="programme-row" href="#hub4-message"
-     style="text-decoration:none; color:inherit;">
-    <img
-      class="programme-image"
-      src="assets/hub-04-tutor-sally-teachers-mentorship.png"
-      alt="Tutor Sally teacher development programme">
-
-    <div class="programme-content">
-      <span class="programme-label coming-soon-label"
-        data-en="HUB 4 · COMING SOON"
-        data-fr="ESPACE 4 · BIENTÔT DISPONIBLE">
-        HUB 4 · COMING SOON
-      </span>
-
-      <h3
-        data-en="Teacher Mentorship and Educational Development"
-        data-fr="Accompagnement des enseignants et innovation pédagogique">
-        Teacher Mentorship and Educational Development
-      </h3>
-
-      <p
-        data-en="A professional development programme designed to support teachers through mentorship, curriculum development, improved teaching practice and continuous professional growth."
-        data-fr="Un programme de développement professionnel destiné à accompagner les enseignants dans l’élaboration des programmes, l’amélioration des pratiques pédagogiques et leur perfectionnement continu.">
-        A professional development programme designed to support teachers through mentorship, curriculum development, improved teaching practice and continuous professional growth.
-      </p>
-
-      <span class="programme-link"
-        data-en="Learn More →"
-        data-fr="En savoir plus →">
-        Learn More →
-      </span>
-    </div>
-  </a>
-
-</div>
-
-<!-- HUB 4 INFORMATION MESSAGE -->
-<div id="hub4-message" tabindex="-1"
-     style="margin-top:25px; padding:22px; background:#f1f6fc; border-left:5px solid #e5b83f; border-radius:10px;">
-
-  <h3
-    data-en="A Message About Our Teacher Development Programme"
-    data-fr="Un message concernant notre programme de développement des enseignants">
-    A Message About Our Teacher Development Programme
-  </h3>
-
-  <p
-    data-en="This programme is currently under development. Tutor Sally is presently undertaking professional training in Teacher Mentorship and Educational Development. These services will become available upon completion of the training. Thank you for your interest and understanding."
-    data-fr="Ce programme est actuellement en préparation. Tutor Sally suit actuellement une formation professionnelle en accompagnement des enseignants et en innovation pédagogique. Ces services seront proposés à l’issue de cette formation. Nous vous remercions de votre intérêt et de votre compréhension.">
-    This programme is currently under development. Tutor Sally is presently undertaking professional training in Teacher Mentorship and Educational Development. These services will become available upon completion of the training. Thank you for your interest and understanding.
-  </p>
-
-  <a href="#learning-areas"
-     class="programme-link"
-     data-en="← Back to Learning Hubs"
-     data-fr="← Retour aux espaces d’apprentissage">
-    ← Back to Learning Hubs
-  </a>
-
-</div>
-
-  </div>
-</section>
-
-
-<!-- MEET TUTOR SALLY -->
-
-<section class="home-section about-section" id="meet-sally">
-  <div class="container about-grid">
-
-    <div class="teacher-photo-card">
-      <img class="teacher-photo" src="assets/tutor-sally-portrait.jpg" alt="Tutor Sally, primary educator and online learning facilitator">
-      <div class="teacher-photo-caption">Tutor Sally</div>
-    </div>
-
-    <div class="about-copy">
-
-      <span class="eyebrow" data-en="MEET YOUR EDUCATOR" data-fr="RENCONTREZ VOTRE ÉDUCATRICE">MEET YOUR EDUCATOR</span>
-
-      <h2 data-en="Tutor Sally" data-fr="Tutor Sally">Tutor Sally</h2>
-
-      <p><strong
-        data-en="Primary Educator | Educational Leader | Online English Teacher | Teacher Mentor"
-        data-fr="Enseignante du primaire | Responsable pédagogique | Enseignante d’anglais en ligne | Mentore d’enseignants">
-        Primary Educator | Educational Leader | Online English Teacher | Teacher Mentor
-      </strong></p>
-
-      <p
-        data-en="With 20 years of experience in the educational field, I am committed to engaging, educating and empowering every learner to reach his or her full potential. My work brings together classroom teaching, educational leadership, digital learning and support for fellow educators."
-        data-fr="Forte de 20 ans d’expérience dans le domaine de l’éducation, je m’engage à mobiliser, instruire et donner à chaque apprenant les moyens d’atteindre son plein potentiel. Mon parcours associe l’enseignement en classe, le leadership éducatif, l’apprentissage numérique et l’accompagnement des enseignants.">
-        With 20 years of experience in the educational field, I am committed to engaging, educating and empowering every learner to reach his or her full potential. My work brings together classroom teaching, educational leadership, digital learning and support for fellow educators.
-      </p>
-
-      <p
-        data-en="I have taught across all levels of primary education and served as a Level Head at Levels 1, 2 and 3. I have also served for eight years as a Head Teacher, gaining valuable experience in school administration, academic leadership, curriculum implementation, staff coordination and teacher support."
-        data-fr="J’ai enseigné à tous les niveaux de l’enseignement primaire et exercé les fonctions de responsable de niveau aux niveaux 1, 2 et 3. J’ai également occupé le poste de directrice d’école pendant huit ans, acquérant une expérience précieuse en administration scolaire, leadership pédagogique, mise en œuvre des programmes, coordination du personnel et accompagnement des enseignants.">
-        I have taught across all levels of primary education and served as a Level Head at Levels 1, 2 and 3. I have also served for eight years as a Head Teacher, gaining valuable experience in school administration, academic leadership, curriculum implementation, staff coordination and teacher support.
-      </p>
-
-      <div class="credentials">
-
-        <span class="credential-chip" data-en="20 years in education" data-fr="20 ans dans l’éducation">20 years in education</span>
-
-        <span class="credential-chip" data-en="8 years as Head Teacher" data-fr="8 ans comme directrice d’école">8 years as Head Teacher</span>
-
-        <span class="credential-chip" data-en="Level 3 Head" data-fr="Animateur pédagogique du Niveau 3">Level 3 Head</span>
-
-        <span class="credential-chip" data-en="HND in Software Engineering" data-fr="HND en génie logiciel">HND in Software Engineering</span>
-
-        <span class="credential-chip" data-en="Online English Teacher" data-fr="Enseignante d’anglais en ligne">Online English Teacher</span>
-
-        <span class="credential-chip" data-en="Educational Writer" data-fr="Rédactrice de contenus éducatifs">Educational Writer</span>
+        <h2
+          data-en="Explore Our Learning Hubs"
+          data-fr="Explorez nos espaces d’apprentissage">
+          Explore Our Learning Hubs
+        </h2>
 
       </div>
 
-      <details class="bio-details">
+      <div class="programme-list">
 
-        <summary data-en="Read my professional background" data-fr="Lire mon parcours professionnel">
-          Read my professional background
-        </summary>
+        <!-- HUB 1: GRADE 6 -->
 
-        <div class="bio-content">
+        <a class="programme-row" href="group-a.html">
+
+          <img
+            class="programme-image"
+            src="assets/hub-01-tutor-sally-grade-6.jpg"
+            alt="Grade 6 official examination preparation">
+
+          <div class="programme-content">
+            <span class="programme-label"
+              data-en="HUB 1 · AVAILABLE"
+              data-fr="ESPACE 1 · DISPONIBLE">
+              HUB 1 · AVAILABLE
+            </span>
+
+            <h3
+              data-en="Grade 6 Official Examination Preparation"
+              data-fr="Préparation aux examens officiels (sous-système anglophone)">
+              Grade 6 Official Examination Preparation
+            </h3>
+
+            <p
+              data-en="Focused revision, guided practice and examination preparation to help Grade 6 learners build confidence and excel in their final examinations."
+              data-fr="Des révisions ciblées, des exercices pratiques et une préparation aux examens pour aider les élèves de 6e année à renforcer leur confiance et à réussir leurs examens de fin de cycle.">
+              Focused revision, guided practice and examination preparation to help Grade 6 learners build confidence and excel in their final examinations.
+            </p>
+
+            <span class="programme-link"
+              data-en="Enter Grade 6 Classroom →"
+              data-fr="Accéder à la classe de 6e →">
+              Enter Grade 6 Classroom →
+            </span>
+          </div>
+        </a>
+
+        <!-- HUB 2: PRIMARY 1–5 -->
+
+        <a class="programme-row" href="group-b.html">
+
+          <img
+            class="programme-image"
+            src="assets/hub-02-tutor-sally-primary-1-to-5.png"
+            alt="Primary 1 to 5 learning support">
+
+          <div class="programme-content">
+            <span class="programme-label"
+              data-en="HUB 2 · AVAILABLE"
+              data-fr="ESPACE 2 · DISPONIBLE">
+              HUB 2 · AVAILABLE
+            </span>
+
+            <h3
+              data-en="Primary 1–5 (Classes 1–5) Learning Support"
+              data-fr="Accompagnement des élèves de SIL au CM2 (sous-système anglophone)">
+              Primary 1–5 (Classes 1–5) Learning Support
+            </h3>
+
+            <p
+              data-en="Personalised learning support designed to strengthen foundational skills, improve understanding and help young learners progress confidently across primary school subjects."
+              data-fr="Un accompagnement personnalisé visant à renforcer les compétences fondamentales, améliorer la compréhension et aider les jeunes élèves à progresser avec confiance dans les différentes matières du primaire.">
+              Personalised learning support designed to strengthen foundational skills, improve understanding and help young learners progress confidently across primary school subjects.
+            </p>
+
+            <span class="programme-link"
+              data-en="Enter Primary Learning Classroom →"
+              data-fr="Accéder à la classe du primaire →">
+              Enter Primary Learning Classroom →
+            </span>
+          </div>
+        </a>
+
+        <!-- HUB 3: ONLINE ENGLISH -->
+
+        <a class="programme-row" href="group-c.html"
+           style="text-decoration:none; color:inherit;">
+
+          <img
+            class="programme-image"
+            src="assets/hub-03-tutor-sally-teaching-english-online.png"
+            alt="Online English language teaching">
+
+          <div class="programme-content">
+            <span class="programme-label"
+              data-en="HUB 3 · AVAILABLE"
+              data-fr="ESPACE 3 · DISPONIBLE">
+              HUB 3 · AVAILABLE
+            </span>
+
+            <h3
+              data-en="Online English Language Programme"
+              data-fr="Programme d’anglais en ligne">
+              Online English Language Programme
+            </h3>
+
+            <p
+              data-en="Interactive online English lessons designed to develop speaking, listening, reading and writing skills while building confidence in everyday communication. Available to interested learners; lesson arrangements can be discussed upon enquiry."
+              data-fr="Des cours interactifs d’anglais en ligne visant à développer les compétences orales, auditives, écrites et de lecture tout en renforçant la confiance dans la communication quotidienne. Les apprenants intéressés peuvent nous contacter pour discuter des modalités des cours.">
+              Interactive online English lessons designed to develop speaking, listening, reading and writing skills while building confidence in everyday communication. Available to interested learners; lesson arrangements can be discussed upon enquiry.
+            </p>
+
+            <span class="programme-link"
+              data-en="Enquire About English Lessons →"
+              data-fr="Se renseigner sur les cours d’anglais →">
+              Enquire About English Lessons →
+            </span>
+          </div>
+        </a>
+
+        <!-- HUB 4: TEACHER DEVELOPMENT -->
+
+        <a class="programme-row" href="#hub4-message"
+           style="text-decoration:none; color:inherit;">
+
+          <img
+            class="programme-image"
+            src="assets/hub-04-tutor-sally-teachers-mentorship.png"
+            alt="Tutor Sally teacher development programme">
+
+          <div class="programme-content">
+            <span class="programme-label coming-soon-label"
+              data-en="HUB 4 · COMING SOON"
+              data-fr="ESPACE 4 · BIENTÔT DISPONIBLE">
+              HUB 4 · COMING SOON
+            </span>
+
+            <h3
+              data-en="Teacher Mentorship and Educational Development"
+              data-fr="Accompagnement des enseignants et innovation pédagogique">
+              Teacher Mentorship and Educational Development
+            </h3>
+
+            <p
+              data-en="A professional development programme designed to support teachers through mentorship, curriculum development, improved teaching practice and continuous professional growth."
+              data-fr="Un programme de développement professionnel destiné à accompagner les enseignants dans l’élaboration des programmes, l’amélioration des pratiques pédagogiques et leur perfectionnement continu.">
+              A professional development programme designed to support teachers through mentorship, curriculum development, improved teaching practice and continuous professional growth.
+            </p>
+
+            <span class="programme-link"
+              data-en="Learn More →"
+              data-fr="En savoir plus →">
+              Learn More →
+            </span>
+          </div>
+        </a>
+
+      </div>
+
+      <!-- HUB 4 INFORMATION MESSAGE -->
+
+      <div id="hub4-message" tabindex="-1"
+           style="margin-top:25px; padding:22px; background:#f1f6fc; border-left:5px solid #e5b83f; border-radius:10px;">
+
+        <h3
+          data-en="A Message About Our Teacher Development Programme"
+          data-fr="Un message concernant notre programme de développement des enseignants">
+          A Message About Our Teacher Development Programme
+        </h3>
+
+        <p
+          data-en="This programme is currently under development. Tutor Sally is presently undertaking professional training in Teacher Mentorship and Educational Development. These services will become available upon completion of the training. Thank you for your interest and understanding."
+          data-fr="Ce programme est actuellement en préparation. Tutor Sally suit actuellement une formation professionnelle en accompagnement des enseignants et en innovation pédagogique. Ces services seront proposés à l’issue de cette formation. Nous vous remercions de votre intérêt et de votre compréhension.">
+          This programme is currently under development. Tutor Sally is presently undertaking professional training in Teacher Mentorship and Educational Development. These services will become available upon completion of the training. Thank you for your interest and understanding.
+        </p>
+
+        <a href="#learning-areas"
+           class="programme-link"
+           data-en="← Back to Learning Hubs"
+           data-fr="← Retour aux espaces d’apprentissage">
+          ← Back to Learning Hubs
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MEET TUTOR SALLY -->
+
+  <section class="home-section about-section" id="meet-sally">
+    <div class="container about-grid">
+
+      <div class="teacher-photo-card">
+        <img class="teacher-photo" src="assets/tutor-sally-portrait.jpg" alt="Tutor Sally, primary educator and online learning facilitator">
+        <div class="teacher-photo-caption">Tutor Sally</div>
+      </div>
+
+      <div class="about-copy">
+
+        <span class="eyebrow" data-en="MEET YOUR EDUCATOR" data-fr="RENCONTREZ VOTRE ÉDUCATRICE">MEET YOUR EDUCATOR</span>
+
+        <h2 data-en="Tutor Sally" data-fr="Tutor Sally">Tutor Sally</h2>
+
+        <p><strong
+          data-en="Primary Educator | Educational Leader | Online English Teacher | Teacher Mentor"
+          data-fr="Enseignante du primaire | Responsable pédagogique | Enseignante d’anglais en ligne | Mentore d’enseignants">
+          Primary Educator | Educational Leader | Online English Teacher | Teacher Mentor
+        </strong></p>
+
+        <p
+          data-en="With 20 years of experience in the educational field, I am committed to engaging, educating and empowering every learner to reach his or her full potential. My work brings together classroom teaching, educational leadership, digital learning and support for fellow educators."
+          data-fr="Forte de 20 ans d’expérience dans le domaine de l’éducation, je m’engage à mobiliser, instruire et donner à chaque apprenant les moyens d’atteindre son plein potentiel. Mon parcours associe l’enseignement en classe, le leadership éducatif, l’apprentissage numérique et l’accompagnement des enseignants.">
+          With 20 years of experience in the educational field, I am committed to engaging, educating and empowering every learner to reach his or her full potential. My work brings together classroom teaching, educational leadership, digital learning and support for fellow educators.
+        </p>
+
+        <p
+          data-en="I have taught across all levels of primary education and served as a Level Head at Levels 1, 2 and 3. I have also served for eight years as a Head Teacher, gaining valuable experience in school administration, academic leadership, curriculum implementation, staff coordination and teacher support."
+          data-fr="J’ai enseigné à tous les niveaux de l’enseignement primaire et exercé les fonctions de responsable de niveau aux niveaux 1, 2 et 3. J’ai également occupé le poste de directrice d’école pendant huit ans, acquérant une expérience précieuse en administration scolaire, leadership pédagogique, mise en œuvre des programmes, coordination du personnel et accompagnement des enseignants.">
+          I have taught across all levels of primary education and served as a Level Head at Levels 1, 2 and 3. I have also served for eight years as a Head Teacher, gaining valuable experience in school administration, academic leadership, curriculum implementation, staff coordination and teacher support.
+        </p>
+
+        <div class="credentials">
+
+          <span class="credential-chip" data-en="20 years in education" data-fr="20 ans dans l’éducation">20 years in education</span>
+
+          <span class="credential-chip" data-en="8 years as Head Teacher" data-fr="8 ans comme directrice d’école">8 years as Head Teacher</span>
+
+          <span class="credential-chip" data-en="Level 3 Head" data-fr="Animateur pédagogique du Niveau 3">Level 3 Head</span>
+
+          <span class="credential-chip" data-en="HND in Software Engineering" data-fr="HND en génie logiciel">HND in Software Engineering</span>
+
+          <span class="credential-chip" data-en="Online English Teacher" data-fr="Enseignante d’anglais en ligne">Online English Teacher</span>
+
+          <span class="credential-chip" data-en="Educational Writer" data-fr="Rédactrice de contenus éducatifs">Educational Writer</span>
+
+        </div>
+
+        <details class="bio-details">
+
+          <summary data-en="Read my professional background" data-fr="Lire mon parcours professionnel">
+            Read my professional background
+          </summary>
+
+          <div class="bio-content">
+
+            <p
+              data-en="My experience in primary education has allowed me to work with learners across the different levels of the school system. Alongside classroom teaching, I have taken on Level Head responsibilities at Levels 1, 2 and 3, and served for eight years as a Head Teacher. These leadership roles have strengthened my experience in school administration, academic planning, curriculum implementation, staff coordination and the support of teaching and learning."
+              data-fr="Mon expérience dans l’enseignement primaire m’a permis de travailler avec des apprenants à différents niveaux du système scolaire. En plus de mes fonctions d’enseignante, j’ai assumé des responsabilités de responsable de niveau aux niveaux 1, 2 et 3, et j’ai exercé pendant huit ans les fonctions de directrice d’école. Ces responsabilités ont renforcé mon expérience en administration scolaire, planification pédagogique, mise en œuvre des programmes, coordination du personnel et accompagnement de l’enseignement et de l’apprentissage.">
+              My experience in primary education has allowed me to work with learners across the different levels of the school system. Alongside classroom teaching, I have taken on Level Head responsibilities at Levels 1, 2 and 3, and served for eight years as a Head Teacher. These leadership roles have strengthened my experience in school administration, academic planning, curriculum implementation, staff coordination and the support of teaching and learning.
+            </p>
+
+            <p
+              data-en="I hold a Higher National Diploma (HND) in Software Engineering. This qualification gives me a formal foundation in information and communication technology, which I bring into my work with digital tools, online learning and the development of educational services."
+              data-fr="Je suis titulaire d’un Higher National Diploma (HND) en génie logiciel. Cette qualification me donne une base formelle en technologies de l’information et de la communication, que je mets à profit dans l’utilisation des outils numériques, l’apprentissage en ligne et le développement de services éducatifs.">
+              I hold a Higher National Diploma (HND) in Software Engineering. This qualification gives me a formal foundation in information and communication technology, which I bring into my work with digital tools, online learning and the development of educational services.
+            </p>
+
+            <p
+              data-en="I also teach English online, supporting learners as they develop their communication skills through guided and interactive lessons. In addition, I contribute to educational book writing and the development of learning content for a publishing house."
+              data-fr="J’enseigne également l’anglais en ligne et accompagne les apprenants dans le développement de leurs compétences en communication à travers des cours guidés et interactifs. En outre, je contribue à la rédaction de livres éducatifs et à l’élaboration de contenus pédagogiques pour une maison d’édition.">
+              I also teach English online, supporting learners as they develop their communication skills through guided and interactive lessons. In addition, I contribute to educational book writing and the development of learning content for a publishing house.
+            </p>
+
+            <!-- ACADEMIC ACHIEVEMENTS AND LEARNER SUCCESS -->
+
+            <h3
+              data-en="Academic Achievements and Learner Success"
+              data-fr="Réussites scolaires et succès des apprenants">
+              Academic Achievements and Learner Success
+            </h3>
+
+            <p
+              data-en="Throughout my teaching career in reputable schools in Douala and Yaoundé, I have guided learners towards outstanding academic achievements. These include learners earning places on their schools' Honor Rolls with averages of 19/20, achieving excellent results in the First School Leaving Certificate (FSLC) and Common Entrance examinations, and attaining 100% in Mathematics in the GCE examinations. Seeing my learners recognized among outstanding candidates and high achievers reflects my commitment to effective teaching, academic excellence and helping every learner reach his or her full potential."
+              data-fr="Tout au long de ma carrière dans des établissements scolaires réputés à Douala et à Yaoundé, j’ai accompagné des apprenants vers d’excellentes réussites scolaires. Parmi ces résultats figurent des élèves inscrits au tableau d’honneur de leurs établissements avec des moyennes de 19/20, d’excellentes performances aux examens du First School Leaving Certificate (FSLC) et du Common Entrance, ainsi que des résultats de 100 % en mathématiques aux examens du GCE. Voir mes apprenants figurer parmi les candidats les plus performants témoigne de mon engagement en faveur d’un enseignement efficace, de l’excellence académique et de l’épanouissement de chaque apprenant.">
+              Throughout my teaching career in reputable schools in Douala and Yaoundé, I have guided learners towards outstanding academic achievements. These include learners earning places on their schools' Honor Rolls with averages of 19/20, achieving excellent results in the First School Leaving Certificate (FSLC) and Common Entrance examinations, and attaining 100% in Mathematics in the GCE examinations. Seeing my learners recognized among outstanding candidates and high achievers reflects my commitment to effective teaching, academic excellence and helping every learner reach his or her full potential.
+            </p>
+
+          </div>
+        </details>
+
+        <div class="programme-coming">
+
+          <h3 data-en="My Professional Development" data-fr="Mon développement professionnel">My Professional Development</h3>
 
           <p
-            data-en="My experience in primary education has allowed me to work with learners across the different levels of the school system. Alongside classroom teaching, I have taken on Level Head responsibilities at Levels 1, 2 and 3, and served for eight years as a Head Teacher. These leadership roles have strengthened my experience in school administration, academic planning, curriculum implementation, staff coordination and the support of teaching and learning."
-            data-fr="Mon expérience dans l’enseignement primaire m’a permis de travailler avec des apprenants à différents niveaux du système scolaire. En plus de mes fonctions d’enseignante, j’ai assumé des responsabilités de responsable de niveau aux niveaux 1, 2 et 3, et j’ai exercé pendant huit ans les fonctions de directrice d’école. Ces responsabilités ont renforcé mon expérience en administration scolaire, planification pédagogique, mise en œuvre des programmes, coordination du personnel et accompagnement de l’enseignement et de l’apprentissage.">
-            My experience in primary education has allowed me to work with learners across the different levels of the school system. Alongside classroom teaching, I have taken on Level Head responsibilities at Levels 1, 2 and 3, and served for eight years as a Head Teacher. These leadership roles have strengthened my experience in school administration, academic planning, curriculum implementation, staff coordination and the support of teaching and learning.
-          </p>
-
-          <p
-            data-en="I hold a Higher National Diploma (HND) in Software Engineering. This qualification gives me a formal foundation in information and communication technology, which I bring into my work with digital tools, online learning and the development of educational services."
-            data-fr="Je suis titulaire d’un Higher National Diploma (HND) en génie logiciel. Cette qualification me donne une base formelle en technologies de l’information et de la communication, que je mets à profit dans l’utilisation des outils numériques, l’apprentissage en ligne et le développement de services éducatifs.">
-            I hold a Higher National Diploma (HND) in Software Engineering. This qualification gives me a formal foundation in information and communication technology, which I bring into my work with digital tools, online learning and the development of educational services.
-          </p>
-
-          <p
-            data-en="I also teach English online, supporting learners as they develop their communication skills through guided and interactive lessons. In addition, I contribute to educational book writing and the development of learning content for a publishing house."
-            data-fr="J’enseigne également l’anglais en ligne et accompagne les apprenants dans le développement de leurs compétences en communication à travers des cours guidés et interactifs. En outre, je contribue à la rédaction de livres éducatifs et à l’élaboration de contenus pédagogiques pour une maison d’édition.">
-            I also teach English online, supporting learners as they develop their communication skills through guided and interactive lessons. In addition, I contribute to educational book writing and the development of learning content for a publishing house.
-          </p>
-
-          <!-- ACADEMIC ACHIEVEMENTS AND LEARNER SUCCESS -->
-
-          <h3
-            data-en="Academic Achievements and Learner Success"
-            data-fr="Réussites scolaires et succès des apprenants">
-            Academic Achievements and Learner Success
-          </h3>
-
-          <p
-            data-en="Throughout my teaching career in reputable schools in Douala and Yaoundé, I have guided learners towards outstanding academic achievements. These include learners earning places on their schools' Honor Rolls with averages of 19/20, achieving excellent results in the First School Leaving Certificate (FSLC) and Common Entrance examinations, and attaining 100% in Mathematics in the GCE examinations. Seeing my learners recognized among outstanding candidates and high achievers reflects my commitment to effective teaching, academic excellence and helping every learner reach his or her full potential."
-            data-fr="Tout au long de ma carrière dans des établissements scolaires réputés à Douala et à Yaoundé, j’ai accompagné des apprenants vers d’excellentes réussites scolaires. Parmi ces résultats figurent des élèves inscrits au tableau d’honneur de leurs établissements avec des moyennes de 19/20, d’excellentes performances aux examens du First School Leaving Certificate (FSLC) et du Common Entrance, ainsi que des résultats de 100 % en mathématiques aux examens du GCE. Voir mes apprenants figurer parmi les candidats les plus performants témoigne de mon engagement en faveur d’un enseignement efficace, de l’excellence académique et de l’épanouissement de chaque apprenant.">
-            Throughout my teaching career in reputable schools in Douala and Yaoundé, I have guided learners towards outstanding academic achievements. These include learners earning places on their schools' Honor Rolls with averages of 19/20, achieving excellent results in the First School Leaving Certificate (FSLC) and Common Entrance examinations, and attaining 100% in Mathematics in the GCE examinations. Seeing my learners recognized among outstanding candidates and high achievers reflects my commitment to effective teaching, academic excellence and helping every learner reach his or her full potential.
+            data-en="I am currently pursuing further courses in Curriculum Development and Teacher Mentorship to strengthen my expertise and expand the support I offer to fellow educators."
+            data-fr="Je suis actuellement des formations complémentaires en élaboration des programmes scolaires et en mentorat des enseignants afin de renforcer mon expertise et d’élargir l’accompagnement que je propose à mes collègues éducateurs.">
+            I am currently pursuing further courses in Curriculum Development and Teacher Mentorship to strengthen my expertise and expand the support I offer to fellow educators.
           </p>
 
         </div>
-      </details>
 
-      <div class="programme-coming">
+        <div class="programme-coming">
 
-        <h3 data-en="My Professional Development" data-fr="Mon développement professionnel">My Professional Development</h3>
+          <h3 data-en="Coming Soon!" data-fr="Bientôt disponible !">Coming Soon!</h3>
 
-        <p
-          data-en="I am currently pursuing further courses in Curriculum Development and Teacher Mentorship to strengthen my expertise and expand the support I offer to fellow educators."
-          data-fr="Je suis actuellement des formations complémentaires en élaboration des programmes scolaires et en mentorat des enseignants afin de renforcer mon expertise et d’élargir l’accompagnement que je propose à mes collègues éducateurs.">
-          I am currently pursuing further courses in Curriculum Development and Teacher Mentorship to strengthen my expertise and expand the support I offer to fellow educators.
-        </p>
+          <p data-en="Online learning programmes in:" data-fr="Programmes de formation en ligne en :">Online learning programmes in:</p>
 
-      </div>
+          <ul>
+            <li data-en="Curriculum Development" data-fr="Élaboration des programmes scolaires">Curriculum Development</li>
+            <li data-en="Teacher Mentorship" data-fr="Mentorat des enseignants">Teacher Mentorship</li>
+            <li data-en="Professional Growth and Teaching Practice" data-fr="Développement professionnel et pratiques pédagogiques">Professional Growth and Teaching Practice</li>
+          </ul>
 
-      <div class="programme-coming">
+          <p class="vision-line"
+            data-en="My vision is to empower learners to excel and support teachers to grow professionally."
+            data-fr="Ma vision est de donner aux apprenants les moyens d’exceller et d’accompagner les enseignants dans leur développement professionnel.">
+            My vision is to empower learners to excel and support teachers to grow professionally.
+          </p>
 
-        <h3 data-en="Coming Soon!" data-fr="Bientôt disponible !">Coming Soon!</h3>
-
-        <p data-en="Online learning programmes in:" data-fr="Programmes de formation en ligne en :">Online learning programmes in:</p>
-
-        <ul>
-          <li data-en="Curriculum Development" data-fr="Élaboration des programmes scolaires">Curriculum Development</li>
-          <li data-en="Teacher Mentorship" data-fr="Mentorat des enseignants">Teacher Mentorship</li>
-          <li data-en="Professional Growth and Teaching Practice" data-fr="Développement professionnel et pratiques pédagogiques">Professional Growth and Teaching Practice</li>
-        </ul>
-
-        <p class="vision-line"
-          data-en="My vision is to empower learners to excel and support teachers to grow professionally."
-          data-fr="Ma vision est de donner aux apprenants les moyens d’exceller et d’accompagner les enseignants dans leur développement professionnel.">
-          My vision is to empower learners to excel and support teachers to grow professionally.
-        </p>
+        </div>
 
       </div>
-
     </div>
-  </div>
-</section>
-
+  </section>
 
 </main>
 
@@ -1860,4 +2024,3 @@ grid-template-columns: 1fr 1fr;
 
 </body>
 </html>
-...
